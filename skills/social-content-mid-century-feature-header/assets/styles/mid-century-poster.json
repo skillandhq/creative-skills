@@ -1,0 +1,125 @@
+{
+  "id": "mid-century-poster",
+  "name": {
+    "en": "Mid-Century Poster",
+    "zh": "世纪中期海报"
+  },
+  "motifs": ["arch", "sunburst", "blocks", "orbit"],
+  "palettes": {
+    "terracotta": {
+      "paper": "#F5EFE2",
+      "surface": "#EAE0CC",
+      "ink": "#1D1B18",
+      "primary": "#C84B31",
+      "secondary": "#DDA032",
+      "tertiary": "#2E6860",
+      "accent": "#C84B31",
+      "accent_text": "#A63A22",
+      "muted": "#5C5449",
+      "rule": "#1D1B18",
+      "hair": "#D0C3AC"
+    },
+    "ochre": {
+      "paper": "#F4EEDF",
+      "surface": "#E6DCC4",
+      "ink": "#1F1C17",
+      "primary": "#C95B24",
+      "secondary": "#4A683C",
+      "tertiary": "#E0A62B",
+      "accent": "#C95B24",
+      "accent_text": "#A14315",
+      "muted": "#5B5347",
+      "rule": "#1F1C17",
+      "hair": "#CEC2A8"
+    },
+    "cobalt": {
+      "paper": "#F5F1E8",
+      "surface": "#E6E1D4",
+      "ink": "#171C28",
+      "primary": "#2455B8",
+      "secondary": "#D95938",
+      "tertiary": "#DF9F2B",
+      "accent": "#2455B8",
+      "accent_text": "#1D469B",
+      "muted": "#4F5768",
+      "rule": "#171C28",
+      "hair": "#CCC5B7"
+    }
+  },
+  "fonts": {
+    "lat-title": {
+      "family": "Montserrat",
+      "weights": [700, 800],
+      "alternates": [],
+      "download": "fonts.google.com/specimen/Montserrat",
+      "hints": ["Montserrat"],
+      "purpose": "English headlines and bold poster display labels"
+    },
+    "lat-text": {
+      "family": "Work Sans",
+      "weights": [400, 600],
+      "alternates": [],
+      "download": "fonts.google.com/specimen/Work+Sans",
+      "hints": ["WorkSans"],
+      "purpose": "English standfirst, kicker, folio and byline text"
+    },
+    "zh-sans": {
+      "family": "Noto Sans SC",
+      "weights": [400, 600, 800],
+      "alternates": ["Source Han Sans SC"],
+      "download": "fonts.google.com/noto/specimen/Noto+Sans+SC",
+      "hints": ["NotoSansSC", "SourceHanSans"],
+      "purpose": "Simplified Chinese headline, standfirst and labels"
+    },
+    "ja-sans": {
+      "family": "Noto Sans JP",
+      "weights": [400, 600, 800],
+      "alternates": ["Source Han Sans JP"],
+      "download": "fonts.google.com/noto/specimen/Noto+Sans+JP",
+      "hints": ["NotoSansJP", "SourceHanSans"],
+      "purpose": "Japanese headline, standfirst and labels"
+    },
+    "ko-sans": {
+      "family": "Noto Sans KR",
+      "weights": [400, 600, 800],
+      "alternates": ["Source Han Sans K", "Pretendard"],
+      "download": "fonts.google.com/noto/specimen/Noto+Sans+KR",
+      "hints": ["NotoSansKR", "SourceHanSans"],
+      "purpose": "Korean headline, standfirst and labels"
+    }
+  },
+  "labels": {
+    "kicker": {
+      "en": "FEATURE",
+      "zh": "深度",
+      "ja": "特集",
+      "ko": "기획"
+    },
+    "byline": {
+      "en": "By {name}",
+      "zh": "文 / {name}",
+      "ja": "文・{name}",
+      "ko": "글 {name}"
+    },
+    "issue": {
+      "en": "NO. {n}",
+      "zh": "第 {n} 期",
+      "ja": "第{n}号",
+      "ko": "제{n}호"
+    },
+    "quote_by": {
+      "en": "— {name}",
+      "zh": "—— {name}",
+      "ja": "—— {name}",
+      "ko": "— {name}"
+    }
+  },
+  "limits": {
+    "title": { "en": 78, "zh": 30, "ja": 30, "ko": 34 },
+    "cover_title": { "en": 40, "zh": 16, "ja": 16, "ko": 18 },
+    "point": { "en": 210, "zh": 90, "ja": 90, "ko": 100 },
+    "cover_point": { "en": 150, "zh": 68, "ja": 68, "ko": 78 },
+    "quote": { "en": 130, "zh": 50, "ja": 50, "ko": 56 },
+    "label": { "en": 32, "zh": 14, "ja": 14, "ko": 16 }
+  }
+}

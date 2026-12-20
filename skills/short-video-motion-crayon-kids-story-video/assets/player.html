@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="__CK_LANG__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__CK_TITLE__ — Crayon Kids Story Preview</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#242c3b;color:#fffdf7;font:15px/1.5 system-ui,-apple-system,sans-serif}
+main{max-width:1280px;margin:0 auto;padding:18px 16px 28px;display:flex;flex-direction:column;align-items:center;gap:14px}
+header{width:100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;border-bottom:2px dashed #4b5870;padding-bottom:10px}
+header h1{margin:0;font-size:19px;font-weight:700;color:#fffdf7}
+header .meta{font-size:13px;color:#d6deea}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center}
+button{background:#323d52;color:#fffdf7;border:2px solid #596985;border-radius:14px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer}
+button:hover{background:#3f4d68}
+button[aria-pressed="true"]{background:#ce372f;border-color:#f7c948;color:#ffffff;font-weight:700}
+#stage-wrap{position:relative;overflow:hidden;border-radius:16px;background:#fffdf7;box-shadow:0 12px 38px rgba(0,0,0,.48)}
+#stage-img{display:block;width:100%;height:100%;object-fit:contain;transition:opacity .18s ease,transform .24s cubic-bezier(.22,.82,.28,1)}
+#stage-img.flip{opacity:.55;transform:translateX(14px) scale(0.99)}
+#caption-box{position:absolute;left:50%;transform:translateX(-50%);bottom:4.0%;max-width:86%;padding:9px 20px;border-radius:18px;background:rgba(255,253,247,.95);color:#222a3a;border:3px solid #222a3a;border-left:9px solid #ce372f;font-size:16px;font-weight:700;text-align:center;line-height:1.38;pointer-events:none;box-shadow:0 5px 14px rgba(34,42,58,.24)}
+#stage-wrap.portrait #caption-box{bottom:15.2%;font-size:14px}
+input[type=range]{width:min(68vw,640px);accent-color:#f7c948}
+#time{font-variant-numeric:tabular-nums;min-width:116px;text-align:center;font-size:14px;color:#fff6e0}
+.scenes{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;max-width:960px}
+.scenes button{font-size:13px;padding:4px 11px}
+.note{max-width:880px;color:#cbd5e1;font-size:13px;text-align:center;margin:0}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>__CK_TITLE__</h1>
+      <div class="meta" id="meta-line"></div>
+    </div>
+    <div class="bar" id="aspect-bar"></div>
+  </header>
+  <div id="stage-wrap">
+    <img id="stage-img" alt="Crayon kids story scene preview">
+    <div id="caption-box"></div>
+  </div>
+  <div class="bar">
+    <button id="play-btn" type="button">Play</button>
+    <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Playback position">
+    <span id="time">0.0 / 0.0 s</span>
+  </div>
+  <div class="scenes" id="scene-bar"></div>
+  <p class="note">Offline Crayon Kids Story preview (silent by design). Displays rendered storybook keyframes and timed captions from this task; full MP4 films play at 30 fps with page-turn slides, wax-crayon stroke reveals, and playful 5 fps hand-drawn character bounce.</p>
+</main>
+<script type="application/json" id="ck-data">__CK_DATA__</script>
+<script>
+(function(){
+  var DATA = JSON.parse(document.getElementById("ck-data").textContent);
+  var wrap = document.getElementById("stage-wrap");
+  var img = document.getElementById("stage-img");
+  var capBox = document.getElementById("caption-box");
+  var playBtn = document.getElementById("play-btn");
+  var seek = document.getElementById("seek");
+  var timeEl = document.getElementById("time");
+  var aspectBar = document.getElementById("aspect-bar");
+  var sceneBar = document.getElementById("scene-bar");
+  var metaLine = document.getElementById("meta-line");
+
+  var aspect = Object.keys(DATA.aspects)[0];
+  var playing = false, t = 0, lastTs = 0, currentIdx = -1;
+
+  metaLine.textContent = DATA.series + " · " + DATA.palette + " · " + DATA.lang.toUpperCase() + " · " + DATA.total.toFixed(1) + " s";
+
+  function fitStage(){
+    var info = DATA.aspects[aspect];
+    var maxW = Math.min(window.innerWidth - 36, 1080);
+    var maxH = Math.max(360, window.innerHeight - 280);
+    var scale = Math.min(maxW / info.w, maxH / info.h);
+    wrap.style.width = Math.round(info.w * scale) + "px";
+    wrap.style.height = Math.round(info.h * scale) + "px";
+    wrap.className = info.h > info.w ? "portrait" : "landscape";
+  }
+
+  function sceneIndexAt(sec){
+    var ss = DATA.scenes;
+    for(var i = 0; i < ss.length; i++){
+      if(sec < ss[i].end) return i;
+    }
+    return ss.length - 1;
+  }
+
+  function captionAt(sec){
+    var caps = DATA.aspects[aspect].captions || [];
+    for(var i = 0; i < caps.length; i++){
+      if(sec >= caps[i].start && sec <= caps[i].end) return caps[i].text;
+    }
+    return "";
+  }
+
+  function draw(){
+    var idx = sceneIndexAt(t);
+    var info = DATA.aspects[aspect];
+    if(idx !== currentIdx){
+      currentIdx = idx;
+      img.classList.add("flip");
+      img.src = info.frames[idx];
+      setTimeout(function(){ img.classList.remove("flip"); }, 35);
+      Array.prototype.forEach.call(sceneBar.children, function(b, i){
+        b.setAttribute("aria-pressed", i === idx ? "true" : "false");
+      });
+    }
+    var txt = captionAt(t);
+    capBox.textContent = txt;
+    capBox.style.display = txt ? "block" : "none";
+    timeEl.textContent = t.toFixed(1) + " / " + DATA.total.toFixed(1) + " s";
+    seek.value = String(Math.round(1000 * Math.min(1, t / Math.max(0.1, DATA.total))));
+  }
+
+  function chooseAspect(a){
+    aspect = a;
+    currentIdx = -1;
+    fitStage();
+    Array.prototype.forEach.call(aspectBar.children, function(b){
+      b.setAttribute("aria-pressed", b.dataset.a === a ? "true" : "false");
+    });
+    draw();
+  }
+
+  Object.keys(DATA.aspects).forEach(function(a){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.dataset.a = a;
+    b.textContent = a.replace("x", ":");
+    b.addEventListener("click", function(){ chooseAspect(a); });
+    aspectBar.appendChild(b);
+  });
+
+  DATA.scenes.forEach(function(sc, i){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.textContent = (i + 1) + ". " + sc.heading.slice(0, 22);
+    b.addEventListener("click", function(){ t = sc.start + 0.05; draw(); });
+    sceneBar.appendChild(b);
+  });
+
+  function tick(ts){
+    if(!playing) return;
+    var dt = lastTs ? (ts - lastTs) / 1000 : 0;
+    lastTs = ts;
+    t += dt;
+    if(t >= DATA.total){ t = DATA.total; playing = false; playBtn.textContent = "Play"; }
+    draw();
+    if(playing) requestAnimationFrame(tick);
+  }
+
+  playBtn.addEventListener("click", function(){
+    if(t >= DATA.total) t = 0;
+    playing = !playing;
+    playBtn.textContent = playing ? "Pause" : "Play";
+    lastTs = 0;
+    if(playing) requestAnimationFrame(tick);
+  });
+
+  seek.addEventListener("input", function(){
+    t = (parseInt(seek.value, 10) / 1000) * DATA.total;
+    draw();
+  });
+
+  window.addEventListener("resize", fitStage);
+  chooseAspect(aspect);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+{
+  "title": "How One Tiny Seed Wakes Up",
+  "series": "Little Wonder Storybook",
+  "dateline": "NATURE STORYBOOK",
+  "lang": "en",
+  "palette": "drawing-pad",
+  "seed": 7,
+  "allow_short": true,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Seed Germination Basics",
+      "author": "Royal Botanic Gardens, Kew",
+      "year": "2024",
+      "reference": "kew.org — Seed Biology & Germination Guide"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "cover",
+      "layout": "story_cover",
+      "kicker": "CHAPTER 01",
+      "heading": "How One Tiny Seed Wakes Up",
+      "accent_word": "Tiny Seed",
+      "subtitle": "A warm crayon tale of water, sunlight, and patient little roots.",
+      "narration": "Deep under cozy brown soil, one tiny seed waits quietly for spring to knock.",
+      "props": ["buddy_bunny", "seedling_pot", "sun_smile"],
+      "margin_note": "Listen closely!",
+      "fictional_story": true,
+      "duration": 4.2
+    },
+    {
+      "id": "steps",
+      "layout": "three_steps",
+      "kicker": "THREE COZY STEPS",
+      "heading": "Water, Warmth, and Air",
+      "accent_word": "Warmth",
+      "narration": "First rain softens the seed coat, next a root reaches down, and then green leaves open to the sun.",
+      "steps": [
+        {"title": "Drink Rain", "text": "Warm water wakes up the sleepy seed inside its soft coat."},
+        {"title": "Reach Down", "text": "A gentle white root stretches into soil to anchor and sip."},
+        {"title": "Stretch Up", "text": "Two bright green leaves unfold to catch morning sunshine."}
+      ],
+      "props": ["raindrop_pair", "sun_smile"],
+      "facts": [
+        {"claim": "Most seeds need water, warmth, and oxygen to germinate", "source_id": "S1"}
+      ],
+      "margin_note": "Nature's gentle recipe",
+      "duration": 5.0
+    },
+    {
+      "id": "end",
+      "layout": "story_end",
+      "kicker": "STORY NOTE",
+      "heading": "Small Care Grows Big Wonders",
+      "accent_word": "Big Wonders",
+      "takeaway": "Water, warmth, and patience help every tiny sprout find the sun.",
+      "narration": "With a drop of rain and a ray of sun, even the smallest seed can bloom.",
+      "props": ["flower_daisy", "honeybee"],
+      "margin_note": "Keep exploring!",
+      "duration": 4.2
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "title": "Skilland Marker Sketch Quick Plan Example",
+  "language": "en",
+  "palette": "mint-paper",
+  "seed": 1,
+  "duration": 9.0,
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 3.0,
+      "text": "Pick an open-source skill matched to the task."
+    },
+    {
+      "start": 3.2,
+      "end": 6.0,
+      "text": "Every listing passes automated checks in 4 languages."
+    },
+    {
+      "start": 6.2,
+      "end": 8.8,
+      "text": "Install once and reuse it in your own agent."
+    }
+  ],
+  "effects": [
+    {
+      "type": "marker-circle",
+      "start": 0.4,
+      "end": 2.7,
+      "text": "Pick skills by task",
+      "keyword": "skills"
+    },
+    {
+      "type": "number-callout",
+      "start": 3.3,
+      "end": 5.7,
+      "value": "4",
+      "unit": "LANGUAGES",
+      "label": "EN / ZH / JA / KO"
+    }
+  ]
+}

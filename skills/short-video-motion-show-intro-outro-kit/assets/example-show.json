@@ -1,0 +1,14 @@
+{
+  "show": "Second Draft",
+  "lang": "en",
+  "host": {"name": "Mara Quill", "title": "Host and editor"},
+  "episode": {"number": 12, "title": "The messy middle"},
+  "guests": [
+    {"name": "Ilya Fenn", "title": "Editor"}
+  ],
+  "chapters": ["Opening the notebook", "The messy middle", "What we cut"],
+  "next_episode": "Cutting the first chapter",
+  "handle": "@seconddraftshow",
+  "brand": {"accent": "#2A9D8F"},
+  "options": {"lower_third_seconds": 6, "outro_seconds": 5}
+}

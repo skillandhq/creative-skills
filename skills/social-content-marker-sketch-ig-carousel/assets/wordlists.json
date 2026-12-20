@@ -1,0 +1,45 @@
+{
+  "engagement_bait": {
+    "en": [
+      "comment \"yes\"",
+      "comment yes",
+      "dm me \"",
+      "follow for follow",
+      "like and share to win",
+      "tag 3 friends",
+      "drop a fire emoji",
+      "comment below to get",
+      "100% guaranteed"
+    ],
+    "zh": [
+      "点赞必火",
+      "评论区扣1",
+      "评论扣1",
+      "互粉互赞",
+      "转发抽",
+      "私信领取",
+      "100%保证",
+      "不看后悔"
+    ],
+    "ja": [
+      "フォローバック100%",
+      "コメントしたらDM",
+      "いいねで当選"
+    ],
+    "ko": [
+      "맞팔100%",
+      "댓글 남기면 DM",
+      "무조건 떡상"
+    ]
+  },
+  "superlative_ad_claims": {
+    "zh": [
+      "全网第一",
+      "国家级",
+      "绝对最",
+      "顶级唯一",
+      "永久有效",
+      "零风险"
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "title": "Physics-Guided Graph Forecasting for Urban Heat-Island Microclimates",
+  "subtitle": "Coupling Surface Energy-Balance Priors with Multi-Scale Street-Canyon Graphs",
+  "running_title": "Physics-Guided Urban Microclimate Graphs",
+  "venue": "Journal of Applied Urban Climatology · Paper Seminar",
+  "degree": "Research Paper Presentation",
+  "output_language": "en",
+  "preset": "journal-white",
+  "size": "16:9",
+  "citation_style": "apa",
+  "target_duration_min": 15,
+  "author": "Clara Lindholm",
+  "advisor": "Prof. Martin Okafor",
+  "department": "Department of Environmental Systems",
+  "institution": "Alderwick University",
+  "lab": "Urban Microclimate Lab",
+  "date": "March 2027",
+  "contact": "c.lindholm@alderwick.example.edu",
+  "abstract": "High-resolution urban heat forecasting often sacrifices physical consistency for speed. We introduce ThermoGraph-EB, a multi-scale street-canyon graph network constrained by surface energy-balance residuals, cutting 24-hour surface temperature RMSE from 1.32 °C to 0.84 °C across 42 metropolitan districts while keeping energy-balance violations at 1.4%.",
+  "keywords": [
+    "Urban heat island",
+    "Graph neural networks",
+    "Energy-balance prior",
+    "Microclimate forecasting"
+  ],
+  "outline": [
+    {"title": "Introduction & Research Gap", "minutes": 3, "section": "§1"},
+    {"title": "Multi-Scale Graph & Energy Prior", "minutes": 4, "section": "§2"},
+    {"title": "District Benchmark & Ablation", "minutes": 5, "section": "§3"},
+    {"title": "Verified Findings & Traceability", "minutes": 2, "section": "§4"},
+    {"title": "Limitations & Future Work", "minutes": 1, "section": "§5"}
+  ],
+  "background": {
+    "motivation": [
+      "Fine-scale urban heat alerts require 250 m street-canyon forecasts, yet mesoscale WRF runs take 4.5 hours per 24-hour window [1].",
+      "Purely data-driven spatio-temporal networks run in seconds but drift during heatwaves and violate sensible-to-latent heat conservation by 5.2% [2].",
+      "Municipal cooling-center dispatch needs calibrated uncertainty alongside sub-degree peak-hour accuracy [3]."
+    ],
+    "research_questions": [
+      {"id": "RQ1", "question": "Does embedding a differentiable surface energy-balance residual reduce 24-hour temperature RMSE under heatwave extremes?", "section": "Sec. 1.2"},
+      {"id": "RQ2", "question": "How much accuracy comes from coupling street-canyon geometry edges with synoptic wind corridors?", "section": "Sec. 1.3"},
+      {"id": "RQ3", "question": "Can the model remain under 180 ms per district forecast on a single workstation GPU?", "section": "Sec. 1.4"}
+    ],
+    "margin_note": "Dataset spans 42 districts across 3 summer seasons (2023–2025; 18,400 hourly station-district pairs, Sec. 2.1)."
+  },
+  "methodology": {
+    "pillars": [
+      {
+        "heading": "Two-Scale Street Graph",
+        "section": "§2.1",
+        "items": [
+          "Local nodes encode sky-view factor, albedo, and impervious fraction at 250 m grids.",
+          "Regional edges propagate upwind advection along prevailing 10 m wind vectors [3]."
+        ]
+      },
+      {
+        "heading": "Energy-Balance Residual Layer",
+        "section": "§2.2",
+        "items": [
+          "Penalizes net radiation minus sensible, latent, and ground heat flux imbalance during training.",
+          "Zero extra inference overhead once weights converge (Sec. 2.3)."
+        ]
+      }
+    ],
+    "margin_note": "All baselines retrained under identical 2025 holdout splits and 5 random seeds (Table 1; Sec. 3.1).",
+    "setup_table_title": "Evaluation Protocol and Dataset Specifications",
+    "setup_section": "Sec. 3.1",
+    "setup_rows": [
+      ["Spatial Coverage", "42 metropolitan districts (250 m street-canyon mesh; 1,680 nodes)"],
+      ["Temporal Split", "Train 2023–2024 warm seasons; Holdout Test May–Sept 2025 (122 days)"],
+      ["Primary Metrics", "24h Surface RMSE (°C), Peak-Hour MAE (°C), Energy-Balance Violation (%)"],
+      ["Baselines & Hardware", "WRF-Urban [1], ST-GNN [2], ConvLSTM [4]; single 24 GB GPU, 5 seeds"]
+    ],
+    "setup_footnote": "Synthetic fictional benchmark dataset constructed for demonstration; all split counts verified in Sec. 3.1."
+  },
+  "results": {
+    "metrics": [
+      {
+        "name": "24h Surface Temp RMSE",
+        "value": 0.84,
+        "baseline": 1.32,
+        "unit": " °C",
+        "higher_is_better": false,
+        "decimals": 2,
+        "p_value": "p < 0.001 (paired t-test)",
+        "evidence_ref": "Table 2",
+        "stated_delta": -0.48,
+        "stated_rel_pct": -36.4
+      },
+      {
+        "name": "Peak-Hour MAE (14:00–17:00)",
+        "value": 0.62,
+        "baseline": 0.95,
+        "unit": " °C",
+        "higher_is_better": false,
+        "decimals": 2,
+        "p_value": "p < 0.001 (n = 42 districts)",
+        "evidence_ref": "Table 2",
+        "stated_delta": -0.33,
+        "stated_rel_pct": -34.7
+      },
+      {
+        "name": "Energy-Balance Violation",
+        "value": 1.4,
+        "baseline": 5.2,
+        "unit": "%",
+        "rate": true,
+        "higher_is_better": false,
+        "decimals": 1,
+        "p_value": "p < 0.01 vs ST-GNN [2]",
+        "evidence_ref": "Fig. 1",
+        "stated_delta": -3.8
+      }
+    ],
+    "margin_note": "Inference latency is 142 ms per 24h district rollout versus 4.5 hours for mesoscale WRF-Urban [1] (Table 2)."
+  },
+  "tables": [
+    {
+      "number": 2,
+      "title": "24-Hour District Forecast Benchmark on 2025 Holdout Season (42 Districts)",
+      "section": "Sec. 4.1",
+      "columns": ["Model", "24h RMSE (°C)", "Peak MAE (°C)", "EB Violation (%)", "Latency"],
+      "rows": [
+        ["WRF-Urban Physics [1]", "1.18", "0.89", "0.9", "4.5 h"],
+        ["ConvLSTM Baseline [4]", "1.46", "1.08", "6.4", "95 ms"],
+        ["ST-GNN Baseline [2]", "1.32", "0.95", "5.2", "128 ms"],
+        ["ThermoGraph-EB (Proposed)", "0.84", "0.62", "1.4", "142 ms"]
+      ],
+      "highlight_rows": [3],
+      "footnote": "Lower is better across all four metrics. Reported values are 5-seed means on May–Sept 2025 holdout (Sec. 4.1)."
+    }
+  ],
+  "figures": [
+    {
+      "number": 1,
+      "kind": "bar_chart",
+      "title": "Ablation of Graph Edges and Energy-Balance Prior on 24h RMSE",
+      "caption": "24-hour surface temperature RMSE (°C) comparing standard warm days and heatwave days (> 35 °C) across model variants.",
+      "section": "Sec. 4.2",
+      "unit": " °C",
+      "series": ["All Summer Days", "Heatwave (> 35 °C)"],
+      "items": [
+        {"label": "ST-GNN Baseline [2]", "values": [1.32, 1.84]},
+        {"label": "+ Wind Edges Only", "values": [1.11, 1.52]},
+        {"label": "+ Energy Prior Only", "values": [1.03, 1.31]},
+        {"label": "ThermoGraph-EB (Full)", "values": [0.84, 1.06]}
+      ],
+      "takeaways": [
+        "Energy-balance residual yields the largest gain during heatwaves (-0.53 °C vs baseline).",
+        "Combining wind-advection edges with energy regularization reduces error further to 1.06 °C.",
+        "Flux violation stays at 1.4% vs 5.2% in unconstrained ST-GNN [2]."
+      ]
+    }
+  ],
+  "conclusions": [
+    {
+      "id": "C1",
+      "claim": "ThermoGraph-EB lowers 24-hour surface temperature RMSE by 0.48 °C (-36.4%) and peak-hour MAE by 0.33 °C over ST-GNN.",
+      "evidence_refs": ["Table 2", "Sec. 4.1"],
+      "metric_summary": "0.84 vs 1.32 °C RMSE"
+    },
+    {
+      "id": "C2",
+      "claim": "Differentiable energy-balance regularization cuts flux violation by 3.8 pp and delivers the steepest error drop under > 35 °C heatwaves.",
+      "evidence_refs": ["Fig. 1", "Table 2", "Sec. 4.2"],
+      "metric_summary": "1.4% vs 5.2% violation"
+    },
+    {
+      "id": "C3",
+      "claim": "Full 24-hour district forecasts complete in 142 ms on a single 24 GB GPU while preserving physical consistency across 42 districts.",
+      "evidence_refs": ["Table 1", "Table 2", "Sec. 4.3"],
+      "metric_summary": "142 ms vs 4.5 h WRF"
+    }
+  ],
+  "limitations_future": {
+    "limitations": [
+      "Training data covers warm-season dry and humid regimes only; winter snow-albedo transitions remain untested (Sec. 5.1).",
+      "Anthropogenic waste-heat schedules rely on hourly district proxies rather than live building HVAC telemetry (Sec. 5.1)."
+    ],
+    "future_work": [
+      "Couple satellite thermal infrared assimilation to generalize to cities lacking dense street sensors (Sec. 5.2).",
+      "Extend the residual layer to coastal sea-breeze moisture advection in multi-city transfer trials (Sec. 5.2)."
+    ]
+  },
+  "references": [
+    {
+      "id": 1,
+      "authors": ["H. Takahashi", "M. Lindstrom"],
+      "year": 2023,
+      "title": "High-resolution mesoscale urban canopy modeling under extreme heat",
+      "venue": "Journal of Applied Urban Climatology",
+      "doc_type": "J",
+      "volume": "31",
+      "issue": "4",
+      "pages": "412-429"
+    },
+    {
+      "id": 2,
+      "authors": ["S. Patel", "L. Gomez", "R. Park"],
+      "year": 2024,
+      "title": "Spatio-temporal graph networks for metropolitan temperature nowcasting",
+      "venue": "Proceedings of Climate Informatics",
+      "doc_type": "C",
+      "pages": "88-97"
+    },
+    {
+      "id": 3,
+      "authors": ["A. Kovacs", "J. Wu"],
+      "year": 2025,
+      "title": "Street-canyon wind corridors and municipal heat-action thresholds",
+      "venue": "Urban Climate Systems",
+      "doc_type": "J",
+      "volume": "19",
+      "issue": "2",
+      "pages": "145-162"
+    },
+    {
+      "id": 4,
+      "authors": ["D. Morales"],
+      "year": 2022,
+      "title": "Convolutional recurrent architectures for gridded urban weather fields",
+      "venue": "Environmental Computing Letters",
+      "doc_type": "J",
+      "volume": "8",
+      "issue": "1",
+      "pages": "23-35"
+    }
+  ],
+  "backup_slides": [
+    {
+      "code": "B1",
+      "kind": "qa",
+      "title": "Q&A: Sensitivity to Energy-Residual Weight",
+      "question": "How sensitive is forecast accuracy to the energy-balance penalty weight lambda?",
+      "answer": [
+        "Across lambda in [0.05, 0.25], 24-hour RMSE varies by less than 0.04 °C while flux violation stays below 1.8%.",
+        "Only lambda > 0.60 over-constrains local canopy variance and raises peak-hour MAE to 0.78 °C."
+      ],
+      "evidence_refs": ["Table S1", "Sec. 4.4"]
+    },
+    {
+      "code": "B2",
+      "kind": "table",
+      "title": "Hyperparameter Sensitivity of Energy-Balance Weight",
+      "section": "Appendix A",
+      "columns": ["Penalty Weight (lambda)", "24h RMSE (°C)", "Peak MAE (°C)", "EB Violation (%)"],
+      "rows": [
+        ["0.00 (Unconstrained)", "1.11", "0.81", "4.9"],
+        ["0.10 (Default)", "0.84", "0.62", "1.4"],
+        ["0.25", "0.87", "0.64", "1.1"],
+        ["0.60", "0.96", "0.78", "0.8"]
+      ],
+      "highlight_rows": [1],
+      "footnote": "Selected default lambda = 0.10 balances accuracy and physical flux consistency (Appendix A)."
+    }
+  ]
+}

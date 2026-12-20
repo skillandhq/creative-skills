@@ -1,0 +1,219 @@
+{
+  "schema": "skilland.crayon-kids-story-video/1",
+  "style": "crayon-kids-story",
+  "name_zh": "蜡笔童趣",
+  "name_en": "Crayon Kids Story",
+  "spec": "references/style-spec.md",
+  "aspects": {
+    "16x9": {
+      "width": 1920,
+      "height": 1080,
+      "safe": [68, 76, 174, 76],
+      "caption_bottom": 42,
+      "caption_max_chars_en": 52,
+      "caption_max_chars_cjk": 22
+    },
+    "9x16": {
+      "width": 1080,
+      "height": 1920,
+      "safe": [196, 148, 456, 72],
+      "caption_bottom": 292,
+      "caption_max_chars_en": 28,
+      "caption_max_chars_cjk": 13
+    }
+  },
+  "palettes": {
+    "drawing-pad": {
+      "name_en": "Warm Drawing Pad",
+      "name_zh": "暖白图画纸",
+      "paper": "#FFFDF7",
+      "card": "#FFFFFF",
+      "cream": "#FFF6E0",
+      "mottle": "#E8D9B5",
+      "ink": "#222A3A",
+      "muted": "#4A5568",
+      "accent": "#C8332B",
+      "accent_fill": "#CE372F",
+      "on_accent": "#FFFFFF",
+      "crayon_red": "#C8332B",
+      "crayon_red_fill": "#CE372F",
+      "crayon_yellow": "#F7C948",
+      "crayon_yellow_ink": "#8A5300",
+      "crayon_blue": "#1E5FB0",
+      "crayon_blue_fill": "#256FC7",
+      "crayon_green": "#1E6E3E",
+      "crayon_green_fill": "#237A46",
+      "crayon_orange": "#AD4E08",
+      "crayon_orange_fill": "#C45A0D",
+      "tint_red": "#FFF0EE",
+      "tint_yellow": "#FFF9E2",
+      "tint_blue": "#EEF5FF",
+      "tint_green": "#ECF9F0",
+      "rule": "#C5D0DC"
+    },
+    "cream-sketch": {
+      "name_en": "Cream Sketchbook",
+      "name_zh": "奶油素描纸",
+      "paper": "#FBF5E8",
+      "card": "#FFFDF9",
+      "cream": "#F4EBD6",
+      "mottle": "#D8C5A0",
+      "ink": "#252422",
+      "muted": "#524E47",
+      "accent": "#BE2E26",
+      "accent_fill": "#C8342C",
+      "on_accent": "#FFFFFF",
+      "crayon_red": "#BE2E26",
+      "crayon_red_fill": "#C8342C",
+      "crayon_yellow": "#F5C23B",
+      "crayon_yellow_ink": "#824D00",
+      "crayon_blue": "#1B58A6",
+      "crayon_blue_fill": "#2368BD",
+      "crayon_green": "#1B683A",
+      "crayon_green_fill": "#217542",
+      "crayon_orange": "#A64806",
+      "crayon_orange_fill": "#BE540A",
+      "tint_red": "#FDF0ED",
+      "tint_yellow": "#FCF5DC",
+      "tint_blue": "#EDF4FC",
+      "tint_green": "#ECF7EE",
+      "rule": "#C9BEA9"
+    },
+    "sky-notebook": {
+      "name_en": "Sky Pastel Pad",
+      "name_zh": "浅蓝画本纸",
+      "paper": "#F5F9FF",
+      "card": "#FFFFFF",
+      "cream": "#E8F1FC",
+      "mottle": "#C5D8F0",
+      "ink": "#1E2A3B",
+      "muted": "#49586E",
+      "accent": "#1A5AA8",
+      "accent_fill": "#226AC0",
+      "on_accent": "#FFFFFF",
+      "crayon_red": "#C22F28",
+      "crayon_red_fill": "#CA352E",
+      "crayon_yellow": "#F5C742",
+      "crayon_yellow_ink": "#855000",
+      "crayon_blue": "#1A5AA8",
+      "crayon_blue_fill": "#226AC0",
+      "crayon_green": "#1C6B3C",
+      "crayon_green_fill": "#217844",
+      "crayon_orange": "#A84B07",
+      "crayon_orange_fill": "#BF570C",
+      "tint_red": "#FFF1F0",
+      "tint_yellow": "#FFF9E5",
+      "tint_blue": "#EBF3FE",
+      "tint_green": "#EBF8F0",
+      "rule": "#BDD0E8"
+    }
+  },
+  "fonts": {
+    "latin": [
+      {
+        "key": "display",
+        "family": "Fredoka",
+        "weights": [600, 700],
+        "alternates": ["Baloo 2", "Nunito"],
+        "purpose": "chunky rounded storybook headlines and chapter titles",
+        "download": "fonts.google.com/specimen/Fredoka"
+      },
+      {
+        "key": "figure",
+        "family": "Baloo 2",
+        "weights": [700, 800],
+        "alternates": ["Fredoka"],
+        "purpose": "playful rounded numbers, fact callouts, and step badges",
+        "download": "fonts.google.com/specimen/Baloo+2"
+      },
+      {
+        "key": "body",
+        "family": "Nunito",
+        "weights": [400, 700],
+        "alternates": ["Quicksand", "Noto Sans"],
+        "purpose": "friendly rounded story narration text, labels, and captions",
+        "download": "fonts.google.com/specimen/Nunito"
+      },
+      {
+        "key": "hand",
+        "family": "Patrick Hand",
+        "weights": [400],
+        "alternates": ["Caveat", "Kalam"],
+        "purpose": "warm hand-lettered crayon margin notes and side remarks",
+        "download": "fonts.google.com/specimen/Patrick+Hand"
+      }
+    ],
+    "cjk": {
+      "zh": [
+        {
+          "key": "cjk-display",
+          "family": "Noto Sans SC",
+          "weights": [700],
+          "purpose": "Simplified Chinese storybook headlines",
+          "download": "fonts.google.com/noto/specimen/Noto+Sans+SC"
+        },
+        {
+          "key": "cjk-body",
+          "family": "Noto Sans SC",
+          "weights": [400, 700],
+          "purpose": "Simplified Chinese story copy, badges, and captions",
+          "download": "fonts.google.com/noto/specimen/Noto+Sans+SC"
+        }
+      ],
+      "ja": [
+        {
+          "key": "cjk-display",
+          "family": "Noto Sans JP",
+          "weights": [700],
+          "purpose": "Japanese storybook headlines",
+          "download": "fonts.google.com/noto/specimen/Noto+Sans+JP"
+        },
+        {
+          "key": "cjk-body",
+          "family": "Noto Sans JP",
+          "weights": [400, 700],
+          "purpose": "Japanese story copy, badges, and captions",
+          "download": "fonts.google.com/noto/specimen/Noto+Sans+JP"
+        }
+      ],
+      "ko": [
+        {
+          "key": "cjk-display",
+          "family": "Noto Sans KR",
+          "weights": [700],
+          "purpose": "Korean storybook headlines",
+          "download": "fonts.google.com/noto/specimen/Noto+Sans+KR"
+        },
+        {
+          "key": "cjk-body",
+          "family": "Noto Sans KR",
+          "weights": [400, 700],
+          "purpose": "Korean story copy, badges, and captions",
+          "download": "fonts.google.com/noto/specimen/Noto+Sans+KR"
+        }
+      ]
+    }
+  },
+  "crayon": {
+    "stroke_width": 6.0,
+    "jitter": 2.4,
+    "corner_radius": 26
+  },
+  "limits": {
+    "min_scenes": 3,
+    "max_scenes": 8,
+    "min_duration_s": 30.0,
+    "max_duration_s": 90.0,
+    "sources_min_hold_s": 4.0,
+    "max_accent_share": 0.24,
+    "min_contrast_body": 4.5,
+    "fps": 30
+  },
+  "motion": {
+    "page_turn_s": 0.38,
+    "crayon_draw_s": 0.50,
+    "prop_bounce_s": 0.36,
+    "boil_fps": 5,
+    "caption_fade_s": 0.14
+  }
+}

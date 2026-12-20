@@ -1,0 +1,54 @@
+{
+  "id": "broadcast-desk",
+  "name": {"en": "Broadcast Desk", "zh": "新闻台"},
+  "beat_ms": 500,
+  "palettes": {
+    "main": {"stage": "#0F1B2D", "blue": "#0A3D91", "white": "#FFFFFF", "accent": "#D62828", "titlebar": "#F2F4F8",
+             "backing": "#072B66", "ink": "#0F1B2D", "muted": "#8FB3E8", "highlight": "#FFFFFF"},
+    "orange": {"stage": "#0F1B2D", "blue": "#0A3D91", "white": "#FFFFFF", "accent": "#F77F00", "titlebar": "#F2F4F8",
+               "backing": "#072B66", "ink": "#0F1B2D", "muted": "#8FB3E8", "highlight": "#FFFFFF"},
+    "forest": {"stage": "#0B1D15", "blue": "#1B4332", "white": "#FFFFFF", "accent": "#D62828", "titlebar": "#F2F4F8",
+               "backing": "#10291F", "ink": "#0F1B2D", "muted": "#95C7AE", "highlight": "#FFFFFF"}
+  },
+  "palette_order": ["main", "orange", "forest"],
+  "text_pairs": [
+    {"text": "white", "fill": "blue"},
+    {"text": "ink", "fill": "titlebar"},
+    {"text": "white", "fill": "backing"},
+    {"text": "on_accent", "fill": "accent", "adjust": "fill", "light": "white", "dark": "ink"}
+  ],
+  "fonts": {
+    "display": {"latin": ["IBM Plex Sans Condensed", 700], "zh": [["Noto Sans SC", 900]],
+                "ja": [["IBM Plex Sans JP", 700], ["Noto Sans JP", 700]], "ko": [["IBM Plex Sans KR", 700], ["Noto Sans KR", 700]]},
+    "name": {"latin": ["IBM Plex Sans Condensed", 700], "zh": [["Noto Sans SC", 700]],
+             "ja": [["IBM Plex Sans JP", 700], ["Noto Sans JP", 700]], "ko": [["IBM Plex Sans KR", 700], ["Noto Sans KR", 700]]},
+    "label": {"latin": ["IBM Plex Sans Condensed", 600], "zh": [["Noto Sans SC", 700]],
+              "ja": [["IBM Plex Sans JP", 600], ["Noto Sans JP", 700]], "ko": [["IBM Plex Sans KR", 600], ["Noto Sans KR", 700]]},
+    "text": {"latin": ["IBM Plex Sans", 500], "zh": [["Noto Sans SC", 500]],
+             "ja": [["IBM Plex Sans JP", 500], ["Noto Sans JP", 500]], "ko": [["IBM Plex Sans KR", 500], ["Noto Sans KR", 500]]},
+    "mono": {"latin": ["IBM Plex Mono", 600], "zh": [["Noto Sans SC", 700]], "ja": [["Noto Sans JP", 700]],
+             "ko": [["Noto Sans KR", 700]]}
+  },
+  "uppercase_display": false,
+  "sizes": {
+    "16x9": {"show": 128, "subtitle": 40, "name": [56, 48, 44], "title": [34, 30], "roman": 26, "chapter_no": 120,
+             "chapter_title": 80, "corner_no": 64, "corner_title": 48, "tag": 26, "bug": 26, "outro_line": 96, "outro_small": 40},
+    "9x16": {"show": 112, "subtitle": 40, "name": [60, 52, 46], "title": [36, 32], "roman": 28, "chapter_no": 120,
+             "chapter_title": 76, "corner_no": 64, "corner_title": 48, "tag": 28, "bug": 28, "outro_line": 88, "outro_small": 40}
+  },
+  "layout": {
+    "16x9": {"lead": [0, 600, 1920, 24], "panel": [96, 340, 1728, 260], "whitebar": [96, 624, 1100, 80],
+             "epblock": [1208, 624, 200, 80], "tag": [96, 744, 220, 40], "namebar": [96, 784, 760, 72],
+             "titlebar": [96, 856, 760, 44], "lt_top_min": 700, "chapter_full": [0, 440, 1920, 200],
+             "chapter_block": 200, "chapter_corner": [96, 96, 820, 120], "bug": [96, 54, 300, 56]},
+    "9x16": {"lead": [0, 960, 1080, 20], "panel": [72, 600, 936, 360], "whitebar": [72, 980, 840, 80],
+             "epblock": [72, 1072, 220, 64], "tag": [72, 980, 240, 40], "namebar": [72, 1020, 840, 76],
+             "titlebar": [72, 1096, 840, 50], "lt_top_min": 940, "chapter_full": [0, 760, 1080, 240],
+             "chapter_block": 200, "chapter_corner": [72, 240, 936, 140], "bug": [72, 236, 300, 56]}
+  },
+  "motion": {"push_ms": 360, "push_ease": [0.16, 1, 0.3, 1], "stagger_ms": 80, "text_delay_ms": 60, "text_shift": 24,
+             "lead_ms": 240, "out_ms": 280, "out_ease": [0.7, 0, 0.84, 0], "out_stagger_ms": 60, "exit_ms": 4200,
+             "sweep_ms": 400},
+  "variation": {"bar_order": ["red-blue-white", "blue-red-white"], "chevron": ["on", "off"], "bug_corner": ["left", "right"]},
+  "accent_under_text": true
+}

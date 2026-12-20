@@ -1,0 +1,95 @@
+{
+  "lang": "en",
+  "palette": "mint-paper",
+  "handle": "@studio.notes",
+  "series": "LEARNING NOTES",
+  "topic": "3 Habits for Better Study Notes",
+  "cover": {
+    "eyebrow": "STUDY PLAYBOOK",
+    "title": "3 Habits for *Better Study Notes*",
+    "subtitle": "Turn messy lecture scribbles into clean pages you can review in two minutes.",
+    "hook_note": "3 quick habits + 1 recap sheet at the end",
+    "figure": "pointing",
+    "icon": "pen"
+  },
+  "points": [
+    {
+      "layout": "sticky-callout",
+      "tag": "HABIT 01",
+      "title": "Write *One Idea* per Block",
+      "body": "Split every dense paragraph into a single crisp claim with white space around it so your eyes can scan fast.",
+      "bullets": [
+        "One heading per concept, never three mixed topics",
+        "Leave a wide margin for questions you notice later"
+      ],
+      "sticky_label": "Quick rule",
+      "sticky_note": "If a block needs two titles, split it into two cards.",
+      "circle_word": "1 IDEA",
+      "figure": "lightbulb",
+      "icon": "lightbulb"
+    },
+    {
+      "layout": "compare-notes",
+      "tag": "HABIT 02",
+      "title": "Mark Only the *Key Phrase*",
+      "body": "Highlighting every sentence hides the signal. Circle one trigger word and underline one takeaway per page.",
+      "avoid_label": "Skip this",
+      "avoid_items": [
+        "Painting whole paragraphs in neon ink",
+        "Copying slides word-for-word without filtering"
+      ],
+      "prefer_label": "Do this",
+      "prefer_items": [
+        "Highlight the single verb or rule that decides action",
+        "Add a 6-word margin note in your own words"
+      ],
+      "sticky_label": "Memory cue",
+      "sticky_note": "Less ink on the page makes the real cue pop immediately.",
+      "figure": "compare",
+      "icon": "target"
+    },
+    {
+      "layout": "sketch-steps",
+      "tag": "HABIT 03",
+      "title": "Close with a *3-Step Review*",
+      "body": "Spend two minutes right after class turning raw notes into a mini checklist you will actually revisit.",
+      "steps": [
+        { "title": "Read once", "detail": "Spot the core claim", "icon": "book" },
+        { "title": "Box the rule", "detail": "Draw one frame around it", "icon": "pen" },
+        { "title": "Quiz yourself", "detail": "Cover notes and recall", "icon": "checklist" }
+      ],
+      "sticky_label": "Try tonight",
+      "sticky_note": "Reviewing within 24 hours locks concepts in before details fade.",
+      "figure": "checklist",
+      "icon": "checklist"
+    }
+  ],
+  "summary": {
+    "eyebrow": "QUICK RECAP",
+    "title": "Your *3-Habit* Note Checklist",
+    "items": [
+      "Keep one clear idea inside each block",
+      "Highlight one key phrase instead of whole paragraphs",
+      "Finish with a quick 3-step recall check"
+    ],
+    "cta_title": "Save this sheet for your next study session",
+    "cta_detail": "Which habit will you try on your next page of notes?",
+    "figure": "waving"
+  },
+  "copy": {
+    "instagram_caption": "Messy notes feel productive while writing, then impossible to review a week later.\n\nTry these three marker-sketch habits next time you take notes:\n1. One idea per block with room to breathe.\n2. Highlight only the single phrase that triggers recall.\n3. Close with a 3-step self-quiz while the topic is fresh.\n\nSave this carousel for your next study block or team workshop.",
+    "hashtags": ["#StudyNotes", "#VisualNotes", "#Sketchnotes", "#LearningHabits"],
+    "threads_post": "3 simple note-taking habits that make review twice as fast: 1) one idea per block, 2) highlight one phrase instead of a full paragraph, 3) end with a 2-minute recall check. Save the visual checklist for your next session.",
+    "alt_texts": [
+      "Cover slide on warm cream dot paper titled 3 Habits for Better Study Notes with a hand-drawn stick figure pointing to a yellow sticky note.",
+      "Point 1 slide titled Write One Idea per Block with two short tips, a circled 1 IDEA stamp, a stick figure with a lightbulb doodle, and a sticky note.",
+      "Point 2 slide titled Mark Only the Key Phrase comparing Skip this against Do this in two hand-drawn boxes with a yellow sticky note below.",
+      "Point 3 slide titled Close with a 3-Step Review showing three connected hand-drawn step boxes: Read once, Box the rule, and Quiz yourself.",
+      "Closing recap slide titled Your 3-Habit Note Checklist listing all three habits with marker checkmarks and a waving stick figure beside a save reminder."
+    ]
+  },
+  "ai_disclosure": {
+    "uses_photorealistic_ai_images": false,
+    "note": "All slides are rendered locally from vector code and typography; no AI-generated photorealistic imagery is used."
+  }
+}

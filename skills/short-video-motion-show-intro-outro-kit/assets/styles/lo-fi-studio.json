@@ -1,0 +1,51 @@
+{
+  "id": "lo-fi-studio",
+  "name": {"en": "Lo-fi Studio", "zh": "低保真工作室"},
+  "beat_ms": 600,
+  "palettes": {
+    "main": {"stage": "#3D405B", "indigo": "#3D405B", "cream": "#F4F1DE", "accent": "#F2CC8F", "terracotta": "#E07A5F",
+             "sage": "#81B29A", "dark": "#2B2D42", "muted": "#BBB9CB", "muted_light": "#4B4E6B"},
+    "aqua": {"stage": "#3D405B", "indigo": "#3D405B", "cream": "#F4F1DE", "accent": "#A8DADC", "terracotta": "#E07A5F",
+             "sage": "#81B29A", "dark": "#2B2D42", "muted": "#BBB9CB", "muted_light": "#4B4E6B"},
+    "cocoa": {"stage": "#4A3F35", "indigo": "#4A3F35", "cream": "#F4F1DE", "accent": "#F2CC8F", "terracotta": "#E07A5F",
+              "sage": "#81B29A", "dark": "#2E2620", "muted": "#C8BBAE", "muted_light": "#584C42"}
+  },
+  "palette_order": ["main", "aqua", "cocoa"],
+  "text_pairs": [
+    {"text": "cream", "fill": "dark"},
+    {"text": "muted", "fill": "dark"},
+    {"text": "indigo", "fill": "cream"},
+    {"text": "muted_light", "fill": "cream"},
+    {"text": "on_accent", "fill": "accent", "adjust": "fill", "light": "cream", "dark": "dark"}
+  ],
+  "fonts": {
+    "display": {"latin": ["Quicksand", 700], "zh": [["LXGW WenKai", 700], ["Noto Serif SC", 600]],
+                "ja": [["Klee One", 600], ["Noto Sans JP", 600]], "ko": [["Gowun Dodum", 400], ["Noto Sans KR", 600]]},
+    "name": {"latin": ["Quicksand", 600], "zh": [["LXGW WenKai", 700], ["Noto Serif SC", 600]],
+             "ja": [["Klee One", 600], ["Noto Sans JP", 600]], "ko": [["Gowun Dodum", 400], ["Noto Sans KR", 600]]},
+    "text": {"latin": ["Quicksand", 500], "zh": [["LXGW WenKai", 400], ["Noto Serif SC", 500]],
+             "ja": [["Klee One", 400], ["Noto Sans JP", 500]], "ko": [["Gowun Dodum", 400], ["Noto Sans KR", 500]]}
+  },
+  "uppercase_display": false,
+  "sizes": {
+    "16x9": {"show": 120, "subtitle": 44, "name": [56, 48, 44], "title": [34, 30], "roman": 28, "chapter_no": 140,
+             "chapter_title": 80, "corner_no": 80, "corner_title": 48, "tag": 28, "initials": 30, "outro_line": 88, "outro_small": 38},
+    "9x16": {"show": 112, "subtitle": 44, "name": [60, 52, 46], "title": [36, 32], "roman": 28, "chapter_no": 140,
+             "chapter_title": 76, "corner_no": 80, "corner_title": 48, "tag": 28, "initials": 32, "outro_line": 84, "outro_small": 38}
+  },
+  "layout": {
+    "16x9": {"card": [410, 340, 1100, 360], "host": [410, 728, 1100, 76], "outro_card": [410, 190, 1100, 320],
+             "outro_strip": [410, 540, 1100, 72], "lt": [96, 750, 760, 150], "lt_top_min": 700,
+             "chapter_full": [460, 300, 1000, 420], "chapter_corner": [96, 96, 820, 300]},
+    "9x16": {"card": [72, 640, 936, 480], "host": [72, 1150, 936, 80], "outro_card": [72, 420, 936, 420],
+             "outro_strip": [72, 870, 936, 80], "lt": [72, 980, 840, 170], "lt_top_min": 940,
+             "chapter_full": [72, 660, 936, 560], "chapter_corner": [72, 240, 936, 320]}
+  },
+  "motion": {"pop_ms": 500, "pop_ease": [0.34, 1.4, 0.64, 1], "pop_from": 0.9, "pop_rotate": -2.0, "sticker_ms": 360,
+             "sticker_stagger_ms": 120, "float_px": 4, "float_deg": 1.0, "float_ms": 3000, "sparkle_deg": 20,
+             "out_ms": 300, "out_ease": [0.55, 0, 1, 0.45], "out_stagger_ms": 80, "exit_ms": 4300, "lt_pop_ms": 420},
+  "variation": {"stickers": ["sparkle-squiggle-leaf", "dots-sparkle-leaf", "squiggle-dots-sparkle"],
+                "tilt": ["-3/2/-1", "2/-2/1"], "initials": ["accent", "sage", "terracotta"]},
+  "card_choice": {"dark_at_or_above": 60, "light_at_or_below": 40},
+  "accent_under_text": true
+}

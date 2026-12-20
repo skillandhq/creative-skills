@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "id": "marker-emphasis",
+  "name": "Marker Sketch Emphasis",
+  "summary": "Hand-drawn marker sketch and warm paper emphasis pack: bold charcoal marker strokes, mint highlighter swipes, hand-drawn ovals, taped sticky checklists, circled number callouts, coral cross-out contrasts, and behind-subject brush banners.",
+  "palettes": {
+    "mint-paper": {
+      "name": "Mint & Warm Paper",
+      "paper": "#FAF6EE",
+      "paper_alt": "#F2EBDD",
+      "ink": "#1C1E21",
+      "muted": "#525860",
+      "marker": "#7CE8B9",
+      "marker_soft": "#B9F5DA",
+      "accent": "#0D7A54",
+      "accent_ink": "#FAF6EE",
+      "sticky": "#FFF0A6",
+      "sticky_border": "#1C1E21",
+      "tape": "#E4DAC3",
+      "coral": "#C93B2B",
+      "compare_old": "#EFE9DC",
+      "compare_old_ink": "#4A4E54",
+      "outline": "#1C1E21",
+      "plate": "#F4EFE4",
+      "caption_bg": "#1C1E21",
+      "caption_ink": "#FAF6EE"
+    },
+    "butter-notebook": {
+      "name": "Butter Sticky & Sky Marker",
+      "paper": "#FDF9F0",
+      "paper_alt": "#F5EDDC",
+      "ink": "#1F1B18",
+      "muted": "#5A524B",
+      "marker": "#FDE047",
+      "marker_soft": "#FEF08A",
+      "accent": "#1D5FA8",
+      "accent_ink": "#FDF9F0",
+      "sticky": "#CFEFFF",
+      "sticky_border": "#1F1B18",
+      "tape": "#E8DFC8",
+      "coral": "#C7382D",
+      "compare_old": "#F1EAE0",
+      "compare_old_ink": "#524B44",
+      "outline": "#1F1B18",
+      "plate": "#F6F1E4",
+      "caption_bg": "#1F1B18",
+      "caption_ink": "#FDF9F0"
+    },
+    "kraft-chalk": {
+      "name": "Kraft Sketchbook & Mint",
+      "paper": "#F2E9DA",
+      "paper_alt": "#E7DAC5",
+      "ink": "#181A1F",
+      "muted": "#4D4842",
+      "marker": "#6EE7C8",
+      "marker_soft": "#A7F3D0",
+      "accent": "#A83A16",
+      "accent_ink": "#FFFDF8",
+      "sticky": "#FFFDF5",
+      "sticky_border": "#181A1F",
+      "tape": "#D9CCB5",
+      "coral": "#BD3227",
+      "compare_old": "#E8DFCF",
+      "compare_old_ink": "#4B4640",
+      "outline": "#181A1F",
+      "plate": "#EDE3D2",
+      "caption_bg": "#181A1F",
+      "caption_ink": "#FAF6EE"
+    }
+  },
+  "accent_min_contrast": 4.5,
+  "ink_min_contrast": 10.0,
+  "motion": {
+    "lead_frames": 2,
+    "min_effect_seconds": 0.70,
+    "max_effect_seconds": 6.50,
+    "min_gap_seconds": 0.25,
+    "sketch_enter_ms": 220,
+    "paper_snap_ms": 190,
+    "exit_ms": 160,
+    "stroke_draw_ratio": 0.42,
+    "metric_count_ratio": 0.44,
+    "compare_flip_ratio": 0.44,
+    "behind_scale_from": 0.84,
+    "curves": {
+      "sketch": [0.28, 1.38, 0.58, 1.0],
+      "paper": [0.18, 1.0, 0.32, 1.0],
+      "exit": [0.55, 0.0, 1.0, 0.45]
+    }
+  },
+  "effects": {
+    "marker-sheet": {
+      "code": "M1",
+      "label": "Full-Paper Marker Takeover",
+      "zh": "满屏手绘宣纸声明",
+      "max_chars_en": 54,
+      "max_chars_cjk": 24,
+      "fullscreen": true
+    },
+    "marker-circle": {
+      "code": "M2",
+      "label": "Marker Circle & Highlight Pop",
+      "zh": "马克笔圈画重点",
+      "max_words": 6,
+      "fullscreen": false
+    },
+    "sticky-checklist": {
+      "code": "M3",
+      "label": "Sticky-Note Step Checklist",
+      "zh": "便签纸逐条勾选",
+      "max_items": 4,
+      "fullscreen": false
+    },
+    "number-callout": {
+      "code": "M4",
+      "label": "Hand-Circled Metric Sketch",
+      "zh": "手绘圈数放大卡",
+      "max_label_en": 36,
+      "max_label_cjk": 18,
+      "fullscreen": false
+    },
+    "paper-compare": {
+      "code": "M5",
+      "label": "Cross-Out & Sticky Reversal",
+      "zh": "红笔划掉对比反转",
+      "max_side_en": 34,
+      "max_side_cjk": 16,
+      "fullscreen": false
+    },
+    "behind-subject": {
+      "code": "M6",
+      "label": "Behind-Subject Marker Banner",
+      "zh": "人物后手绘大字",
+      "max_chars_en": 28,
+      "max_chars_cjk": 12,
+      "fullscreen": false,
+      "supports_greenscreen": true
+    }
+  },
+  "canvases": {
+    "9x16": {
+      "width": 1080,
+      "height": 1920,
+      "safe_box": [72, 220, 936, 1400],
+      "right_ui_keepout": [936, 700, 1080, 1520],
+      "caption_box": [72, 1430, 936, 1650],
+      "caption_font_size": 42,
+      "caption_max_lines": 2,
+      "face_margin": 36,
+      "zones": {
+        "top": [72, 240, 936, 680],
+        "middle": [72, 680, 936, 1110],
+        "lower": [72, 990, 936, 1395]
+      },
+      "behind_box": [48, 280, 1032, 1080]
+    },
+    "16x9": {
+      "width": 1920,
+      "height": 1080,
+      "safe_box": [96, 84, 1824, 872],
+      "right_ui_keepout": null,
+      "caption_box": [160, 888, 1760, 1024],
+      "caption_font_size": 42,
+      "caption_max_lines": 2,
+      "face_margin": 36,
+      "zones": {
+        "center": [240, 120, 1680, 825],
+        "left": [96, 140, 870, 825],
+        "right": [1050, 140, 1824, 825],
+        "top": [160, 96, 1760, 468],
+        "lower": [160, 470, 1760, 858]
+      },
+      "behind_box": [80, 120, 1840, 820]
+    }
+  },
+  "line_limits": {
+    "en": {"max_chars_9x16": 26, "max_chars_16x9": 44, "max_cps": 22.0},
+    "zh": {"max_chars_9x16": 14, "max_chars_16x9": 22, "max_cps": 12.0},
+    "ja": {"max_chars_9x16": 15, "max_chars_16x9": 24, "max_cps": 13.0},
+    "ko": {"max_chars_9x16": 16, "max_chars_16x9": 26, "max_cps": 14.0}
+  },
+  "green_screen": {
+    "similarity": 0.14,
+    "blend": 0.08,
+    "despill_mix": 0.65,
+    "despill_expand": 0.12,
+    "corner_patch": 64,
+    "min_green_delta": 32,
+    "fringe_limit": 0.02
+  },
+  "seeds": [
+    {"id": 1, "palette": "mint-paper", "tilt_deg": -1.8, "tape_style": "corner", "doodle": "lightbulb"},
+    {"id": 2, "palette": "butter-notebook", "tilt_deg": 1.6, "tape_style": "top", "doodle": "pointer"},
+    {"id": 3, "palette": "kraft-chalk", "tilt_deg": -1.2, "tape_style": "double", "doodle": "spark"}
+  ]
+}

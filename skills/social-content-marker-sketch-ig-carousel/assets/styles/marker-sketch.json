@@ -1,0 +1,171 @@
+{
+  "style_id": "marker-sketch-ig-carousel",
+  "style_name": {
+    "en": "Marker Sketch Instagram Explainer Carousel",
+    "zh": "马克笔手绘 · Instagram 知识轮播"
+  },
+  "version": "0.9.0",
+  "ratios": {
+    "3x4": { "width": 1080, "height": 1440, "label": "3:4 Tall Portrait (Instagram max vertical & profile grid)" },
+    "4x5": { "width": 1080, "height": 1350, "label": "4:5 Feed Portrait (Instagram feed & Threads)" }
+  },
+  "safe_zones": {
+    "top_right_keepout": { "width": 160, "height": 100, "note": "Instagram slide counter pill" },
+    "bottom_left_keepout": { "width": 120, "height": 120, "note": "Instagram tag / audio badge" },
+    "grid_3x4_crop_on_4x5": {
+      "left_px": 34,
+      "right_px": 1046,
+      "safe_inset_px": 20,
+      "note": "Center 1012px of 1080x1350 matches 3:4 profile grid crop"
+    }
+  },
+  "typography": {
+    "floors_px": {
+      "headline_min": 50,
+      "body_min": 30,
+      "sticky_min": 28,
+      "label_min": 24
+    },
+    "fonts": {
+      "marker": {
+        "family": "Caveat Brush",
+        "weights": [400],
+        "alternates": ["Caveat", "Kalam"],
+        "download": "fonts.google.com/specimen/Caveat+Brush",
+        "license": "SIL OFL 1.1"
+      },
+      "note": {
+        "family": "Patrick Hand",
+        "weights": [400],
+        "alternates": ["Caveat", "Kalam", "Gochi Hand"],
+        "download": "fonts.google.com/specimen/Patrick+Hand",
+        "license": "SIL OFL 1.1"
+      },
+      "body": {
+        "family": "Nunito",
+        "weights": [400, 600, 700],
+        "alternates": ["Plus Jakarta Sans", "Inter"],
+        "download": "fonts.google.com/specimen/Nunito",
+        "license": "SIL OFL 1.1"
+      },
+      "cjk": {
+        "zh": {
+          "family": "Noto Sans SC",
+          "weights": [400, 700],
+          "alternates": ["LXGW WenKai", "ZCOOL KuaiLe"],
+          "download": "fonts.google.com/noto/specimen/Noto+Sans+SC",
+          "license": "SIL OFL 1.1"
+        },
+        "ja": {
+          "family": "Noto Sans JP",
+          "weights": [400, 700],
+          "alternates": ["Yusei Magic", "Zen Maru Gothic"],
+          "download": "fonts.google.com/noto/specimen/Noto+Sans+JP",
+          "license": "SIL OFL 1.1"
+        },
+        "ko": {
+          "family": "Noto Sans KR",
+          "weights": [400, 700],
+          "alternates": ["Gaegu", "Jua"],
+          "download": "fonts.google.com/noto/specimen/Noto+Sans+KR",
+          "license": "SIL OFL 1.1"
+        }
+      }
+    }
+  },
+  "palettes": {
+    "mint-paper": {
+      "label": "Mint Paper Sketchbook",
+      "mode": "light",
+      "paper": "#FAF6EE",
+      "dot": "#DDD4C3",
+      "card": "#FFFFFF",
+      "ink": "#1C2321",
+      "muted": "#4E5B56",
+      "accent": "#0F7A5A",
+      "on_accent": "#FFFFFF",
+      "highlight": "#AEEFD0",
+      "highlight_alt": "#FFE680",
+      "sticky": "#FFF4B8",
+      "sticky_border": "#D9B94E",
+      "sticky_ink": "#252014",
+      "sticky_accent": "#0F7A5A",
+      "tape": "#CFEFE0",
+      "coral": "#C94032",
+      "coral_wash": "#FDE4DF",
+      "wash": "#DDF6EA"
+    },
+    "sunny-notepad": {
+      "label": "Sunny Notepad & Cobalt",
+      "mode": "light",
+      "paper": "#FFFDF6",
+      "dot": "#E0D9C8",
+      "card": "#FFFFFF",
+      "ink": "#1D2230",
+      "muted": "#4F576A",
+      "accent": "#1D52C4",
+      "on_accent": "#FFFFFF",
+      "highlight": "#FFE36E",
+      "highlight_alt": "#C8E1FF",
+      "sticky": "#FFE3C2",
+      "sticky_border": "#D99852",
+      "sticky_ink": "#261B10",
+      "sticky_accent": "#1D52C4",
+      "tape": "#D6E6FF",
+      "coral": "#C43C2E",
+      "coral_wash": "#FDE6E2",
+      "wash": "#E4EEFF"
+    },
+    "kraft-studio": {
+      "label": "Warm Kraft & Terracotta",
+      "mode": "light",
+      "paper": "#F3E9D8",
+      "dot": "#D3C2A6",
+      "card": "#FDFBF6",
+      "ink": "#261D17",
+      "muted": "#5C4D42",
+      "accent": "#B34022",
+      "on_accent": "#FFFFFF",
+      "highlight": "#C7E8B5",
+      "highlight_alt": "#FFE48A",
+      "sticky": "#FFF1AC",
+      "sticky_border": "#CEAE4B",
+      "sticky_ink": "#261D12",
+      "sticky_accent": "#B34022",
+      "tape": "#DCEAD2",
+      "coral": "#A83226",
+      "coral_wash": "#F8DFD9",
+      "wash": "#F4DDD2"
+    },
+    "chalk-marker": {
+      "label": "Slate Chalk Marker",
+      "mode": "dark",
+      "paper": "#1B2226",
+      "dot": "#313D44",
+      "card": "#242E34",
+      "ink": "#F6F4EC",
+      "muted": "#C2CED4",
+      "accent": "#5CE1B8",
+      "on_accent": "#10231D",
+      "highlight": "#245C4C",
+      "highlight_alt": "#6B561B",
+      "sticky": "#FFF2A6",
+      "sticky_border": "#D6B74E",
+      "sticky_ink": "#1E1B12",
+      "sticky_accent": "#0E6B50",
+      "tape": "#63C7A8",
+      "coral": "#FF8C7A",
+      "coral_wash": "#442826",
+      "wash": "#1F3E37"
+    }
+  },
+  "default_palette": "mint-paper",
+  "stroke_tokens": {
+    "frame_width_px": 3.4,
+    "arrow_width_px": 4.4,
+    "figure_width_px": 4.8,
+    "icon_width_px": 3.2,
+    "badge_circle_px": 3.8,
+    "jitter_px": 1.8
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "demo": true,
+  "lang": "en",
+  "style": "studio",
+  "durationSec": 20,
+  "site": {
+    "name": "Sorrel",
+    "url": "sorrel.example",
+    "tagline": "The week, agreed before Monday.",
+    "closing": "Plan next week free at sorrel.example"
+  },
+  "rights": {"ownOrPermitted": true, "thirdPartyCleared": true},
+  "privacy": {"personalDataChecked": true},
+  "regionsConfirmed": true,
+  "pages": [
+    {"file": "sorrel-home-desktop.png", "label": "Home, desktop", "bodyTextPx": 17},
+    {"file": "sorrel-home-mobile.png", "label": "Home, phone", "bodyTextPx": 32}
+  ],
+  "regions": [
+    {"page": 1, "rect": [165, 612, 1110, 388], "title": "One board for the week",
+     "note": "Every shift, readable in ten seconds."},
+    {"page": 1, "rect": [165, 1797, 1110, 571], "title": "Swaps in three taps",
+     "note": "Offer, pick up, approve. No group chat."},
+    {"page": 1, "rect": [165, 2810, 1110, 451], "title": "Pricing per person",
+     "note": "Free for six, then $6 a month each."},
+    {"page": 2, "rect": [26, 1126, 728, 826], "title": "Folds down for phones",
+     "note": "Three days at a time, still readable."}
+  ],
+  "redact": []
+}

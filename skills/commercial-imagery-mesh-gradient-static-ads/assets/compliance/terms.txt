@@ -1,0 +1,60 @@
+# Ad-law and major platform ad-policy wording rules (Meta / Google Ads / TikTok / Ocean Engine) for EN / ZH / JA / KO.
+# Columns (tab-separated): category, language, severity, regex (case-insensitive), reason
+# severity: block = stops rendering unless matched in confirmed_claims with a dated verifiable source;
+#           check = logged in ad-policy-and-sizing-audit.md for advertiser confirmation.
+absolute	en	block	\bbest\b	superlative claim requires verifiable third-party evidence
+absolute	en	block	#\s?1\b	ranking claim requires dated third-party source
+absolute	en	block	\bnumber\s+one\b	ranking claim requires dated third-party source
+absolute	en	block	\bno\.\s?1\b	ranking claim requires dated third-party source
+absolute	en	block	\bguarantee(d|s)?\b	guarantee claim requires explicit written terms
+absolute	en	block	\b100\s?%	absolute percentage claim requires verifiable proof
+absolute	en	block	\brisk[- ]free\b	absolute risk-free promise is restricted on ad platforms
+absolute	en	block	\bworld'?s\s+(first|leading|finest|only)\b	superlative origin claim requires verifiable proof
+absolute	en	block	\b(unbeatable|unmatched|unrivalled|unrivaled|flawless)\b	absolute superlative claim
+absolute	en	check	\b(leading|top-rated|award-winning|perfect|ultimate)\b	elevated claim may require evidence on ad review
+exaggeration	en	block	\b(miracle|instant\s+cure|guaranteed\s+results|overnight\s+results|zero\s+side\s+effects)\b	exaggerated efficacy claim prohibited by ad policies
+comparison	en	block	\bbetter\s+than\b	unsubstantiated comparative claim against competitors
+comparison	en	block	\b(cheaper|faster|stronger|quieter|lighter|smarter)\s+than\b	comparative claim requires documented benchmark
+comparison	en	block	\bvs\.?\s	direct comparison requires substantiated criteria
+comparison	en	block	\bversus\b	direct comparison requires substantiated criteria
+comparison	en	block	\bunlike\s+(other|any)\b	disparaging or unverified comparative framing
+comparison	en	block	\bbeats?\s+(any|all|other)\b	disparaging comparative claim
+comparison	en	block	\b(crushes|destroys|kills)\s+(competitors|rivals|others)\b	disparaging attack on competitors
+fake_urgency	en	block	\b(only\s+\d+\s+(minutes?|seconds?|mins?|secs?)\s+left|last\s+\d+\s+(minutes?|seconds?)|countdown\s+ends\s+in|act\s+within\s+\d+\s+minutes?|price\s+doubles\s+in)\b	false countdown or artificial micro-urgency violates Meta/Google/TikTok ad policies
+condition	en	check	\bfree\b	verify free offer conditions are stated clearly
+condition	en	check	\blimited[- ]time\b	state explicit offer end date and timezone
+urgency	en	check	\b(hurry|last chance|only today|ends tonight|while stocks last)\b	urgency phrasing must reflect real dated offer terms
+health	en	check	\b(cure|cures|heals|clinically|doctor[- ]recommended|detox)\b	health or efficacy claim may require regulatory approval
+editorial	en	block	^\s*(news|breaking|report|update)\s*[:|-]	misleading fake-editorial prefix
+clickbait	en	check	\b(you won't believe|shocking|this one trick)\b	clickbait phrasing penalized by ad platforms
+absolute	zh	block	最佳|最好|最优|最强|最大|最低|最高|最先进|最便宜|最受欢迎	绝对化用语（广告法第九条）
+absolute	zh	check	最	含「最」的表述请核对是否构成绝对化用语
+absolute	zh	block	第一|唯一|首个|首选|顶级|极致|绝对|万能|根治|零风险|永久	绝对化用语或绝对承诺（广告法第九条）
+absolute	zh	block	全网|国家级|世界级|全球领先|行业领先|销量冠军|NO\.?\s?1|＃1|#1	排名或国家级表述需核验权威依据
+absolute	zh	block	100\s?[%％]	绝对化百分比需提供测试依据
+exaggeration	zh	block	包治|奇效|特效|立竿见影|一秒见效|永久有效|零副作用	夸大功效或医疗保证用语（广告法/巨量引擎拒审）
+comparison	zh	block	比(?!较|例|赛|如|特|萨)[^，。,.！!？?；;、\s]{1,12}?(更|还)	未附依据的对比表述（广告法第十三条）
+comparison	zh	block	比(?!较|例|赛|如|特|萨)[^，。,.！!？?；;、\s更还]{1,12}?(好|强|快|便宜|实惠|划算|低|轻|静)	未附依据的对比表述（广告法第十三条）
+comparison	zh	block	胜过|超越|秒杀|吊打|碾压|完胜	贬低或恶意对比竞品表述
+fake_urgency	zh	block	倒计时\s*\d+|最后\s*\d+\s*(分钟|秒)|仅剩\s*\d+\s*(分钟|秒)|即将恢复原价|马上涨价|错过再无	虚假限时倒计时或制造虚假紧迫感（主流投放平台拒审）
+condition	zh	check	免费|0\s?元|零元	「免费」须明确附带条件
+condition	zh	check	限时|限量	「限时」「限量」须标明真实起止日期、时区或数量
+urgency	zh	check	仅剩|最后一天|手慢无|倒计时	紧迫感文案须有真实截止时间并写明时区
+health	zh	check	治疗|治愈|疗效|药效|医生推荐|减肥|瘦身|祛斑|美白	功效类表述可能需要审批依据
+editorial	zh	block	^\s*(快讯|新闻|突发|重磅)	仿新闻编辑前缀易被广告平台拒审
+clickbait	zh	check	震惊|惊呆|你绝对想不到	标题党措辞易被平台限流
+absolute	ja	block	日本一|世界一|世界初|業界No\.?\s?1|No\.?\s?1|ナンバーワン|唯一|絶対|完全保証|100\s?[%％]	最大級・絶対表現には客観的根拠が必要（景品表示法）
+absolute	ja	block	最高級|最安値|最強|完璧	最大級表現は根拠資料が必要
+exaggeration	ja	block	確実に治る|効果100%|奇跡の効果|副作用ゼロ	誇大な効能表現は薬機法・景品表示法に抵触するおそれがあります
+comparison	ja	block	他社より|他製品より|競合より|圧倒的勝利	比較広告には客観的な比較基準が必要
+fake_urgency	ja	block	あと\s*\d+\s*(分|秒)|残り\s*\d+\s*(分|秒)|カウントダウン終了まで	虚偽・過度なカウントダウン表現は広告審査で停止される場合があります
+condition	ja	check	無料|タダ|期間限定|数量限定	無料・期間・数量の条件を明記してください
+health	ja	check	治る|改善する|医師推奨|効果保証	効果効能の表現は薬機法・景表法を確認してください
+editorial	ja	block	^\s*(速報|ニュース)	ニュース風の誤認表現は広告審査で停止される場合があります
+absolute	ko	block	최고|최초|유일|1위|넘버원|No\.?\s?1|100\s?[%％]|완벽|무조건|절대	절대적·최상급 표현은 객관적 실증 자료가 필요합니다（표시광고법）
+exaggeration	ko	block	100%\s?효과|즉시\s?완치|기적의\s?효과|부작용\s?제로	과장된 효능 표현은 광고 심의에서 반려됩니다
+comparison	ko	block	타사보다|경쟁사보다|비교불가|압도적\s?우위	부당 비교 광고는 객관적 기준이 필요합니다
+fake_urgency	ko	block	\d+\s*(분|초)\s*남음|마감\s*\d+\s*분\s*전|곧\s*가격\s*인상	허위 카운트다운·과도한 긴박감 표현은 광고 정책 위반 소지가 있습니다
+condition	ko	check	무료|공짜|한정|선착순	무료 및 한정 조건을 명확히 표기하세요
+health	ko	check	치료|완치|의사\s?추천|효과\s?보장	효능·효과 표현은 관련 법령을 확인하세요
+editorial	ko	block	^\s*(속보|뉴스)	기사 오인 표현은 광고 심사에서 반려될 수 있습니다

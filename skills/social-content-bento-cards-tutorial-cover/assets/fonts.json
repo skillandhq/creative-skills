@@ -1,0 +1,12 @@
+{
+  "about": "Official download pages (scheme-free) for SIL OFL fonts used by Bento Cards Tutorial Video Cover. Fonts are not bundled inside the Skill.",
+  "pages": {
+    "Plus Jakarta Sans": "fonts.google.com/specimen/Plus+Jakarta+Sans",
+    "Hanken Grotesk": "fonts.google.com/specimen/Hanken+Grotesk",
+    "Inter": "fonts.google.com/specimen/Inter",
+    "JetBrains Mono": "fonts.google.com/specimen/JetBrains+Mono",
+    "Noto Sans SC": "fonts.google.com/noto/specimen/Noto+Sans+SC",
+    "Noto Sans JP": "fonts.google.com/noto/specimen/Noto+Sans+JP",
+    "Noto Sans KR": "fonts.google.com/noto/specimen/Noto+Sans+KR"
+  }
+}

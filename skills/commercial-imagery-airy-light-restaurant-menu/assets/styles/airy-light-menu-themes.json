@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "skill": "commercial-imagery-airy-light-restaurant-menu",
+  "style_family": "Japanese Airy Light Minimal (日式清透)",
+  "palettes": {
+    "washi-matcha": {
+      "id": "washi-matcha",
+      "name": {
+        "en": "Washi & Matcha",
+        "zh": "和纸抹茶",
+        "ja": "和紙・抹茶",
+        "ko": "와시 말차"
+      },
+      "bg_base": "#FAF9F6",
+      "bg_soft": "#F3F2EC",
+      "surface": "#FDFCF9",
+      "surface_alt": "#EEF2EE",
+      "ink": "#242926",
+      "ink_muted": "#5A615C",
+      "ink_dim": "#5E6660",
+      "accent": "#4E6B58",
+      "accent_soft": "rgba(78, 107, 88, 0.08)",
+      "accent_border": "rgba(78, 107, 88, 0.34)",
+      "border": "#DCE2DC",
+      "border_strong": "#B6C1B8",
+      "badge_bg": "#EBF0EC",
+      "badge_fg": "#344C3D",
+      "crop_mark": "#242926",
+      "cmyk_hint": {
+        "en": "Washi White C1 M1 Y4 K0; Sumi Ink C68 M60 Y62 K72 (or K90 for clean hairline text); Matcha Accent C56 M26 Y48 K16. Uncoated paper absorbs ink slightly—request a wet press proof.",
+        "zh": "和纸暖白底约 C1 M1 Y4 K0；炭墨主文建议 K90 或四色墨 C68 M60 Y62 K72；抹茶绿点缀约 C56 M26 Y48 K16。非涂布艺术纸吸墨后饱和度略降，大货前请先打样校色。",
+        "ja": "和紙白地 C1 M1 Y4 K0、墨色本文 K90（または C68 M60 Y62 K72）、抹茶アクセント C56 M26 Y48 K16。非塗工紙はインキが沈みやすいため本刷り前に色校正を推奨します。",
+        "ko": "와시 화이트 C1 M1 Y4 K0, 스미 잉크 K90(또는 C68 M60 Y62 K72), 말차 포인트 C56 M26 Y48 K16. 비도공지는 잉크 흡수로 채도가 낮아질 수 있어 인쇄 전 교정을 권장합니다."
+      },
+      "paper_note": {
+        "en": "160–240 gsm uncoated Japanese washi, Takeo Tant, or warm cotton rag stock preserves luminous paper air and whisper-thin 0.75 pt hairlines without glare.",
+        "zh": "推荐使用 160–240 g 非涂布日式和纸、竹尾棉柔纸或蛋壳纹艺术纸，保留清透留白呼吸感与 0.75 pt 纤细发丝线，避免高光铜版纸反光。",
+        "ja": "160〜240 gsm の非塗工和紙・竹尾タント・アラベールなどマット紙を推奨。繊細な 0.75 pt 罫線と清透な余白が映えます。",
+        "ko": "160–240 gsm 비도공 와시지·코튼지·반누보 등 무광 용지를 권장합니다. 0.75 pt 헤어라인과 여백의 맑은 질감을 살릴 수 있습니다."
+      }
+    },
+    "shio-cerulean": {
+      "id": "shio-cerulean",
+      "name": {
+        "en": "Shio & Cerulean",
+        "zh": "海盐晴蓝",
+        "ja": "海塩・晴藍",
+        "ko": "시오 세룰리안"
+      },
+      "bg_base": "#F7F9FB",
+      "bg_soft": "#EEF3F7",
+      "surface": "#FBFDFF",
+      "surface_alt": "#E9F0F6",
+      "ink": "#1F2A37",
+      "ink_muted": "#4E5E70",
+      "ink_dim": "#546578",
+      "accent": "#3B6B8A",
+      "accent_soft": "rgba(59, 107, 138, 0.08)",
+      "accent_border": "rgba(59, 107, 138, 0.34)",
+      "border": "#D6E0E9",
+      "border_strong": "#A9BACB",
+      "badge_bg": "#E6EFF6",
+      "badge_fg": "#254962",
+      "crop_mark": "#1F2A37",
+      "cmyk_hint": {
+        "en": "Sea-Salt Mist C3 M1 Y0 K0; Indigo-Slate Ink C76 M62 Y48 K58; Porcelain Blue Accent C70 M32 Y14 K8. Avoid optical brighteners that shift cerulean cool in warm dining lighting.",
+        "zh": "海盐浅雾底约 C3 M1 Y0 K0；靛青炭墨 C76 M62 Y48 K58；晴瓷蓝点缀 C70 M32 Y14 K8。餐厅暖光下冷蓝容易显灰，建议印刷前打样确认冷暖平衡。",
+        "ja": "海塩ミスト C3 M1 Y0 K0、藍墨 C76 M62 Y48 K58、晴藍アクセント C70 M32 Y14 K8。暖色照明の店内では青みが沈みやすいため事前校正を推奨します。",
+        "ko": "씨솔트 미스트 C3 M1 Y0 K0, 인디고 슬레이트 C76 M62 Y48 K58, 세룰리안 블루 C70 M32 Y14 K8. 매장 전구색 조명에서 색감이 달라 보일 수 있으니 시안 교정을 권장합니다."
+      },
+      "paper_note": {
+        "en": "180–240 gsm natural white matte art paper or smooth snow-white uncoated stock emphasizes sea-salt clarity and porcelain-blue hairline precision.",
+        "zh": "推荐使用 180–240 g 自然白哑光艺术纸或细腻雪白非涂布纸，凸显海盐清透底色与晴瓷蓝纤细分割线。",
+        "ja": "180〜240 gsm のナチュラルホワイト非塗工紙（ヴァンヌーボ・b7トラネクスト等）で透明感のある青と余白を引き立てます。",
+        "ko": "180–240 gsm 내추럴 화이트 비도공지나 부드러운 무광 아트지로 청량한 세룰리안 블루와 여백을 강조하세요."
+      }
+    },
+    "kinako-sand": {
+      "id": "kinako-sand",
+      "name": {
+        "en": "Kinako & Sand",
+        "zh": "黄豆暖砂",
+        "ja": "きなこ・砂色",
+        "ko": "키나코 샌드"
+      },
+      "bg_base": "#FBF8F3",
+      "bg_soft": "#F3ECE2",
+      "surface": "#FEFCF8",
+      "surface_alt": "#F2E9DF",
+      "ink": "#2D251E",
+      "ink_muted": "#615449",
+      "ink_dim": "#685A4F",
+      "accent": "#8A5A44",
+      "accent_soft": "rgba(138, 90, 68, 0.08)",
+      "accent_border": "rgba(138, 90, 68, 0.34)",
+      "border": "#E3D9CD",
+      "border_strong": "#C4B4A2",
+      "badge_bg": "#F3E9E1",
+      "badge_fg": "#69412F",
+      "crop_mark": "#2D251E",
+      "cmyk_hint": {
+        "en": "Sunlit Linen C1 M3 Y7 K0; Roasted Umber Ink C52 M64 Y72 K68; Hinoki Terracotta C22 M54 Y64 K18. Warm neutral grays can shift magenta on digital presses—verify neutral balance on proof.",
+        "zh": "暖麻纸底约 C1 M3 Y7 K0；焙茶深棕墨 C52 M64 Y72 K68；桧木陶土点缀 C22 M54 Y64 K18。暖灰与陶土色在数码快印中易偏红，印前建议核对打样。",
+        "ja": "生成りリネン C1 M3 Y7 K0、焙じ茶インク C52 M64 Y72 K68、檜テラコッタ C22 M54 Y64 K18。暖色グレーは赤みに寄りやすいため印刷前校正を推奨します。",
+        "ko": "선릿 리넨 C1 M3 Y7 K0, 로스티드 엄버 C52 M64 Y72 K68, 히노키 테라코타 C22 M54 Y64 K18. 따뜻한 중성 톤은 디지털 인쇄 시 붉게 틀어질 수 있어 교정 확인을 권장합니다."
+      },
+      "paper_note": {
+        "en": "180–250 gsm unbleached linen-textured paper, bamboo-blend stock, or warm kraft-cream uncoated paper complements roasted umber and hinoki terracotta.",
+        "zh": "推荐使用 180–250 g 本色亚麻纹纸、竹浆非涂布纸或暖米色特种纸，与焙茶深棕文字及桧木陶土细线相得益彰。",
+        "ja": "180〜250 gsm の生成りリネン紙・竹尾竹はだGAなど温かみのある非塗工紙が焙じ茶色と檜テラコッタに調和します。",
+        "ko": "180–250 gsm 미표백 리넨지·대나무 펄프지·따뜻한 크림색 비도공지를 사용하면 구운 엄버 잉크와 조화롭습니다."
+      }
+    }
+  },
+  "formats": {
+    "board-16x9": {
+      "width": 1920,
+      "height": 1080,
+      "png": "board-16x9.png",
+      "pdf": null,
+      "safe": "44 56 44 56"
+    },
+    "print-a4": {
+      "width": 1200,
+      "height": 1684,
+      "png": "print-a4-preview.png",
+      "pdf": "print-a4.pdf",
+      "trim_mm": [210, 297],
+      "bleed_mm": 3,
+      "safe": "56 56 56 56"
+    },
+    "mobile-3x4": {
+      "width": 1200,
+      "height": 1600,
+      "png": "mobile-3x4.png",
+      "pdf": null,
+      "safe": "48 48 48 48"
+    },
+    "stand-a5": {
+      "width": 1100,
+      "height": 1556,
+      "png": "stand-a5-preview.png",
+      "pdf": "stand-a5.pdf",
+      "trim_mm": [148, 210],
+      "bleed_mm": 3,
+      "safe": "52 52 52 52"
+    },
+    "print-a3": {
+      "width": 1688,
+      "height": 1200,
+      "png": "print-a3-preview.png",
+      "pdf": "print-a3.pdf",
+      "trim_mm": [420, 297],
+      "bleed_mm": 3,
+      "safe": "52 52 52 52"
+    }
+  },
+  "motifs": ["ceramic-bowl", "matcha-whisk", "seasonal-leaf"],
+  "supported_langs": ["en", "zh", "ja", "ko"]
+}

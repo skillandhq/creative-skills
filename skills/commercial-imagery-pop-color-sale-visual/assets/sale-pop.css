@@ -1,0 +1,810 @@
+/* Pop Color Block (撞色快闪) promotional key-visual multi-format rules.
+ * Extends assets/pop-color-block.css for 16:9, 3:4, 9:16, 1:1, A4 and A3 print layouts.
+ */
+
+body {
+  width: var(--pcb-w, 1080px);
+  height: var(--pcb-h, 1440px);
+  overflow: hidden;
+}
+
+.sale-canvas {
+  position: relative;
+  width: var(--pcb-w, 1080px);
+  height: var(--pcb-h, 1440px);
+  overflow: hidden;
+}
+
+/* Geometric backdrop blocks */
+.sale-geo-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--geo-top-h, 420px);
+  background: var(--pcb-primary);
+  border-bottom: 5px solid var(--pcb-border);
+}
+
+.sale-geo-diag {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: var(--geo-diag-w, 420px);
+  height: var(--geo-top-h, 420px);
+  background: var(--pcb-flash);
+  clip-path: polygon(28% 0, 100% 0, 100% 100%, 0 100%);
+  border-left: 5px solid var(--pcb-border);
+  opacity: 0.96;
+}
+
+.sale-geo-left {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 790px;
+  background: var(--pcb-primary);
+  border-right: 5px solid var(--pcb-border);
+}
+
+.sale-geo-corner {
+  position: absolute;
+  right: -24px;
+  bottom: -24px;
+  width: 240px;
+  height: 120px;
+  background: var(--pcb-flash);
+  border-top: 5px solid var(--pcb-border);
+  border-left: 5px solid var(--pcb-border);
+  transform: rotate(-8deg);
+}
+
+.sale-stripe-divider {
+  position: relative;
+  width: 100%;
+  height: 22px;
+  flex: 0 0 auto;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--pcb-flash),
+    var(--pcb-flash) 18px,
+    var(--pcb-shadow) 18px,
+    var(--pcb-shadow) 34px
+  );
+  border: 3px solid var(--pcb-border);
+  border-radius: 6px;
+}
+
+/* Safe stage container */
+.sale-stage {
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  height: 100%;
+  padding: var(--pad-top, 48px) var(--pad-side, 52px) var(--pad-bottom, 44px) var(--pad-side, 52px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--stage-gap, 20px);
+}
+
+/* Top bar: store pill + date range pill */
+.sale-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex: 0 0 auto;
+}
+
+.sale-store-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 22px;
+  background: var(--pcb-flash);
+  color: var(--pcb-on-flash);
+  border: 4px solid var(--pcb-border);
+  border-radius: 10px;
+  box-shadow: 6px 6px 0 var(--pcb-shadow);
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.sale-date-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 20px;
+  background: var(--pcb-surface);
+  color: var(--pcb-ink);
+  border: 4px solid var(--pcb-border);
+  border-radius: 10px;
+  box-shadow: 6px 6px 0 var(--pcb-shadow);
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 1.25;
+  letter-spacing: 0.03em;
+}
+
+/* Hero headline block */
+.sale-hero-box {
+  background: var(--pcb-surface);
+  color: var(--pcb-ink);
+  border: 5px solid var(--pcb-border);
+  border-radius: 16px;
+  box-shadow: 10px 10px 0 var(--pcb-shadow);
+  padding: 26px 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 0 0 auto;
+}
+
+.sale-event-title {
+  font-family: "pcb-display", "pcb-body";
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: -0.025em;
+  color: var(--pcb-ink);
+  overflow: hidden;
+}
+
+:lang(zh) .sale-event-title {
+  font-weight: 900;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.sale-event-title .sale-hl-accent {
+  display: inline-block;
+  padding: 0 10px;
+  background: var(--pcb-flash);
+  color: var(--pcb-on-flash);
+  border: 3px solid var(--pcb-border);
+  border-radius: 8px;
+}
+
+.sale-tagline {
+  font-family: "pcb-body", "pcb-display";
+  font-weight: 600;
+  font-size: 25px;
+  line-height: 1.32;
+  color: var(--pcb-muted);
+}
+
+/* Hero Pop Price Tag (大字价签) */
+.sale-hero-offer {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 20px;
+  align-items: stretch;
+  flex: 0 0 auto;
+}
+
+.sale-burst-box {
+  background: var(--pcb-flash);
+  color: var(--pcb-on-flash);
+  border: 5px solid var(--pcb-border);
+  border-radius: 16px;
+  box-shadow: 9px 9px 0 var(--pcb-shadow);
+  padding: 16px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-width: 224px;
+  gap: 8px;
+}
+
+.sale-burst-kicker {
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.32;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.sale-burst-big {
+  font-family: "pcb-display", "pcb-body";
+  font-weight: 800;
+  font-size: 68px;
+  line-height: 1.28;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
+
+:lang(zh) .sale-burst-big {
+  font-weight: 900;
+  font-size: 64px;
+  line-height: 1.3;
+}
+
+.sale-hero-tag {
+  background: var(--pcb-pop);
+  color: var(--pcb-on-pop);
+  border: 5px solid var(--pcb-border);
+  border-radius: 16px;
+  box-shadow: 10px 10px 0 var(--pcb-shadow);
+  padding: 18px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-width: 0;
+}
+
+.sale-hero-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.sale-hero-badge {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 5px 12px;
+  background: var(--pcb-flash);
+  color: var(--pcb-on-flash);
+  border: 3px solid var(--pcb-border);
+  border-radius: 7px;
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+}
+
+.sale-hero-name {
+  font-family: "pcb-display", "pcb-body";
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 1.22;
+}
+
+.sale-hero-limit {
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 1.28;
+  opacity: 0.94;
+}
+
+.sale-hero-prices {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+.sale-hero-now {
+  font-family: "pcb-display", "pcb-body";
+  font-weight: 800;
+  font-size: 80px;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
+
+.sale-hero-was {
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 1.32;
+  text-decoration: line-through;
+  text-decoration-thickness: 3px;
+  opacity: 0.94;
+}
+
+/* Secondary item cards grid */
+.sale-items-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.sale-item-card {
+  background: var(--pcb-surface);
+  color: var(--pcb-ink);
+  border: 4px solid var(--pcb-border);
+  border-radius: 14px;
+  box-shadow: 7px 7px 0 var(--pcb-shadow);
+  padding: 22px 22px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  min-width: 0;
+}
+
+.sale-item-card.is-alt {
+  background: var(--pcb-surface-alt);
+}
+
+.sale-item-badge {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 4px 11px;
+  background: var(--pcb-primary);
+  color: var(--pcb-on-primary);
+  border: 3px solid var(--pcb-border);
+  border-radius: 7px;
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+}
+
+.sale-item-card.is-flash-badge .sale-item-badge {
+  background: var(--pcb-flash);
+  color: var(--pcb-on-flash);
+}
+
+.sale-item-name {
+  font-family: "pcb-body", "pcb-display";
+  font-weight: 700;
+  font-size: 27px;
+  line-height: 1.28;
+  color: var(--pcb-ink);
+}
+
+.sale-item-top {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sale-item-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 14px;
+  border-top: 3px dashed var(--pcb-border);
+}
+
+.sale-item-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px 12px;
+  flex-wrap: wrap;
+}
+
+.sale-item-now {
+  font-family: "pcb-display", "pcb-body";
+  font-weight: 800;
+  font-size: 56px;
+  line-height: 1.28;
+  font-variant-numeric: tabular-nums;
+  color: var(--pcb-ink);
+}
+
+.sale-item-was {
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 1.32;
+  color: var(--pcb-muted);
+  text-decoration: line-through;
+  text-decoration-thickness: 2.5px;
+}
+
+.sale-item-limit {
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-size: 17.5px;
+  line-height: 1.32;
+  color: var(--pcb-muted);
+}
+
+/* Promo perks row: spend-save + coupon ticket */
+.sale-perks-row {
+  display: flex;
+  gap: 16px;
+  align-items: stretch;
+  flex: 0 0 auto;
+}
+
+.sale-perk-box {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 15px 22px;
+  border: 4px solid var(--pcb-border);
+  border-radius: 12px;
+  box-shadow: 6px 6px 0 var(--pcb-shadow);
+  font-family: "pcb-body", "pcb-display";
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 1.32;
+  display: flex;
+  align-items: center;
+}
+
+.sale-perk-box > span {
+  display: block;
+}
+
+.sale-perk-ss {
+  background: var(--pcb-flash);
+  color: var(--pcb-on-flash);
+}
+
+.sale-perk-cp {
+  background: var(--pcb-primary);
+  color: var(--pcb-on-primary);
+  border-style: solid;
+}
+
+/* Footer: CTA bar + fine print */
+.sale-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+
+.sale-cta-pill {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  padding: 12px 24px;
+  background: var(--pcb-pop);
+  color: var(--pcb-on-pop);
+  border: 4px solid var(--pcb-border);
+  border-radius: 12px;
+  box-shadow: 6px 6px 0 var(--pcb-shadow);
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.25;
+}
+
+.sale-fine {
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-size: 17.5px;
+  line-height: 1.38;
+  color: var(--pcb-muted);
+  background: var(--pcb-surface);
+  border: 3px solid var(--pcb-border);
+  border-radius: 10px;
+  padding: 10px 16px;
+}
+
+/* ======================== FORMAT: 16:9 BANNER (1600x900) ======================== */
+.fmt-16x9 .sale-stage {
+  --pad-top: 38px;
+  --pad-side: 52px;
+  --pad-bottom: 34px;
+  --stage-gap: 16px;
+}
+
+.fmt-16x9 .banner-grid {
+  display: grid;
+  grid-template-columns: 1.06fr 1fr;
+  gap: 28px;
+  align-items: stretch;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.fmt-16x9 .banner-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  min-width: 0;
+}
+
+.fmt-16x9 .banner-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  min-width: 0;
+}
+
+.fmt-16x9 .sale-hero-box {
+  padding: 20px 26px 18px;
+}
+
+.fmt-16x9 .sale-tagline {
+  font-size: 22px;
+}
+
+.fmt-16x9 .sale-hero-offer {
+  gap: 14px;
+}
+
+.fmt-16x9 .sale-burst-box {
+  min-width: 178px;
+  padding: 14px 18px;
+}
+
+.fmt-16x9 .sale-burst-big {
+  font-size: 56px;
+}
+
+:lang(zh) .fmt-16x9 .sale-burst-big {
+  font-size: 52px;
+}
+
+.fmt-16x9 .sale-hero-tag {
+  padding: 12px 18px;
+}
+
+.fmt-16x9 .sale-hero-name {
+  font-size: 24px;
+}
+
+.fmt-16x9 .sale-hero-now {
+  font-size: 62px;
+}
+
+.fmt-16x9 .sale-items-grid {
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.fmt-16x9 .sale-item-card {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px;
+  gap: 14px;
+}
+
+.fmt-16x9 .sale-item-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.fmt-16x9 .sale-item-price-row {
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  flex: 0 0 auto;
+}
+
+.fmt-16x9 .sale-item-name {
+  font-size: 22px;
+}
+
+.fmt-16x9 .sale-item-now {
+  font-size: 42px;
+}
+
+.fmt-16x9 .sale-perk-box {
+  padding: 11px 16px;
+  font-size: 20px;
+}
+
+.fmt-16x9 .sale-cta-pill {
+  padding: 10px 20px;
+  font-size: 21px;
+}
+
+.fmt-16x9 .sale-fine {
+  font-size: 16.5px;
+  padding: 8px 14px;
+}
+
+/* ======================== FORMAT: 1:1 SQUARE (1080x1080) ======================== */
+.fmt-1x1 .sale-geo-top {
+  --geo-top-h: 310px;
+}
+.fmt-1x1 .sale-geo-diag {
+  --geo-top-h: 310px;
+  --geo-diag-w: 320px;
+}
+
+.fmt-1x1 .sale-stage {
+  --pad-top: 36px;
+  --pad-side: 44px;
+  --pad-bottom: 38px;
+  --stage-gap: 13px;
+}
+
+.fmt-1x1 .sale-store-pill {
+  padding: 8px 18px;
+  font-size: 21px;
+}
+
+.fmt-1x1 .sale-date-pill {
+  padding: 8px 16px;
+  font-size: 20px;
+}
+
+.fmt-1x1 .sale-hero-box {
+  padding: 16px 24px 14px;
+}
+
+.fmt-1x1 .sale-burst-box {
+  min-width: 186px;
+  padding: 12px 18px;
+}
+
+.fmt-1x1 .sale-burst-big {
+  font-size: 52px;
+}
+
+:lang(zh) .fmt-1x1 .sale-burst-big {
+  font-size: 48px;
+}
+
+.fmt-1x1 .sale-hero-tag {
+  padding: 12px 18px;
+}
+
+.fmt-1x1 .sale-hero-name {
+  font-size: 24px;
+}
+
+.fmt-1x1 .sale-hero-now {
+  font-size: 62px;
+}
+
+.fmt-1x1 .sale-item-card {
+  padding: 16px 18px 14px;
+  gap: 10px;
+}
+
+.fmt-1x1 .sale-item-bottom {
+  padding-top: 10px;
+}
+
+.fmt-1x1 .sale-item-name {
+  font-size: 23px;
+}
+
+.fmt-1x1 .sale-item-now {
+  font-size: 46px;
+}
+
+.fmt-1x1 .sale-perk-box {
+  padding: 10px 15px;
+  font-size: 19px;
+}
+
+.fmt-1x1 .sale-cta-pill {
+  padding: 9px 18px;
+  font-size: 20px;
+}
+
+.fmt-1x1 .sale-fine {
+  font-size: 16px;
+  padding: 8px 13px;
+  line-height: 1.32;
+}
+
+/* ======================== FORMAT: 3:4 POSTER (1080x1440) ======================== */
+.fmt-3x4 .sale-geo-top {
+  --geo-top-h: 410px;
+}
+.fmt-3x4 .sale-geo-diag {
+  --geo-top-h: 410px;
+  --geo-diag-w: 360px;
+}
+.fmt-3x4 .sale-stage {
+  --pad-top: 46px;
+  --pad-side: 48px;
+  --pad-bottom: 44px;
+  --stage-gap: 18px;
+}
+
+/* ======================== FORMAT: 9:16 STORY (1080x1920) ======================== */
+.fmt-9x16 .sale-geo-top {
+  --geo-top-h: 530px;
+}
+.fmt-9x16 .sale-geo-diag {
+  --geo-top-h: 530px;
+  --geo-diag-w: 360px;
+}
+
+.fmt-9x16 .sale-stage {
+  --pad-top: 126px;
+  --pad-side: 54px;
+  --pad-bottom: 260px;
+  --stage-gap: 22px;
+}
+
+.fmt-9x16 .sale-items-grid {
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.fmt-9x16 .sale-item-card {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 22px;
+  gap: 16px;
+}
+
+.fmt-9x16 .sale-item-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.fmt-9x16 .sale-item-price-row {
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+/* ======================== FORMAT: A4 & A3 PRINT (with 3 mm bleed) ======================== */
+.fmt-a4 .sale-geo-top,
+.fmt-a3 .sale-geo-top {
+  --geo-top-h: 490px;
+}
+.fmt-a4 .sale-geo-diag,
+.fmt-a3 .sale-geo-diag {
+  --geo-top-h: 490px;
+  --geo-diag-w: 410px;
+}
+
+.fmt-a4 .sale-stage,
+.fmt-a3 .sale-stage {
+  --pad-top: 72px;
+  --pad-side: 72px;
+  --pad-bottom: 68px;
+  --stage-gap: 24px;
+}
+
+.fmt-a4 .sale-hero-now,
+.fmt-a3 .sale-hero-now {
+  font-size: 96px;
+}
+
+.fmt-a4 .sale-burst-big,
+.fmt-a3 .sale-burst-big {
+  font-size: 82px;
+}
+
+:lang(zh) .fmt-a4 .sale-burst-big,
+:lang(zh) .fmt-a3 .sale-burst-big {
+  font-size: 74px;
+}
+
+.fmt-a4 .sale-item-now,
+.fmt-a3 .sale-item-now {
+  font-size: 58px;
+}
+
+.crop-marks {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 30;
+}
+
+.crop-marks line {
+  stroke: #111318;
+  stroke-width: 1.6;
+  opacity: 0.78;
+}
+
+.is-dark .crop-marks line {
+  stroke: #FFFFFF;
+  opacity: 0.85;
+}

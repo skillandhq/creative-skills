@@ -1,0 +1,161 @@
+{
+  "talk_title": "Skills That Work in Every Agent",
+  "subtitle": "Find skills for everyday work and add them to your agent.",
+  "kicker": "SKILLAND KEYNOTE · 2026",
+  "speaker_name": "The Skilland Team",
+  "speaker_role": "Platform & Curation",
+  "organization": "Skilland",
+  "event_name": "Skilland Product Keynote",
+  "date_venue": "Global Launch · skilland.app",
+  "palette": "signal-red",
+  "variant": "A",
+  "size": "16:9",
+  "stage_safe": "none",
+  "output_language": "en",
+  "transitions": false,
+  "cover_notes": "Welcome everyone to the Skilland keynote. Today we focus on one practical shift: moving from ad-hoc prompts to checked, reusable agent skills organized by everyday work scenarios.",
+  "chapters": [
+    {
+      "title": "Find Skills by Scene",
+      "prompt": "Why should real work start from a scenario instead of a blank prompt?",
+      "slides": [
+        {
+          "type": "thesis",
+          "title": "Find skills by scene, not by guesswork.",
+          "support": "Skilland organizes open-source GitHub skills by everyday work scenarios so you pick what fits your task and add it directly to your agent.",
+          "footnote": "skilland.app · Open-source portal in 4 languages",
+          "notes": "State the core thesis clearly and pause. Point out that people think in tasks—decks, reports, briefs—not in repository URLs."
+        },
+        {
+          "type": "architecture",
+          "title": "How an Open-Source Skill Reaches Your Agent",
+          "support": "Four deterministic steps from open-source discovery to local execution in your agent.",
+          "blocks": [
+            {
+              "number": "01",
+              "heading": "Browse by Scene",
+              "body": [
+                "Search in English, Chinese, Japanese or Korean",
+                "Filter directly by everyday workflow"
+              ]
+            },
+            {
+              "number": "02",
+              "heading": "Automated Check",
+              "body": [
+                "Verify open-source license permissions",
+                "Run static structure and safety scans"
+              ],
+              "highlight": true
+            },
+            {
+              "number": "03",
+              "heading": "Add to Agent",
+              "body": [
+                "Install directly into your own AI agent",
+                "Keep prompts and rules self-contained"
+              ]
+            },
+            {
+              "number": "04",
+              "heading": "Run Locally",
+              "body": [
+                "Work on your own files and briefs",
+                "Reuse the same workflow every week"
+              ]
+            }
+          ],
+          "footnote": "CORE PRINCIPLE: Open-source skills from GitHub, license-checked and automatically scanned before listing.",
+          "notes": "Walk left to right across the four blocks. Emphasize block 02: every listed open-source skill passes license and automated checks before appearing in the catalog."
+        }
+      ]
+    },
+    {
+      "title": "Built for Real Workflows",
+      "prompt": "What changes when checked skills replace repeated prompt rewrites?",
+      "slides": [
+        {
+          "type": "compare",
+          "title": "Ad-Hoc Prompting vs. Checked Agent Skills",
+          "highlight_index": 1,
+          "columns": [
+            {
+              "number": "01",
+              "heading": "Ad-Hoc Prompting",
+              "body": [
+                "Re-explain formatting and edge cases in every new chat",
+                "Hunt across scattered repositories without license clarity",
+                "Hard to inspect what a copied instruction will run",
+                "Results drift between teammates and sessions"
+              ]
+            },
+            {
+              "number": "02",
+              "heading": "Skilland Checked Skills",
+              "body": [
+                "Start from a curated work scenario in four site languages",
+                "Open-source GitHub skills listed only after automated checks",
+                "Install once into your agent and reuse across projects",
+                "Skilland Originals paid scenario packs — coming soon"
+              ]
+            }
+          ],
+          "notes": "Contrast the friction on the left with the structured workflow on the right. Mention clearly that Skilland Originals paid scenario packs are currently marked coming soon."
+        },
+        {
+          "type": "metrics",
+          "title": "Portal Architecture at a Glance",
+          "metrics": [
+            {
+              "value": "4",
+              "label": "Portal Languages",
+              "detail": "English, Simplified Chinese, Japanese and Korean across the global catalog.",
+              "highlight": true
+            },
+            {
+              "value": "3",
+              "label": "Steps to Start",
+              "detail": "Pick a work scene, check the skill details, add it to your agent."
+            },
+            {
+              "value": "100%",
+              "label": "Automated Pre-Listing Checks",
+              "detail": "Every listed open-source skill passes license and static scan checks first."
+            }
+          ],
+          "footnote": "Facts reflect the current public portal at skilland.app; Skilland Originals packs are coming soon.",
+          "notes": "Anchor the room on three factual structural highlights: four global languages, a three-step discovery path, and automated pre-listing checks."
+        }
+      ]
+    },
+    {
+      "title": "Team Vision & Next",
+      "prompt": "How is Skilland expanding into dedicated scenario packs?",
+      "slides": [
+        {
+          "type": "speaker",
+          "speaker_name": "The Skilland Team",
+          "speaker_role": "Global Agent Skill Portal",
+          "organization": "skilland.app",
+          "title": "Curating Practical Skills for Everyday Work",
+          "points": [
+            "Aggregates license-permitted open-source skills from GitHub with automated checks",
+            "Built natively in English, Chinese, Japanese and Korean for global teams",
+            "Developing Skilland Originals paid scenario packs — currently coming soon"
+          ],
+          "quote": "A good skill turns a messy one-off prompt into a dependable workflow you can hand to your agent.",
+          "notes": "Introduce the team mission briefly. Notice the geometric monogram placeholder is used here instead of an unverified photo."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "title": "Explore Skilland Today.",
+    "subtitle": "Find open-source skills by scene and add them to your agent. Skilland Originals — coming soon.",
+    "cta": "Visit the global portal",
+    "contact": "https://skilland.app  ·  The Skilland Team",
+    "qr_label": "Replace with live skilland.app QR",
+    "qr_url": "skilland.app",
+    "notes": "Wrap up with the direct portal link, remind the room that Skilland Originals are coming soon, and invite questions."
+  }
+}

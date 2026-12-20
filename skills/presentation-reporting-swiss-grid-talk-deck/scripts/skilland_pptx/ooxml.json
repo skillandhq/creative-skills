@@ -1,0 +1,54 @@
+{
+  "about": "XML namespace names, relationship types and content types from ECMA-376 Part 1 and Part 2. These strings identify vocabularies inside the file; nothing is downloaded from them.",
+  "namespaces": {
+    "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
+    "r": "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
+    "p": "http://schemas.openxmlformats.org/presentationml/2006/main",
+    "pr": "http://schemas.openxmlformats.org/package/2006/relationships",
+    "ct": "http://schemas.openxmlformats.org/package/2006/content-types",
+    "cp": "http://schemas.openxmlformats.org/package/2006/metadata/core-properties",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcmitype": "http://purl.org/dc/dcmitype/",
+    "xsi": "http://www.w3.org/2001/XMLSchema-instance",
+    "ep": "http://schemas.openxmlformats.org/officeDocument/2006/extended-properties",
+    "vt": "http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes"
+  },
+  "graphic_data": {
+    "table": "http://schemas.openxmlformats.org/drawingml/2006/table"
+  },
+  "relationships": {
+    "officeDocument": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument",
+    "coreProperties": "http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties",
+    "extendedProperties": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties",
+    "slide": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide",
+    "slideLayout": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+    "slideMaster": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster",
+    "notesSlide": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/notesSlide",
+    "notesMaster": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/notesMaster",
+    "theme": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme",
+    "image": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image",
+    "hyperlink": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+    "presProps": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/presProps",
+    "viewProps": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/viewProps",
+    "tableStyles": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/tableStyles"
+  },
+  "content_types": {
+    "rels": "application/vnd.openxmlformats-package.relationships+xml",
+    "xml": "application/xml",
+    "png": "image/png",
+    "jpeg": "image/jpeg",
+    "presentation": "application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml",
+    "slide": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml",
+    "slideLayout": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml",
+    "slideMaster": "application/vnd.openxmlformats-officedocument.presentationml.slideMaster+xml",
+    "notesMaster": "application/vnd.openxmlformats-officedocument.presentationml.notesMaster+xml",
+    "notesSlide": "application/vnd.openxmlformats-officedocument.presentationml.notesSlide+xml",
+    "theme": "application/vnd.openxmlformats-officedocument.theme+xml",
+    "presProps": "application/vnd.openxmlformats-officedocument.presentationml.presProps+xml",
+    "viewProps": "application/vnd.openxmlformats-officedocument.presentationml.viewProps+xml",
+    "tableStyles": "application/vnd.openxmlformats-officedocument.presentationml.tableStyles+xml",
+    "coreProperties": "application/vnd.openxmlformats-package.core-properties+xml",
+    "extendedProperties": "application/vnd.openxmlformats-officedocument.extended-properties+xml"
+  }
+}

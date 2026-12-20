@@ -1,0 +1,308 @@
+{
+  "slug": "enterprise-cloud-automation-2026",
+  "lang": "en",
+  "theme": "corporate-navy",
+  "size": "4x5",
+  "sample_notice": "Fictional Sample Benchmark",
+  "series_label": "ENTERPRISE INFRASTRUCTURE BRIEFING",
+  "issue": "Q2 2026 · VOL. 04",
+  "organization": "Northbridge Research (Sample)",
+  "author": {
+    "name": "Elena Vance",
+    "role": "Principal Cloud Economics Analyst",
+    "org": "Northbridge Research (Sample)",
+    "handle": "linkedin.com/in/elena-vance-sample"
+  },
+  "assets": {
+    "org_logo": "",
+    "author_avatar": ""
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Northbridge Cloud & FinOps Survey (Fictional Sample)",
+      "year": "2026",
+      "sample_n": "n = 640 CIOs"
+    },
+    {
+      "id": "S2",
+      "name": "Northbridge Telemetry Benchmark Index (Fictional Sample)",
+      "year": "2024-2026",
+      "sample_n": "1.2B workloads"
+    },
+    {
+      "id": "S3",
+      "name": "Northbridge Infrastructure Waste Audit (Fictional Sample)",
+      "year": "2026",
+      "sample_n": "180 clusters"
+    },
+    {
+      "id": "S4",
+      "name": "Northbridge Enterprise Maturity Matrix (Fictional Sample)",
+      "year": "2026",
+      "sample_n": "4 tiers"
+    }
+  ],
+  "cover": {
+    "eyebrow": "2026 BENCHMARK BRIEFING",
+    "title": "Automated FinOps Cuts Enterprise Unit Compute Cost by 27.4%",
+    "subtitle": "Benchmarking 640 enterprises shows why continuous policy guardrails outperform quarterly manual cloud reviews.",
+    "metrics": [
+      {
+        "label": "Unit Cost Drop",
+        "value": "−27.4%",
+        "note": "Automated cohorts"
+      },
+      {
+        "label": "Policy Adoption",
+        "value": "68%",
+        "note": "+24 pp vs 2024"
+      },
+      {
+        "label": "Median Payback",
+        "value": "4.6 mo",
+        "note": "Top-quartile teams"
+      }
+    ]
+  },
+  "summary": {
+    "title": "Three structural shifts define 2026 cloud economics",
+    "thesis": "Enterprises combining live telemetry with automated rightsizing capture 2.8x higher net savings than teams relying on periodic budget audits.",
+    "source_id": "S1",
+    "insights": [
+      {
+        "num": "01",
+        "tag": "AUTOMATION",
+        "metric": "+24 pp",
+        "headline": "Continuous FinOps adoption crossed two-thirds",
+        "detail": "Automated rightsizing rose from 44% in 2024 to 68% in 2026 across surveyed enterprises."
+      },
+      {
+        "num": "02",
+        "tag": "COST CURVE",
+        "metric": "−27.4%",
+        "headline": "Guardrails compound savings every quarter",
+        "detail": "Unit compute cost index dropped from 100.0 to 72.6 after auto-policy gates launched."
+      },
+      {
+        "num": "03",
+        "tag": "WASTE POOL",
+        "metric": "61%",
+        "headline": "Idle GPUs and staging dominate recoverable spend",
+        "detail": "Two categories account for 61% of total budget recovery without touching production SLAs."
+      }
+    ]
+  },
+  "charts": [
+    {
+      "exhibit": "EXHIBIT 01",
+      "kind": "grouped_bar",
+      "title": "Automated FinOps adoption surged across every enterprise tier",
+      "subtitle": "Share of organizations running continuous rightsizing policies (2024 vs 2026)",
+      "unit": "%",
+      "source_id": "S1",
+      "takeaway": "Mid-market and regulated enterprises posted +26 pp and +22 pp gains, narrowing the gap with cloud-native leaders.",
+      "series": [
+        {
+          "name": "2024 Baseline",
+          "role": "secondary"
+        },
+        {
+          "name": "2026 Current",
+          "role": "primary"
+        }
+      ],
+      "categories": [
+        {
+          "label": "Cloud-Native",
+          "values": [54, 78],
+          "stated_delta": "+24",
+          "delta_suffix": " pp",
+          "focal": true
+        },
+        {
+          "label": "Mid-Market B2B",
+          "values": [38, 64],
+          "stated_delta": "+26",
+          "delta_suffix": " pp"
+        },
+        {
+          "label": "Regulated Finance",
+          "values": [41, 63],
+          "stated_delta": "+22",
+          "delta_suffix": " pp"
+        },
+        {
+          "label": "Global Industrial",
+          "values": [31, 51],
+          "stated_delta": "+20",
+          "delta_suffix": " pp"
+        }
+      ]
+    },
+    {
+      "exhibit": "EXHIBIT 02",
+      "kind": "trend_line",
+      "title": "Unit compute cost fell 27.4 points after policy gates went live",
+      "subtitle": "Indexed cost per 1M workflow transactions (Q1 2024 = 100)",
+      "unit": "index",
+      "source_id": "S2",
+      "takeaway": "Manual review teams plateaued near 91.5, whereas automated cohorts compounded reductions for six straight quarters.",
+      "periods": ["Q1 24", "Q2 24", "Q3 24", "Q4 24", "Q2 25", "Q4 25", "Q2 26"],
+      "milestone": {
+        "period_index": 2,
+        "label": "Auto-Policy Gate"
+      },
+      "series": [
+        {
+          "name": "Automated FinOps",
+          "role": "primary",
+          "values": [100.0, 96.4, 89.2, 83.5, 77.4, 74.1, 72.6],
+          "stated_delta": "-27.4"
+        },
+        {
+          "name": "Manual Quarterly",
+          "role": "secondary",
+          "values": [100.0, 98.8, 97.1, 95.4, 93.2, 92.1, 91.5],
+          "stated_delta": "-8.5"
+        }
+      ]
+    },
+    {
+      "exhibit": "EXHIBIT 03",
+      "kind": "share_hbar",
+      "mode": "share",
+      "sum_to_100": true,
+      "stated_total": 100,
+      "title": "Idle GPUs and oversized staging form 61% of recoverable spend",
+      "subtitle": "Share of total verified enterprise cloud savings pool",
+      "unit": "%",
+      "source_id": "S3",
+      "takeaway": "Scheduling idle inference nodes and parking non-prod clusters recovers 61% of waste before core refactoring.",
+      "items": [
+        {
+          "label": "Idle GPU & Inference Nodes",
+          "value": 34.0,
+          "focal": true
+        },
+        {
+          "label": "Over-Provisioned Staging",
+          "value": 27.0
+        },
+        {
+          "label": "Unattached Block Storage",
+          "value": 18.0
+        },
+        {
+          "label": "Cross-Region Data Egress",
+          "value": 12.0
+        },
+        {
+          "label": "Legacy License Overlap",
+          "value": 9.0
+        }
+      ]
+    },
+    {
+      "exhibit": "EXHIBIT 04",
+      "kind": "quadrant_matrix",
+      "subtype": "matrix",
+      "title": "Top-quartile operators win on both savings yield and payback speed",
+      "subtitle": "2026 operating benchmarks across enterprise FinOps maturity tiers",
+      "unit": "mixed",
+      "source_id": "S4",
+      "takeaway": "Cost governance accelerates delivery: top-quartile teams automate 74% of remediation and recover investment in 4.6 months.",
+      "columns": [
+        {
+          "label": "Maturity Tier",
+          "align": "left"
+        },
+        {
+          "label": "Net Savings",
+          "align": "right",
+          "bar": true,
+          "max": 35
+        },
+        {
+          "label": "Auto-Remediation",
+          "align": "right"
+        },
+        {
+          "label": "Payback (mo)",
+          "align": "right"
+        }
+      ],
+      "rows": [
+        {
+          "cells": ["Top Quartile", "27.4%", "74%", "4.6"],
+          "bar_value": 27.4,
+          "focal": true
+        },
+        {
+          "cells": ["Upper Mid", "18.6%", "49%", "7.2"],
+          "bar_value": 18.6
+        },
+        {
+          "cells": ["Industry Median", "11.2%", "26%", "11.5"],
+          "bar_value": 11.2
+        },
+        {
+          "cells": ["Manual Ad-Hoc", "4.8%", "9%", "18.4"],
+          "bar_value": 4.8
+        }
+      ]
+    }
+  ],
+  "actions": {
+    "title": "Four 90-day priorities for infrastructure leaders",
+    "subtitle": "Sequenced from zero-disruption tagging to policy-enforced automation",
+    "source_id": "S1",
+    "items": [
+      {
+        "priority": "PRIORITY 01",
+        "owner": "FINOPS · DAY 1-30",
+        "title": "Enforce workload cost-center tagging at CI/CD",
+        "detail": "Block untagged staging deployments before resources spin up.",
+        "target": "Target: >= 95% spend attribution"
+      },
+      {
+        "priority": "PRIORITY 02",
+        "owner": "PLATFORM · DAY 15-45",
+        "title": "Schedule idle GPU and dev cluster hibernation",
+        "detail": "Auto-scale inference pools and pause off-hours staging environments.",
+        "target": "Target: 18-24% immediate recovery"
+      },
+      {
+        "priority": "PRIORITY 03",
+        "owner": "ENGINEERING · DAY 30-75",
+        "title": "Attach automated rightsizing PR templates",
+        "detail": "Route weekly telemetry thresholds directly into team sprint queues.",
+        "target": "Target: < 5 business days remediation"
+      },
+      {
+        "priority": "PRIORITY 04",
+        "owner": "CIO / CFO · DAY 60-90",
+        "title": "Review unit economics per customer transaction",
+        "detail": "Replace gross cloud bill tracking with unit margin KPIs.",
+        "target": "Target: < 6 month tooling payback"
+      }
+    ]
+  },
+  "closing": {
+    "title": "Where is your team finding the fastest cloud payback in 2026?",
+    "prompt": "Share whether your largest gains come from GPU scheduling, staging hibernation, or automated rightsizing.",
+    "cta_note": "Save this briefing for Q3 planning."
+  },
+  "post": {
+    "document_title": "2026 Enterprise Cloud FinOps & Automation Benchmark",
+    "hook_line_1": "Cloud cost control has shifted from quarterly spreadsheets to automated guardrails.",
+    "hook_line_2": "In our 2026 benchmark dataset, automated FinOps cut unit compute cost by 27.4%.",
+    "body_bullets": [
+      "68% of surveyed enterprises now run continuous rightsizing (+24 pp vs 2024).",
+      "Idle GPU nodes (34%) and oversized staging (27%) make up 61% of recoverable spend.",
+      "Top-quartile teams reach 4.6-month payback without slowing release velocity."
+    ],
+    "closing_question": "Which workload tier holds the largest recoverable spend in your stack today?",
+    "hashtags": ["#EnterpriseCloud", "#FinOps", "#CloudEconomics", "#PlatformEngineering"]
+  }
+}

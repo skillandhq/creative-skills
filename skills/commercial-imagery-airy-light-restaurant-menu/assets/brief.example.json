@@ -1,0 +1,153 @@
+{
+  "restaurant_name": "Sora Table",
+  "restaurant_name_ja": "素空テーブル",
+  "menu_title": "Early Autumn Seasonal Menu",
+  "menu_title_ja": "初秋・旬のお品書き",
+  "subtitle": "Kyoto-Inspired Dashi Kitchen & Uji Tea Counter · Fictional Sample Venue",
+  "season_tag": "EARLY AUTUMN · 初秋",
+  "vertical_tag": "AUTUMN TABLE",
+  "market": "US",
+  "currency": "USD",
+  "require_allergens": true,
+  "service_note": "Filtered spring water complimentary · Prices exclude local tax · Verified in USD",
+  "address": "142 Cedar Walk, Brookside · soratable.example",
+  "hours": "Wed–Sun 11:30–21:30",
+  "sample_note": "Fictional sample menu",
+  "categories": [
+    {
+      "id": "small-plates",
+      "name": "Small Plates",
+      "name_ja": "先附・小皿",
+      "items": [
+        {
+          "name": "Chilled Yuzu Silken Tofu",
+          "name_ja": "柚子香る冷奴",
+          "price": "11.00",
+          "portion": "150 g",
+          "spice": 0,
+          "allergens": ["soy"],
+          "tags": ["vegan", "seasonal"],
+          "note": "House-pressed soy curd, Kochi yuzu zest, pale white-soy dashi."
+        },
+        {
+          "name": "Charred Shishito & Golden Sesame",
+          "name_ja": "万願寺唐辛子の胡麻和え",
+          "price": "12.50",
+          "portion": "120 g",
+          "spice": 1,
+          "allergens": ["sesame", "soy"],
+          "tags": ["vegan"],
+          "note": "Blistered sweet peppers folded with freshly ground golden sesame."
+        },
+        {
+          "name": "Sea Bream Crudo in Sudachi",
+          "name_ja": "真鯛のすだち薄造り",
+          "price": "18.00",
+          "portion": "6 slices",
+          "spice": 0,
+          "allergens": ["fish", "soy"],
+          "tags": ["signature"],
+          "note": "Line-caught tai, crisp lotus root, cold-pressed sudachi oil."
+        }
+      ]
+    },
+    {
+      "id": "hearth-steam",
+      "name": "Hearth & Steam",
+      "name_ja": "焼物・蒸し物",
+      "items": [
+        {
+          "name": "Saikyo Miso Black Cod",
+          "name_ja": "銀だらの西京焼き",
+          "price": "32.00",
+          "portion": "190 g",
+          "spice": 0,
+          "allergens": ["fish", "soy"],
+          "tags": ["signature"],
+          "note": "48-hour sweet Kyoto white miso marinade, pickled ginger stem."
+        },
+        {
+          "name": "Claypot Matsutake & Kombu Rice",
+          "name_ja": "松茸と昆布の土鍋ご飯",
+          "price": "26.00",
+          "portion": "2 bowls",
+          "spice": 0,
+          "allergens": ["soy"],
+          "tags": ["seasonal", "vegetarian"],
+          "note": "Rishiri kombu broth, autumn pine mushrooms, fresh mitsuba leaf."
+        },
+        {
+          "name": "Hand-Cut Buckwheat Zaru Soba",
+          "name_ja": "手打ち二八ざる蕎麦",
+          "price": "17.00",
+          "portion": "180 g",
+          "spice": 0,
+          "allergens": ["buckwheat", "gluten", "soy", "fish"],
+          "tags": ["signature"],
+          "note": "Stone-milled buckwheat noodles, chilled bonito-kelp dipping tsuyu."
+        },
+        {
+          "name": "Steamed Clear Clam & Mitsuba Broth",
+          "name_ja": "浅利と三つ葉の潮汁",
+          "price": "14.00",
+          "portion": "240 ml",
+          "spice": 0,
+          "allergens": ["shellfish"],
+          "tags": ["seasonal"],
+          "note": "Light sea-salt broth with Manila clams and delicate yuzu peel."
+        }
+      ]
+    },
+    {
+      "id": "tea-wagashi",
+      "name": "Uji Tea & Wagashi",
+      "name_ja": "日本茶・甘味",
+      "items": [
+        {
+          "name": "Uji Ceremonial Usucha Matcha",
+          "name_ja": "宇治お薄抹茶",
+          "price": "9.00",
+          "portion": "120 ml",
+          "spice": 0,
+          "allergens": [],
+          "tags": ["vegan", "signature"],
+          "note": "First-harvest shade-grown Uji leaf whisked to a fine jade foam."
+        },
+        {
+          "name": "Hojicha Custard & Kuromitsu",
+          "name_ja": "焙じ茶のなめらか布丁",
+          "price": "10.00",
+          "portion": "130 g",
+          "spice": 0,
+          "allergens": ["dairy"],
+          "tags": ["seasonal"],
+          "note": "Roasted stem-tea custard finished with Okinawa dark cane syrup."
+        },
+        {
+          "name": "Warm Kinako Warabi Mochi",
+          "name_ja": "本蕨もちと黒豆きなこ",
+          "price": "11.50",
+          "portion": "5 pcs",
+          "spice": 0,
+          "allergens": ["soy"],
+          "tags": ["vegan", "new"],
+          "note": "Hand-kneaded bracken starch dusted with roasted black-soybean flour."
+        }
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "name": "Early Autumn Hearth & Tea Set",
+      "name_ja": "初秋・小昼膳セット",
+      "includes": [
+        "Chilled Yuzu Silken Tofu",
+        "Saikyo Miso Black Cod",
+        "Uji Ceremonial Usucha Matcha"
+      ],
+      "regular_total": "52.00",
+      "price": "46.00",
+      "note": "Served with house-pickled radish and clear kombu broth."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "demo_data": true,
+  "brand": {"name": "砚 INK75", "mark": "INK75"},
+  "product": {
+    "name": "75% 三模机械键盘",
+    "model": "INK75",
+    "category": "82 键 + 旋钮 · 热插拔",
+    "tagline": "Gasket 结构 · 全键热插拔 · 8000 mAh",
+    "badges": ["三模连接", "全键热插拔", "金属旋钮"]
+  },
+  "photos": {
+    "hero": {"file": "ink75-hero.jpg", "real_photo": true, "matches_listing": true},
+    "top": {"file": "ink75-top.jpg", "matches_listing": true},
+    "detail": {"file": "ink75-detail.jpg", "matches_listing": true}
+  },
+  "rights": {"photos_cleared": true, "trademarks_cleared": true},
+  "third_party_marks": ["USB-C"],
+  "titles": {
+    "structure": "俯视图上的 6 处细节",
+    "specs": "INK75 规格一览",
+    "package": "开箱即用的整套配件"
+  },
+  "callouts": [
+    {"label": "深灰功能键，青色字符", "value": "双色", "anchor": [0.119, 0.23]},
+    {"label": "PBT 键帽，原厂高度", "value": "1.5 mm", "anchor": [0.489, 0.34]},
+    {"label": "金属旋钮，可按压", "value": "360°", "anchor": [0.889, 0.23]},
+    {"label": "铝合金 CNC 外壳", "value": "6063", "anchor": [0.2, 0.795]},
+    {"label": "全键热插拔轴座", "value": "5 Pin", "anchor": [0.567, 0.6]},
+    {"label": "独立方向键区", "value": "82 键", "anchor": [0.87, 0.683]}
+  ],
+  "feature": {
+    "figure": "8000",
+    "unit": "mAh",
+    "headline": "一次充电，写满两百小时",
+    "lead": "蓝牙模式、关闭背光连续使用约 200 小时；较上一代续航延长 60%。",
+    "metrics": [
+      {"value": "200", "unit": "h", "label": "蓝牙续航"},
+      {"value": "1000", "unit": "Hz", "label": "有线回报率"},
+      {"value": "3", "unit": "台", "label": "蓝牙多设备切换"}
+    ]
+  },
+  "evidence": [
+    {"claim": "续航延长 60%", "source": "INK 实验室续航对比测试 2027-08"}
+  ],
+  "specs": [
+    {"k": "配列", "v": "82 键 / 75%"},
+    {"k": "结构", "v": "Gasket 5 层"},
+    {"k": "轴体", "v": "线性轴 45 gf"},
+    {"k": "热插拔", "v": "5 Pin 全键"},
+    {"k": "键帽", "v": "PBT 双色 1.5 mm"},
+    {"k": "外壳", "v": "6063 铝 CNC"},
+    {"k": "连接", "v": "三模 / 蓝牙 3 台"},
+    {"k": "旋钮", "v": "360° 可按压"},
+    {"k": "回报率", "v": "1000 Hz"},
+    {"k": "电池", "v": "8000 mAh/200 h"}
+  ],
+  "dimensions": {
+    "width": "328", "depth": "140", "height": "33", "unit": "mm", "weight": "1.58 kg",
+    "bounds": [0.05, 0.151, 0.976, 0.811]
+  },
+  "package": [
+    {"name": "INK75 键盘主体", "qty": "1"},
+    {"name": "USB-C 编织线 1.8 m", "qty": "1"},
+    {"name": "2.4G 接收器", "qty": "1"},
+    {"name": "拔键拔轴二合一工具", "qty": "1"},
+    {"name": "备用线性轴", "qty": "4"},
+    {"name": "说明书与保修卡", "qty": "1"}
+  ],
+  "service": [
+    {"kind": "warranty", "title": "一年质保", "note": "主板与电池"},
+    {"kind": "return", "title": "七天无理由", "note": "配件包装完好"},
+    {"kind": "shipping", "title": "48 小时发货", "note": "工作日 16:00 前下单"}
+  ],
+  "offer": {
+    "currency": "CNY",
+    "list_price": "499",
+    "coupon": "60",
+    "final_price": "439",
+    "list_price_basis": "2027-09 店铺日常成交价",
+    "valid_from": "2027-10-20",
+    "valid_to": "2027-11-11"
+  }
+}

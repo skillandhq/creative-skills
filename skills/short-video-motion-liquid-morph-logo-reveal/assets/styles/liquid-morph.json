@@ -1,0 +1,75 @@
+{
+  "id": "liquid-morph",
+  "label": {
+    "en": "Liquid Morph",
+    "zh": "流体形变"
+  },
+  "summary": "Organic metaball droplets converge, fuse into a glossy rounded liquid cushion with specular glass rim, and morph open into a distortion-free brand mark reveal.",
+  "motion": {
+    "signature": "liquid-morph",
+    "droplet_count": 6,
+    "orbit_radius_ratio": 0.72,
+    "fusion_peak_u": 0.27,
+    "unveil_start_u": 0.24,
+    "unveil_end_u": 0.46,
+    "hold_start_u": 0.48,
+    "hold_end_u": 0.82,
+    "exit_start_u": 0.83,
+    "exit_end_u": 0.99,
+    "secondary_hue_shift_deg": 32,
+    "pill_rule": true,
+    "orbital_micro_blobs": 3
+  },
+  "fonts": {
+    "display": "Outfit",
+    "body": "Plus Jakarta Sans",
+    "mono": "DM Mono",
+    "cjk_display": {
+      "zh": "Noto Sans SC",
+      "ja": "Noto Sans JP",
+      "ko": "Noto Sans KR"
+    },
+    "cjk_body": {
+      "zh": "Noto Sans SC",
+      "ja": "Noto Sans JP",
+      "ko": "Noto Sans KR"
+    }
+  },
+  "themes": {
+    "dark": {
+      "bg_top": "#0A1022",
+      "bg_bottom": "#131F3A",
+      "ink": "#F8FAFC",
+      "muted": "#CBD5E1",
+      "rule": "#384B6E",
+      "accent": "#4F8BFF",
+      "accent_secondary": "#9B6BFF",
+      "rim_tint": "#E0F2FE",
+      "plate_bg": "#F8FAFC",
+      "plate_border": "#DBEAFE",
+      "blob_opacity": 0.92,
+      "ambient_glow_alpha": 0.24
+    },
+    "light": {
+      "bg_top": "#F5F8FD",
+      "bg_bottom": "#E7EEF9",
+      "ink": "#0F172A",
+      "muted": "#475569",
+      "rule": "#C7D4E8",
+      "accent": "#2454B3",
+      "accent_secondary": "#6D4FD8",
+      "rim_tint": "#FFFFFF",
+      "plate_bg": "#0F172A",
+      "plate_border": "#334155",
+      "blob_opacity": 0.88,
+      "ambient_glow_alpha": 0.18
+    }
+  },
+  "typography": {
+    "brand_weight": 700,
+    "brand_tracking_em": -0.015,
+    "brand_transform": "none",
+    "tagline_weight": 500,
+    "url_weight": 500
+  }
+}

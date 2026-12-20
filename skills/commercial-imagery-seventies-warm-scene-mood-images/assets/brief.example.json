@@ -1,0 +1,20 @@
+{
+  "brand": {"name": "SUNDAZE"},
+  "product": {
+    "name": "Sunset Stripe Enamel Mug",
+    "image": "sunset-stripe-mug.png",
+    "matches_real_item_confirmed": true
+  },
+  "audience": "Slow-morning coffee drinkers and weekend campers, 25 to 40, who like retro colour",
+  "copy": {
+    "lines": [
+      {"headline": "Pour a little sunshine", "tagline": "Sunset Stripe enamel mug, 12 oz, hand-dipped over steel"},
+      {"headline": "Slow mornings, warm hands", "tagline": "Three bands of colour fired onto every mug"},
+      {"headline": "Made for the long way round", "tagline": "Light enough for the pack, tough enough for the camp stove"},
+      {"headline": "Good days start striped", "tagline": "Sunset Stripe enamel mug, 12 oz"}
+    ],
+    "badge": "New for autumn"
+  },
+  "footnote": "Demo data",
+  "usage": "secondary"
+}

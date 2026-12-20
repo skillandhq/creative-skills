@@ -1,0 +1,26 @@
+{
+  "about": "Font families a deck may name and previews may load. All are under the SIL Open Font License 1.1. CJK families are never bundled: users install them from the download page. A Skill may also bundle OFL Latin faces in its fonts/ folder; those are allowed after the OFL check. render_aliases are other names of the same design that previews may load when the named family is not installed.",
+  "families": {
+    "Noto Sans": {"license": "OFL-1.1", "role": "latin", "download": "https://fonts.google.com/noto/specimen/Noto+Sans", "render_aliases": []},
+    "Noto Serif": {"license": "OFL-1.1", "role": "latin", "download": "https://fonts.google.com/noto/specimen/Noto+Serif", "render_aliases": []},
+    "Liberation Sans": {"license": "OFL-1.1", "role": "latin", "download": "https://github.com/liberationfonts/liberation-fonts/releases", "render_aliases": []},
+    "Liberation Serif": {"license": "OFL-1.1", "role": "latin", "download": "https://github.com/liberationfonts/liberation-fonts/releases", "render_aliases": []},
+    "Carlito": {"license": "OFL-1.1", "role": "latin", "download": "https://fonts.google.com/specimen/Carlito", "render_aliases": []},
+    "Noto Sans SC": {"license": "OFL-1.1", "role": "cjk", "script": "Hans", "lang": "zh-CN", "download": "https://fonts.google.com/noto/specimen/Noto+Sans+SC", "render_aliases": ["Noto Sans CJK SC", "Source Han Sans SC", "Source Han Sans CN", "Noto Sans S Chinese"]},
+    "Noto Sans TC": {"license": "OFL-1.1", "role": "cjk", "script": "Hant", "lang": "zh-TW", "download": "https://fonts.google.com/noto/specimen/Noto+Sans+TC", "render_aliases": ["Noto Sans CJK TC", "Source Han Sans TC", "Source Han Sans TW", "Noto Sans T Chinese"]},
+    "Noto Sans JP": {"license": "OFL-1.1", "role": "cjk", "script": "Jpan", "lang": "ja-JP", "download": "https://fonts.google.com/noto/specimen/Noto+Sans+JP", "render_aliases": ["Noto Sans CJK JP", "Source Han Sans JP", "Source Han Sans", "Noto Sans Japanese"]},
+    "Noto Sans KR": {"license": "OFL-1.1", "role": "cjk", "script": "Hang", "lang": "ko-KR", "download": "https://fonts.google.com/noto/specimen/Noto+Sans+KR", "render_aliases": ["Noto Sans CJK KR", "Source Han Sans KR", "Source Han Sans K", "Noto Sans Korean"]},
+    "Noto Serif SC": {"license": "OFL-1.1", "role": "cjk", "script": "Hans", "lang": "zh-CN", "download": "https://fonts.google.com/noto/specimen/Noto+Serif+SC", "render_aliases": ["Noto Serif CJK SC", "Source Han Serif SC", "Source Han Serif CN"]},
+    "Noto Serif TC": {"license": "OFL-1.1", "role": "cjk", "script": "Hant", "lang": "zh-TW", "download": "https://fonts.google.com/noto/specimen/Noto+Serif+TC", "render_aliases": ["Noto Serif CJK TC", "Source Han Serif TC", "Source Han Serif TW"]},
+    "Noto Serif JP": {"license": "OFL-1.1", "role": "cjk", "script": "Jpan", "lang": "ja-JP", "download": "https://fonts.google.com/noto/specimen/Noto+Serif+JP", "render_aliases": ["Noto Serif CJK JP", "Source Han Serif JP", "Source Han Serif"]},
+    "Noto Serif KR": {"license": "OFL-1.1", "role": "cjk", "script": "Hang", "lang": "ko-KR", "download": "https://fonts.google.com/noto/specimen/Noto+Serif+KR", "render_aliases": ["Noto Serif CJK KR", "Source Han Serif KR", "Source Han Serif K"]}
+  },
+  "cjk_by_lang": {
+    "zh-CN": "Noto Sans SC",
+    "zh-SG": "Noto Sans SC",
+    "zh-TW": "Noto Sans TC",
+    "zh-HK": "Noto Sans TC",
+    "ja-JP": "Noto Sans JP",
+    "ko-KR": "Noto Sans KR"
+  }
+}

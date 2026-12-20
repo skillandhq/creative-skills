@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "note": "Fonts are not bundled with the skill. Install them locally or pass --fonts-dir. All listed families are SIL OFL 1.1 from the Skilland allowlist.",
+  "latin": [
+    {
+      "key": "display",
+      "family": "Caveat Brush",
+      "weights": [400],
+      "purpose": "Thick marker-brush display headlines, circled keywords, and giant numbers",
+      "download": "fonts.google.com/specimen/Caveat+Brush",
+      "license": "SIL OFL 1.1",
+      "file_hints": ["caveatbrush"]
+    },
+    {
+      "key": "hand",
+      "family": "Patrick Hand",
+      "weights": [400],
+      "purpose": "Hand-lettered sticky-note checklist items, comparison notes, and callout tags",
+      "download": "fonts.google.com/specimen/Patrick+Hand",
+      "license": "SIL OFL 1.1",
+      "file_hints": ["patrickhand"]
+    },
+    {
+      "key": "body",
+      "family": "Plus Jakarta Sans",
+      "weights": [500, 700],
+      "purpose": "High-legibility captions, metadata badges, and numeric units",
+      "download": "fonts.google.com/specimen/Plus+Jakarta+Sans",
+      "license": "SIL OFL 1.1",
+      "file_hints": ["plusjakartasans"]
+    }
+  ],
+  "cjk": {
+    "zh": {
+      "key": "cjk",
+      "family": "Noto Sans SC",
+      "weights": [400, 700, 900],
+      "purpose": "Simplified Chinese marker titles, sticky notes, and captions",
+      "download": "fonts.google.com/noto/specimen/Noto+Sans+SC",
+      "license": "SIL OFL 1.1",
+      "file_hints": ["notosanssc"],
+      "alternates": [
+        {
+          "family": "ZCOOL KuaiLe",
+          "download": "fonts.google.com/specimen/ZCOOL+KuaiLe"
+        }
+      ]
+    },
+    "ja": {
+      "key": "cjk",
+      "family": "Noto Sans JP",
+      "weights": [400, 700, 900],
+      "purpose": "Japanese marker titles, sticky notes, and captions",
+      "download": "fonts.google.com/noto/specimen/Noto+Sans+JP",
+      "license": "SIL OFL 1.1",
+      "file_hints": ["notosansjp"],
+      "alternates": [
+        {
+          "family": "Yusei Magic",
+          "download": "fonts.google.com/specimen/Yusei+Magic"
+        }
+      ]
+    },
+    "ko": {
+      "key": "cjk",
+      "family": "Noto Sans KR",
+      "weights": [400, 700, 900],
+      "purpose": "Korean marker titles, sticky notes, and captions",
+      "download": "fonts.google.com/noto/specimen/Noto+Sans+KR",
+      "license": "SIL OFL 1.1",
+      "file_hints": ["notosanskr"],
+      "alternates": [
+        {
+          "family": "Gaegu",
+          "download": "fonts.google.com/specimen/Gaegu"
+        }
+      ]
+    }
+  }
+}

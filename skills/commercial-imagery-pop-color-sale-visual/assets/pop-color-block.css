@@ -1,0 +1,502 @@
+/* Pop Color Block (撞色快闪) shared stylesheet (version 1).
+ * Reusable across Pop Color Block skills (IMG-008, IMG-090, IMG-227).
+ * Uses CSS variables (--pcb-*) populated from assets/styles/pop-color-block.json.
+ * No system fallback fonts; font families come from sk_fonts @font-face rules.
+ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--pcb-bg);
+  color: var(--pcb-ink);
+  font-family: "pcb-body", "pcb-display";
+  -webkit-font-smoothing: antialiased;
+}
+
+.pcb-canvas {
+  position: relative;
+  width: var(--pcb-w, 1600px);
+  height: var(--pcb-h, 1600px);
+  overflow: hidden;
+  background-color: var(--pcb-bg);
+  background-image: radial-gradient(var(--pcb-grid-dot) 2px, transparent 2px);
+  background-size: 32px 32px;
+}
+
+/* Geometric color-block architectural layers */
+.pcb-geo-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.pcb-block-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 360px;
+  background: var(--pcb-primary);
+  border-bottom: 5px solid var(--pcb-border);
+}
+
+.pcb-block-left {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 580px;
+  background: var(--pcb-primary);
+  border-right: 5px solid var(--pcb-border);
+}
+
+.pcb-block-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 540px;
+  background: var(--pcb-primary);
+  border-left: 5px solid var(--pcb-border);
+}
+
+.pcb-block-corner-flash {
+  position: absolute;
+  background: var(--pcb-flash);
+  border: 4px solid var(--pcb-border);
+  box-shadow: 8px 8px 0 var(--pcb-shadow);
+}
+
+.pcb-stripe-bar {
+  position: absolute;
+  height: 22px;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--pcb-flash),
+    var(--pcb-flash) 18px,
+    var(--pcb-border) 18px,
+    var(--pcb-border) 34px
+  );
+  border-top: 3px solid var(--pcb-border);
+  border-bottom: 3px solid var(--pcb-border);
+}
+
+/* Main content container above geometry */
+.pcb-layer {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+}
+
+/* Hard-edged pop card */
+.pcb-card {
+  background: var(--pcb-surface);
+  border: 4px solid var(--pcb-border);
+  border-radius: 14px;
+  box-shadow: 8px 8px 0 var(--pcb-shadow);
+}
+
+.pcb-card-primary {
+  background: var(--pcb-primary);
+  color: var(--pcb-on-primary);
+  border: 4px solid var(--pcb-border);
+  border-radius: 14px;
+  box-shadow: 8px 8px 0 var(--pcb-shadow);
+}
+
+.pcb-card-flash {
+  background: var(--pcb-flash);
+  color: var(--pcb-on-flash);
+  border: 4px solid var(--pcb-border);
+  border-radius: 14px;
+  box-shadow: 8px 8px 0 var(--pcb-shadow);
+}
+
+.pcb-card-pop {
+  background: var(--pcb-pop);
+  color: var(--pcb-on-pop);
+  border: 4px solid var(--pcb-border);
+  border-radius: 14px;
+  box-shadow: 8px 8px 0 var(--pcb-shadow);
+}
+
+/* Typography roles */
+.pcb-display {
+  font-family: "pcb-display", "pcb-body";
+  font-weight: 800;
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+}
+
+:lang(zh) .pcb-display,
+:lang(ja) .pcb-display,
+:lang(ko) .pcb-display {
+  line-height: 1.48;
+}
+
+.pcb-body {
+  font-family: "pcb-body", "pcb-display";
+  font-weight: 600;
+  line-height: 1.34;
+}
+
+:lang(zh) .pcb-body,
+:lang(ja) .pcb-body,
+:lang(ko) .pcb-body {
+  line-height: 1.48;
+}
+
+.pcb-mono {
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+/* Badges & pills */
+.pcb-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  border: 4px solid var(--pcb-border);
+  border-radius: 10px;
+  box-shadow: 5px 5px 0 var(--pcb-shadow);
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-size: 34px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.pcb-badge-flash {
+  background: var(--pcb-flash);
+  color: var(--pcb-on-flash);
+}
+
+.pcb-badge-primary {
+  background: var(--pcb-primary);
+  color: var(--pcb-on-primary);
+}
+
+.pcb-badge-pop {
+  background: var(--pcb-pop);
+  color: var(--pcb-on-pop);
+}
+
+.pcb-badge-surface {
+  background: var(--pcb-surface);
+  color: var(--pcb-ink);
+}
+
+/* Unaltered product stage: never applies color filters or distortion */
+.pcb-stage-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--pcb-stage-pad);
+  border: 4px solid var(--pcb-border);
+  border-radius: 20px;
+  box-shadow: 10px 10px 0 var(--pcb-shadow);
+  overflow: hidden;
+}
+
+.pcb-stage-open {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pcb-product-img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: none !important;
+  mix-blend-mode: normal !important;
+  opacity: 1 !important;
+}
+
+.pcb-product-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: none !important;
+  mix-blend-mode: normal !important;
+}
+
+/* Oversized Pop Price Tag (大字价签) */
+.pcb-price-tag {
+  position: relative;
+  background: var(--pcb-pop);
+  color: var(--pcb-on-pop);
+  border: 5px solid var(--pcb-border);
+  border-radius: 16px;
+  box-shadow: 10px 10px 0 var(--pcb-shadow);
+  padding: 24px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pcb-price-tag-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.pcb-price-kicker {
+  display: inline-block;
+  background: var(--pcb-flash);
+  color: var(--pcb-on-flash);
+  border: 3px solid var(--pcb-border);
+  border-radius: 6px;
+  padding: 6px 16px;
+  font-family: "pcb-mono", "pcb-body";
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.48;
+}
+
+.pcb-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.pcb-price-mega {
+  font-family: "pcb-display", "pcb-body";
+  font-weight: 800;
+  font-size: 102px;
+  line-height: 1.42;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
+
+.pcb-price-was {
+  font-family: "pcb-mono", "pcb-body";
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.48;
+  text-decoration: line-through;
+  text-decoration-thickness: 4px;
+  opacity: 0.94;
+}
+
+.pcb-price-meta {
+  font-family: "pcb-body", "pcb-display";
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.48;
+}
+
+/* Callout strips */
+.pcb-callout {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: var(--pcb-surface);
+  color: var(--pcb-ink);
+  border: 4px solid var(--pcb-border);
+  border-radius: 12px;
+  box-shadow: 6px 6px 0 var(--pcb-shadow);
+  padding: 16px 22px;
+}
+
+.pcb-callout-num {
+  flex: 0 0 auto;
+  min-width: 64px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--pcb-flash);
+  color: var(--pcb-on-flash);
+  border: 3px solid var(--pcb-border);
+  border-radius: 8px;
+  font-family: "pcb-mono", "pcb-body";
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.pcb-callout-text {
+  font-family: "pcb-body", "pcb-display";
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.46;
+  color: var(--pcb-ink);
+}
+
+/* Loupe cards */
+.pcb-loupe-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background: var(--pcb-surface);
+  color: var(--pcb-ink);
+  border: 4px solid var(--pcb-border);
+  border-radius: 16px;
+  box-shadow: 8px 8px 0 var(--pcb-shadow);
+  padding: 18px 22px;
+}
+
+.pcb-loupe-ring {
+  flex: 0 0 196px;
+  width: 196px;
+  height: 196px;
+  border-radius: 50%;
+  border: 5px solid var(--pcb-border);
+  background: var(--pcb-stage-pad);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pcb-loupe-ring img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: none !important;
+}
+
+/* Spec tiles */
+.pcb-spec-tile {
+  background: var(--pcb-surface);
+  color: var(--pcb-ink);
+  border: 4px solid var(--pcb-border);
+  border-radius: 14px;
+  box-shadow: 7px 7px 0 var(--pcb-shadow);
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.pcb-spec-tile.is-accent {
+  background: var(--pcb-flash);
+  color: var(--pcb-on-flash);
+}
+
+.pcb-spec-val {
+  font-family: "pcb-display", "pcb-body";
+  font-weight: 800;
+  font-size: 56px;
+  line-height: 1.46;
+  font-variant-numeric: tabular-nums;
+}
+
+.pcb-spec-name {
+  font-family: "pcb-mono", "pcb-body";
+  font-weight: 700;
+  font-size: 34px;
+  line-height: 1.5;
+}
+
+/* Comparison table */
+.pcb-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--pcb-surface);
+  border: 4px solid var(--pcb-border);
+  border-radius: 16px;
+  box-shadow: 9px 9px 0 var(--pcb-shadow);
+  overflow: hidden;
+}
+
+.pcb-table th,
+.pcb-table td {
+  padding: 22px 24px;
+  text-align: left;
+  border-bottom: 3px solid var(--pcb-border);
+  font-size: 35px;
+  line-height: 1.2;
+}
+
+.pcb-table tr:last-child td {
+  border-bottom: none;
+}
+
+.pcb-table th {
+  font-family: "pcb-display", "pcb-body";
+  font-weight: 800;
+  font-size: 36px;
+}
+
+.pcb-col-metric {
+  background: var(--pcb-surface-alt);
+  color: var(--pcb-ink);
+  font-weight: 700;
+  width: 28%;
+  border-right: 3px solid var(--pcb-border);
+}
+
+.pcb-col-ours {
+  background: var(--pcb-flash);
+  color: var(--pcb-on-flash);
+  font-weight: 800;
+  width: 38%;
+  border-right: 3px solid var(--pcb-border);
+}
+
+.pcb-col-ours-head {
+  background: var(--pcb-primary);
+  color: var(--pcb-on-primary);
+  border-right: 3px solid var(--pcb-border);
+}
+
+.pcb-col-other {
+  background: var(--pcb-surface);
+  color: var(--pcb-muted);
+  font-weight: 600;
+  width: 34%;
+}
+
+/* Detail page (750px / 790px mobile strip) */
+.pcb-detail-canvas {
+  width: var(--pcb-w, 750px);
+  background: var(--pcb-bg);
+  color: var(--pcb-ink);
+  font-family: "pcb-body", "pcb-display";
+}
+
+.pcb-detail-section {
+  position: relative;
+  width: 100%;
+  padding: 40px 36px;
+  border-bottom: 5px solid var(--pcb-border);
+}
+
+.pcb-detail-section.is-primary {
+  background: var(--pcb-primary);
+  color: var(--pcb-on-primary);
+}
+
+.pcb-detail-section.is-flash {
+  background: var(--pcb-flash);
+  color: var(--pcb-on-flash);
+}
+
+.pcb-detail-section.is-bg {
+  background-color: var(--pcb-bg);
+  background-image: radial-gradient(var(--pcb-grid-dot) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+  color: var(--pcb-ink);
+}

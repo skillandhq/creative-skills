@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "id": "bento-cards-tutorial-cover",
+  "name": {
+    "en": "Bento Cards Tutorial Cover",
+    "zh": "便当格卡片 · 教程类视频封面"
+  },
+  "about": "Design tokens for Bento Cards Tutorial Video Cover: modular rounded cards arranged in an asymmetric bento grid with crisp 1.5px hairline borders, subtle layered elevation, clear information zones, and light/dark themes.",
+  "default_theme": "studio-light",
+  "grid": {
+    "radius_16x9": 28,
+    "radius_9x16": 24,
+    "radius_3x4": 26,
+    "gap_16x9": 20,
+    "gap_9x16": 16,
+    "gap_3x4": 18,
+    "border_px": 2
+  },
+  "themes": {
+    "studio-light": {
+      "label": "Studio Light (Light)",
+      "mode": "light",
+      "stage": "#EDF2F8",
+      "stage_dot": "rgba(29, 86, 200, 0.08)",
+      "card": "#FFFFFF",
+      "card_alt": "#E5EDF9",
+      "card_tint": "#F4F7FD",
+      "card_muted": "#E9EEF6",
+      "dark_card": "#131D33",
+      "dark_card_ink": "#F7F9FC",
+      "dark_card_muted": "#B5C3DC",
+      "accent": "#1D56C8",
+      "accent_2": "#0F766E",
+      "accent_ink": "#FFFFFF",
+      "accent_soft": "#DCE8FF",
+      "accent_soft_ink": "#143D94",
+      "ink": "#101828",
+      "ink_muted": "#475467",
+      "border": "#D2DCEB",
+      "border_strong": "#B6C6DF",
+      "chrome_bg": "#F4F7FC",
+      "shadow": "0 10px 28px rgba(16, 24, 40, 0.07), 0 2px 6px rgba(16, 24, 40, 0.04)",
+      "shadow_accent": "0 14px 32px rgba(29, 86, 200, 0.24)"
+    },
+    "warm-paper": {
+      "label": "Warm Paper (Light)",
+      "mode": "light",
+      "stage": "#F2EDE4",
+      "stage_dot": "rgba(186, 75, 36, 0.075)",
+      "card": "#FFFDF9",
+      "card_alt": "#ECE4D7",
+      "card_tint": "#F8F1EA",
+      "card_muted": "#E8E0D4",
+      "dark_card": "#231E1A",
+      "dark_card_ink": "#FAF7F2",
+      "dark_card_muted": "#C9BFB3",
+      "accent": "#BA4B24",
+      "accent_2": "#2C6B4F",
+      "accent_ink": "#FFFFFF",
+      "accent_soft": "#F6DFD3",
+      "accent_soft_ink": "#893012",
+      "ink": "#1C1814",
+      "ink_muted": "#595047",
+      "border": "#DBD1C3",
+      "border_strong": "#C3B5A2",
+      "chrome_bg": "#F7F2EB",
+      "shadow": "0 10px 28px rgba(28, 24, 20, 0.07), 0 2px 6px rgba(28, 24, 20, 0.04)",
+      "shadow_accent": "0 14px 32px rgba(186, 75, 36, 0.24)"
+    },
+    "obsidian-dark": {
+      "label": "Obsidian Dark (Dark)",
+      "mode": "dark",
+      "stage": "#0B0F17",
+      "stage_dot": "rgba(148, 163, 184, 0.09)",
+      "card": "#141B29",
+      "card_alt": "#1B2436",
+      "card_tint": "#122138",
+      "card_muted": "#0F1521",
+      "dark_card": "#202C42",
+      "dark_card_ink": "#F8FAFC",
+      "dark_card_muted": "#A6B6D0",
+      "accent": "#38BDF8",
+      "accent_2": "#34D399",
+      "accent_ink": "#071525",
+      "accent_soft": "#16304A",
+      "accent_soft_ink": "#7DD3FC",
+      "ink": "#F4F7FC",
+      "ink_muted": "#A3B1C8",
+      "border": "#263248",
+      "border_strong": "#374867",
+      "chrome_bg": "#192233",
+      "shadow": "0 16px 36px rgba(0, 0, 0, 0.42), 0 2px 8px rgba(0, 0, 0, 0.28)",
+      "shadow_accent": "0 14px 34px rgba(56, 189, 248, 0.22)"
+    }
+  },
+  "fonts": {
+    "latin": {
+      "title": { "family": "Plus Jakarta Sans", "weights": [700, 800], "alternates": ["Hanken Grotesk", "Inter"] },
+      "body": { "family": "Inter", "weights": [500, 600], "alternates": ["Plus Jakarta Sans", "Hanken Grotesk"] },
+      "mono": { "family": "JetBrains Mono", "weights": [600, 700], "alternates": ["Inter", "Plus Jakarta Sans"] }
+    },
+    "zh": {
+      "title": { "family": "Noto Sans SC", "weights": [700, 800], "alternates": [] },
+      "body": { "family": "Noto Sans SC", "weights": [500, 600], "alternates": [] },
+      "mono": { "family": "JetBrains Mono", "weights": [600, 700], "alternates": ["Noto Sans SC"] }
+    },
+    "ja": {
+      "title": { "family": "Noto Sans JP", "weights": [700, 800], "alternates": [] },
+      "body": { "family": "Noto Sans JP", "weights": [500, 600], "alternates": [] },
+      "mono": { "family": "JetBrains Mono", "weights": [600, 700], "alternates": ["Noto Sans JP"] }
+    },
+    "ko": {
+      "title": { "family": "Noto Sans KR", "weights": [700, 800], "alternates": [] },
+      "body": { "family": "Noto Sans KR", "weights": [500, 600], "alternates": [] },
+      "mono": { "family": "JetBrains Mono", "weights": [600, 700], "alternates": ["Noto Sans KR"] }
+    }
+  },
+  "typography": {
+    "16x9": {
+      "title_start_latin": 164,
+      "title_start_cjk": 162,
+      "title_lines_latin": 3,
+      "title_lines_cjk": 3,
+      "line_height_latin": 1.15,
+      "line_height_cjk": 1.38,
+      "badge_px": 46,
+      "outcome_px": 34,
+      "channel_px": 30,
+      "chip_px": 26
+    },
+    "9x16": {
+      "title_start_latin": 134,
+      "title_start_cjk": 132,
+      "title_lines_latin": 3,
+      "title_lines_cjk": 3,
+      "line_height_latin": 1.15,
+      "line_height_cjk": 1.38,
+      "badge_px": 38,
+      "outcome_px": 30,
+      "channel_px": 26,
+      "chip_px": 23
+    },
+    "3x4": {
+      "title_start_latin": 144,
+      "title_start_cjk": 140,
+      "title_lines_latin": 3,
+      "title_lines_cjk": 3,
+      "line_height_latin": 1.15,
+      "line_height_cjk": 1.38,
+      "badge_px": 40,
+      "outcome_px": 32,
+      "channel_px": 28,
+      "chip_px": 24
+    }
+  }
+}

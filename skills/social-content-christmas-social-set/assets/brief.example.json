@@ -1,0 +1,63 @@
+{
+  "brand": {
+    "name": "Juniper Bakehouse",
+    "tagline": "Small-batch bakery on Alder Street",
+    "handle": "@juniperbakehouse"
+  },
+  "year": 2027,
+  "greeting_style": "christmas",
+  "campaign": {
+    "type": "preorder",
+    "headline": "Christmas pre-orders are open",
+    "subline": "Four bakes for the holiday table, made in small batches and boxed for pickup.",
+    "list_title": "The 2027 holiday box",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Spiced orange stollen",
+        "note": "Marzipan centre, serves eight",
+        "price": "34"
+      },
+      {
+        "name": "Gingerbread house kit",
+        "note": "Six panels, icing and sweets",
+        "price": "28.50"
+      },
+      {
+        "name": "Cranberry pecan sourdough",
+        "note": "900 g loaf, sliced on request",
+        "price": "12"
+      },
+      {
+        "name": "Mince pies, box of six",
+        "note": "All-butter pastry",
+        "price": "18",
+        "was_price": "20",
+        "percent_off": 10
+      }
+    ],
+    "dates": {
+      "order_open": "2027-11-29",
+      "order_by": "2027-12-19",
+      "pickup_from": "2027-12-22",
+      "pickup_to": "2027-12-24"
+    },
+    "stated_weekdays": {
+      "order_by": "Sunday"
+    },
+    "cta": "Order at the counter or at juniperbakehouse.example",
+    "fine_print": "Sample data for a fictional bakery."
+  },
+  "greeting": {
+    "message": "Thank you for every loaf, every cold-morning queue and every kind word this year. We bake until the 24th, then we rest.",
+    "signoff": "From all of us at Juniper Bakehouse",
+    "note": "Closed Dec 25–26 · Back Mon, Dec 27"
+  },
+  "hashtags": [
+    "JuniperBakehouse",
+    "HolidayBaking"
+  ],
+  "confirm": {
+    "facts_checked": true
+  }
+}

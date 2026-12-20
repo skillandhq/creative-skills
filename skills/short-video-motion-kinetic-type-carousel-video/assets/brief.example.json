@@ -1,0 +1,23 @@
+{
+  "title": "Three steps to a new agent skill",
+  "brand": "Skilland",
+  "lang": "en",
+  "mood": "cobalt",
+  "bpm": 100,
+  "cards": [
+    {"kicker": "Skill portal", "headline": "Give your agent *new skills*",
+     "points": ["Find skills for everyday work and add them to your agent."],
+     "image": "card-01-cover.png", "image_alt": "Skilland cover card"},
+    {"kicker": "Step 1", "headline": "Find skills *by task*",
+     "points": ["Browse by the work you need done", "English, Chinese, Japanese and Korean"],
+     "image": "card-02-find.png", "image_alt": "Scenario tiles for browsing skills by task"},
+    {"kicker": "Step 2", "headline": "Check the *safety scan*",
+     "points": ["Open-source skills from GitHub", "Checked automatically before they are listed"],
+     "image": "card-03-scan.png", "image_alt": "Skill card with automatic check results"},
+    {"kicker": "Step 3", "headline": "Add it to *your agent*",
+     "points": ["Pick a skill", "Add it to the agent you already use"],
+     "image": "card-04-add.png", "image_alt": "Adding a skill to an agent"}
+  ],
+  "closing": {"headline": "Find your *next skill*", "url": "skilland.app", "note": "Interface shown is an illustration."},
+  "rights": {"images_cleared": true, "people_in_images": false}
+}

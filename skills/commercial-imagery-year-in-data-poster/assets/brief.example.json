@@ -1,0 +1,59 @@
+{
+  "year": 2027,
+  "org": {
+    "name": "Northside Riders",
+    "tagline": "Community cycling club"
+  },
+  "title": "The year in data",
+  "subtitle": "Twelve months of club rides, counted from the sign-in sheets: every kilometre, every climb and every new face on the Saturday start line.",
+  "period": {"start": "2027-01-01", "end": "2027-12-31"},
+  "as_of": "2028-01-08",
+  "source": "Northside Riders ride log: paper sign-in sheets matched with the club GPS export.",
+  "basis": "Club rides only; solo rides are not counted. Distance is per rider per ride, summed over all riders.",
+  "demo_data": true,
+  "monthly": {
+    "label": "Kilometres ridden together",
+    "unit": "km",
+    "values": [6480, 7150, 11920, 15340, 19870, 22410, 24960, 23180, 18650, 13270, 8940, 6230],
+    "stated_total": 178400,
+    "prior_total": 152800,
+    "stated_change_pct": 16.8
+  },
+  "stats": [
+    {"label": "Group rides led", "value": 312, "unit": "rides", "prior": 268, "stated_change_pct": 16.4},
+    {"label": "Active members", "value": 486, "prior": 421, "stated_change_pct": 15.4},
+    {"label": "Metres climbed", "value": "1,964,000", "unit": "m", "note": "Club rides, all riders"},
+    {"label": "Raised for charity", "value": 14250, "prefix": "£", "note": "Air ambulance century ride"}
+  ],
+  "breakdown": {
+    "title": "Rides by type",
+    "unit": "rides",
+    "stated_total": 312,
+    "items": [
+      {"label": "Road", "value": 148, "stated_pct": 47.4},
+      {"label": "Gravel", "value": 61, "stated_pct": 19.6},
+      {"label": "Social and café", "value": 54, "stated_pct": 17.3},
+      {"label": "Beginner", "value": 31, "stated_pct": 9.9},
+      {"label": "Women's", "value": 18, "stated_pct": 5.8}
+    ]
+  },
+  "ranking": {
+    "title": "Most-ridden routes",
+    "unit": "rides",
+    "items": [
+      {"label": "Reservoir Loop", "value": 46, "note": "58 km"},
+      {"label": "Mill Lane Hills", "value": 39, "note": "74 km"},
+      {"label": "Canal Towpath Social", "value": 33, "note": "32 km"},
+      {"label": "Three Bridges Hundred", "value": 27, "note": "101 km"},
+      {"label": "Quarry Ridge Gravel", "value": 22, "note": "46 km"}
+    ]
+  },
+  "milestones": [
+    {"date": "2027-01-09", "text": "First ride of the year: 41 riders at two below zero"},
+    {"date": "2027-03-20", "text": "Beginner programme opens with 31 sign-ups"},
+    {"date": "2027-06-19", "text": "Midsummer 200: the longest club ride yet, 204 km"},
+    {"date": "2027-09-11", "text": "Charity century raises £9,800 in one day"},
+    {"date": "2027-12-04", "text": "Ride leader number 38 qualifies"}
+  ],
+  "closing": "Thank you for every kilometre. See you in 2028."
+}

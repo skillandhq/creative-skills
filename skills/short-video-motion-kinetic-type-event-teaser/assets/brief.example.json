@@ -1,0 +1,63 @@
+{
+  "event_name": "DESIGN SYSTEMS SUMMIT 2027",
+  "edition": "ANNUAL CONFERENCE · EDITION VII",
+  "mood": "config-obsidian-volt",
+  "ratio": "16:9",
+  "lang": "en",
+  "duration_sec": 15.0,
+  "bpm": 108,
+  "beat_hz": 1.8,
+  "hook_lines": [
+    "BUILD FASTER.",
+    "SHIP TOGETHER.",
+    "DESIGN AT SCALE."
+  ],
+  "tagline": "Two days of architecture talks, live token demos, and component critiques.",
+  "date_start": "2027-10-14",
+  "date_end": "2027-10-15",
+  "date_display": "OCT 14–15",
+  "time_window": "09:00–18:00",
+  "timezone": "EST",
+  "city": "BOSTON",
+  "venue": "BOSTON & LIVE STREAM",
+  "organizer": "OPEN SYSTEMS COLLECTIVE",
+  "cta_label": "CLAIM YOUR PASS",
+  "registration_url": "designsystems2027.org",
+  "highlights": [
+    {
+      "value": "24",
+      "label": "SPEAKERS"
+    },
+    {
+      "value": "3",
+      "label": "DEEP TRACKS"
+    },
+    {
+      "value": "LIVE",
+      "label": "TOKEN DEMOS"
+    }
+  ],
+  "topic_pills": [
+    "24 SPEAKERS",
+    "3 TRACKS",
+    "LIVE DEMOS",
+    "MULTI-BRAND TOKENS"
+  ],
+  "lineup": [
+    {
+      "tag": "KEYNOTE",
+      "title": "Zero-Drift Design Tokens Across Web & Native",
+      "speaker": "Maya Lin · Principal Systems Architect"
+    },
+    {
+      "tag": "WORKSHOP",
+      "title": "Accessible Motion & Kinetic Systems at 60fps",
+      "speaker": "Devon Brooks · Staff Motion Engineer"
+    },
+    {
+      "tag": "PANEL",
+      "title": "Scaling Component Libraries for 400+ Engineers",
+      "speaker": "Sora Takahashi & Nadia Patel"
+    }
+  ]
+}

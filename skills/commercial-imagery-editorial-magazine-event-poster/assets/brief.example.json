@@ -1,0 +1,72 @@
+{
+  "event": {
+    "title": "Slow Light",
+    "title_emphasis": "Light",
+    "subtitle": "An evening of analog photography",
+    "kicker": "Talks · Darkroom demo · Print swap",
+    "edition": "No. 07",
+    "intro": "Three people who still work in silver and paper open their contact sheets. Watch a print come up in the tray, bring one of your own to swap, and stay for the questions.",
+    "quote": {
+      "text": "A negative is a promise. The print is where you decide whether to keep it.",
+      "attribution": "Ines Varga"
+    },
+    "date": "2027-11-18",
+    "weekday": "Thursday",
+    "start_time": "18:30",
+    "end_time": "21:30",
+    "doors_time": "18:00",
+    "timezone": "CET",
+    "venue": {
+      "name": "Halle 9 Print Room",
+      "address": "Kanaalweg 14, Rotterdam"
+    },
+    "admission": "€12 · students €8"
+  },
+  "organizer": {
+    "name": "Kiln & Lantern Collective"
+  },
+  "registration": {
+    "deadline_date": "2027-11-15",
+    "deadline_time": "18:00",
+    "condition": "Booking required · 80 seats · step-free access",
+    "link": "slowlight.example/rsvp"
+  },
+  "speakers": [
+    {
+      "name": "Ines Varga",
+      "role": "Documentary photographer",
+      "topic": "Twelve frames a week",
+      "bio": "Ines has photographed the same harbour street on medium format since 2015. She talks about editing slowly and why half her archive stays unprinted."
+    },
+    {
+      "name": "Tomasz Rell",
+      "role": "Master printer",
+      "topic": "What the tray teaches",
+      "bio": "Tomasz runs a two-enlarger community darkroom and has printed for more than forty exhibitions. He will make a fibre print live, from test strip to fix."
+    },
+    {
+      "name": "Odile Brandt",
+      "role": "Photo archivist",
+      "topic": "Keeping negatives alive",
+      "bio": "Odile looks after a regional collection of 60,000 negatives. Her short guide covers sleeves, humidity and the labels your future self will thank you for."
+    }
+  ],
+  "schedule": [
+    {"time": "18:00", "title": "Doors and print table", "detail": "Hang one print of your own for the swap."},
+    {"time": "18:30", "title": "Twelve frames a week", "speaker": "Ines Varga", "detail": "Talk with contact sheets."},
+    {"time": "19:10", "title": "What the tray teaches", "speaker": "Tomasz Rell", "detail": "Live darkroom demonstration."},
+    {"time": "19:50", "title": "Break", "detail": "Tea, coffee and the print table."},
+    {"time": "20:10", "title": "Keeping negatives alive", "speaker": "Odile Brandt", "detail": "A short practical guide."},
+    {"time": "20:40", "title": "Questions and print swap", "detail": "Take a print home. Close 21:30."}
+  ],
+  "hero": {
+    "path": "hero.jpg",
+    "credit": "Photo: Ron Lach / Pexels",
+    "rights_confirmed": true,
+    "focus_x": 46,
+    "focus_y": 40
+  },
+  "confirmations": {
+    "facts_verified": true
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "marquee-night",
+  "name": {"en": "Marquee Night", "zh": "深夜秀灯牌"},
+  "beat_ms": 500,
+  "palettes": {
+    "main": {"stage": "#1A0F0F", "spot": "#2A1717", "text": "#FFF3D6", "accent": "#E63946", "bulb_on": "#FFE8A3",
+             "bulb_off": "#4A2A22", "bulb_rim": "#6B3D31", "plate": "#2A1717", "muted": "#C9A88C", "keyline": "#FFFFFF"},
+    "amber": {"stage": "#1A0F0F", "spot": "#2A1717", "text": "#FFF3D6", "accent": "#F4A261", "bulb_on": "#FFE8A3",
+              "bulb_off": "#4A2A22", "bulb_rim": "#6B3D31", "plate": "#2A1717", "muted": "#C9A88C", "keyline": "#FFFFFF"},
+    "midnight": {"stage": "#101626", "spot": "#1B2236", "text": "#FFF3D6", "accent": "#E63946", "bulb_on": "#FFE8A3",
+                 "bulb_off": "#3A3550", "bulb_rim": "#58506E", "plate": "#1B2236", "muted": "#C9B7A0", "keyline": "#FFFFFF"}
+  },
+  "palette_order": ["main", "amber", "midnight"],
+  "text_pairs": [
+    {"text": "text", "fill": "plate"},
+    {"text": "muted", "fill": "plate"},
+    {"text": "bulb_on", "fill": "plate"},
+    {"text": "on_accent", "fill": "accent", "adjust": "fill", "light": "text", "dark": "stage", "prefer": "light"}
+  ],
+  "fonts": {
+    "display": {"latin": ["Bungee", 400], "zh": [["ZCOOL QingKe HuangYou", 400], ["Noto Sans SC", 900]],
+                "ja": [["Reggae One", 400], ["Noto Sans JP", 900]], "ko": [["Black Han Sans", 400], ["Noto Sans KR", 900]]},
+    "name": {"latin": ["Archivo", 700], "zh": [["Noto Sans SC", 700]], "ja": [["Noto Sans JP", 700]],
+             "ko": [["Pretendard", 700], ["Noto Sans KR", 700]]},
+    "text": {"latin": ["Archivo", 500], "zh": [["Noto Sans SC", 500]], "ja": [["Noto Sans JP", 500]],
+             "ko": [["Pretendard", 500], ["Noto Sans KR", 500]]}
+  },
+  "uppercase_display": true,
+  "sizes": {
+    "16x9": {"show": 128, "subtitle": 44, "name": [56, 48, 44], "title": [34, 30], "roman": 28, "chapter_no": 120,
+             "chapter_title": 80, "corner_no": 64, "corner_title": 52, "tag": 26, "outro_line": 72, "outro_small": 34},
+    "9x16": {"show": 112, "subtitle": 44, "name": [60, 52, 46], "title": [36, 32], "roman": 28, "chapter_no": 120,
+             "chapter_title": 76, "corner_no": 64, "corner_title": 52, "tag": 28, "outro_line": 72, "outro_small": 36}
+  },
+  "layout": {
+    "16x9": {"sign": [360, 300, 1200, 420], "host": [360, 752, 1200, 72], "outro_sign": [96, 96, 900, 300],
+             "outro_strip": [96, 430, 900, 64], "lt": [96, 760, 864, 140], "lt_top_min": 700,
+             "chapter_full": [510, 330, 900, 320], "chapter_corner": [96, 96, 760, 210]},
+    "9x16": {"sign": [72, 520, 936, 560], "host": [72, 1112, 936, 76], "outro_sign": [72, 240, 936, 320],
+             "outro_strip": [72, 590, 936, 72], "lt": [72, 980, 840, 170], "lt_top_min": 940,
+             "chapter_full": [72, 700, 936, 380], "chapter_corner": [72, 240, 936, 240]}
+  },
+  "bulbs": {"size": 14, "pitch": 28, "inset": 16, "row_size": 10, "row_pitch": 20, "halo": 2.2},
+  "motion": {"drop_ms": 600, "drop_ease": [0.34, 1.4, 0.64, 1], "swing_deg": 2.0, "ring_ms": 800,
+             "letters_start_ms": 1400, "letters_window_ms": 1200, "letter_stagger_ms": 67, "letter_ms": 133,
+             "hold_from_ms": 2600, "exit_ms": 4200, "chase_step_ms": 100, "rise_ms": 400,
+             "rise_ease": [0.55, 0, 1, 0.45], "lt_in_ms": 500, "lt_ease": [0.22, 1, 0.36, 1], "lt_bulbs_ms": 400,
+             "lt_text_ms": 300, "lt_text_stagger_ms": 80, "lt_chase_ms": 200, "lt_out_ms": 400},
+  "variation": {"chase": ["3-2", "2-1", "4-2"], "flicker": ["every-4th", "every-3rd"], "drop_side": ["top", "top-left"]},
+  "accent_under_text": true
+}

@@ -1,0 +1,131 @@
+{
+  "lang": "en",
+  "mood": "dusk",
+  "proposal": {
+    "title": "A member app people open before every workout",
+    "subtitle": "Redesign and rebuild of the Kiln Fitness member app: booking, check-in and progress in one calm, fast place.",
+    "reference": "NL-2027-118",
+    "date": "2027-11-02",
+    "validUntil": "2027-11-30",
+    "note": "Sample data for demonstration"
+  },
+  "studio": {
+    "name": "Northlight Digital",
+    "tagline": "Product design and engineering for membership brands",
+    "contact": "Ingrid Vasko",
+    "role": "Engagement Lead",
+    "email": "ingrid@northlight.example",
+    "phone": "+1 555 0142",
+    "website": "northlight.example"
+  },
+  "client": {
+    "name": "Kiln Fitness",
+    "contact": "Dario Fenwick",
+    "role": "VP Member Experience"
+  },
+  "summary": {
+    "headline": "One app, three jobs: book, check in, keep going",
+    "body": "Kiln members use the current app to book classes and little else. We propose a full redesign and rebuild that makes booking a two-tap task, turns the phone into the door pass at all 24 clubs, and gives members a simple weekly progress view. Work runs in five phases, with a beta in three clubs before the full launch."
+  },
+  "problem": {
+    "headline": "Members want to book fast. Today the app gets in the way.",
+    "points": [
+      {"title": "Booking takes too long", "body": "A member needs six taps and two loading screens to reserve a class. Many give up and call the front desk instead."},
+      {"title": "Check-in still depends on plastic cards", "body": "The app cannot open the turnstile, so staff reissue lost cards every week and queues build at peak hours."},
+      {"title": "No reason to come back", "body": "After booking there is nothing to see: no streak, no history, no nudge towards the next visit."}
+    ],
+    "evidence": [
+      {"value": "41%", "label": "of members opened the app less than once a month", "source": "Kiln Fitness app analytics, Q3 2027"},
+      {"value": "6 taps", "label": "to book a class from a cold start", "source": "Northlight usability audit, Oct 2027"},
+      {"value": "2.3", "label": "average store rating across both platforms", "source": "Public store listings, 28 Oct 2027"}
+    ]
+  },
+  "solution": {
+    "headline": "A calmer app built around the next visit",
+    "summary": "Three product pillars, designed together and shipped as one release for iOS and Android.",
+    "pillars": [
+      {"title": "Two-tap booking", "body": "The home screen shows the member's usual classes first. One tap to pick, one to confirm, with waitlists handled automatically."},
+      {"title": "Phone as door pass", "body": "A rotating QR pass works at the turnstile and at the front desk, including when the phone is offline."},
+      {"title": "Weekly progress", "body": "A simple weekly ring and visit history. Gentle reminders are sent only when the member has opted in."}
+    ],
+    "outcomes": [
+      "Target: booking in under 10 seconds",
+      "Target: card reissues cut by half",
+      "Target: store rating above 4.0"
+    ]
+  },
+  "scope": {
+    "headline": "What this proposal covers, and what it does not",
+    "included": [
+      {"title": "Member research", "detail": "12 interviews and analytics review across 4 clubs"},
+      {"title": "UX and interactive prototype", "detail": "All core flows, tested with 8 members"},
+      {"title": "Design system", "detail": "Components, tokens and an icon set for both platforms"},
+      {"title": "iOS and Android apps", "detail": "One shared codebase, published to both stores"},
+      {"title": "Booking and check-in integration", "detail": "With the existing club management system"},
+      {"title": "Beta, launch and handover", "detail": "Three-club beta, release support, documentation"}
+    ],
+    "excluded": [
+      "Changes to the club management system itself",
+      "Turnstile hardware and installation",
+      "Paid user acquisition and store advertising",
+      "Content writing for classes and trainers"
+    ],
+    "assumptions": [
+      "Kiln provides API access and a test club by kick-off.",
+      "One decision-maker joins a weekly 45-minute review."
+    ]
+  },
+  "milestones": {
+    "headline": "Five phases from kick-off to launch",
+    "items": [
+      {"name": "Discover", "start": "2027-12-06", "end": "2027-12-24", "deliverable": "Research report and member journey map"},
+      {"name": "Design", "start": "2028-01-03", "end": "2028-02-04", "deliverable": "Tested prototype and design system"},
+      {"name": "Build", "start": "2028-02-07", "end": "2028-04-14", "deliverable": "Feature-complete apps on test devices"},
+      {"name": "Beta", "start": "2028-04-17", "end": "2028-05-05", "deliverable": "Beta in three clubs with a fix list"},
+      {"name": "Launch", "start": "2028-05-08", "end": "2028-05-19", "deliverable": "Store release, handover and training"}
+    ]
+  },
+  "pricing": {
+    "headline": "Investment for the full redesign and rebuild",
+    "currency": "USD",
+    "items": [
+      {"name": "Discovery and member research", "detail": "Interviews, analytics review, journey map", "qty": 1, "unit": "phase", "unitPrice": "9800.00"},
+      {"name": "UX architecture and prototype", "detail": "Core flows, usability test with 8 members", "qty": 1, "unit": "phase", "unitPrice": "14500.00"},
+      {"name": "Visual design system", "detail": "Components, tokens, icon set", "qty": 1, "unit": "phase", "unitPrice": "12000.00"},
+      {"name": "iOS and Android build", "detail": "Two-week sprints, shared codebase", "qty": 10, "unit": "sprint", "unitPrice": "6400.00", "amount": "64000.00"},
+      {"name": "Booking and check-in integration", "detail": "Club management system and QR pass", "qty": 1, "unit": "fixed", "unitPrice": "11200.00"},
+      {"name": "QA and accessibility review", "detail": "Device matrix, screen-reader pass", "qty": 3, "unit": "week", "unitPrice": "3150.00"},
+      {"name": "Launch support and handover", "detail": "Release, documentation, team training", "qty": 1, "unit": "fixed", "unitPrice": "5600.00"}
+    ],
+    "discount": {"label": "Multi-club launch discount", "percent": 5},
+    "tax": {"label": "Sales tax", "ratePercent": "8.25"},
+    "stated": {"subtotal": "126550.00", "discount": "6327.50", "tax": "9918.36", "total": "130140.86"},
+    "payment": [
+      {"label": "On signing", "percent": 30, "when": "Due with the signed statement of work"},
+      {"label": "Beta release", "percent": 40, "when": "Due when the beta opens in three clubs"},
+      {"label": "Launch", "percent": 30, "when": "Due on store release"}
+    ],
+    "terms": [
+      "Work outside the listed scope is quoted separately before it starts.",
+      "Invoices are payable within 30 days.",
+      "Kiln Fitness owns all design files and source code after final payment."
+    ]
+  },
+  "nextSteps": {
+    "headline": "Three steps to a December kick-off",
+    "steps": [
+      {"title": "Review call", "detail": "Walk through scope and quote together and collect questions.", "owner": "Kiln Fitness", "due": "2027-11-09"},
+      {"title": "Sign the statement of work", "detail": "Northlight sends the final document within two days of the call.", "owner": "Both teams", "due": "2027-11-23"},
+      {"title": "Kick-off workshop", "detail": "Half a day on site with the member experience team.", "owner": "Northlight Digital", "due": "2027-12-06"}
+    ]
+  },
+  "closing": {
+    "headline": "Ready when you are",
+    "message": "Questions about scope, timing or price? Reply to this proposal or call Ingrid directly."
+  },
+  "confirmations": {
+    "pricesAndScopeConfirmed": true,
+    "clientLogoAuthorized": false,
+    "commitmentsApproved": false
+  }
+}

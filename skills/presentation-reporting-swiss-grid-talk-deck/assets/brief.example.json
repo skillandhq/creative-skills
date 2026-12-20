@@ -1,0 +1,42 @@
+{
+  "talk_title": "Design Clear Talks on a 12-Column Grid",
+  "subtitle": "Minimal structure for stage legibility",
+  "kicker": "SWISS GRID EXAMPLE",
+  "speaker_name": "Alex Lin",
+  "speaker_role": "Product Designer",
+  "organization": "Northbridge Studio",
+  "event_name": "Design Systems Meetup",
+  "date_venue": "Zurich · May 2027",
+  "palette": "signal-red",
+  "variant": "A",
+  "size": "16:9",
+  "stage_safe": "none",
+  "output_language": "en",
+  "chapters": [
+    {
+      "title": "Start With One Structure",
+      "prompt": "Why does an asymmetric 12-column grid read faster from the back row?",
+      "slides": [
+        {
+          "type": "thesis",
+          "title": "One grid, one accent, zero visual noise.",
+          "support": "Every slide aligns to the same 12-column coordinates so the audience tracks ideas instead of re-learning layouts.",
+          "footnote": "Swiss Grid Talk Deck — Minimal Runnable Example"
+        }
+      ]
+    },
+    {
+      "title": "Close With One Action",
+      "prompt": "What should the audience remember ten minutes after leaving the hall?",
+      "slides": []
+    }
+  ],
+  "closing": {
+    "title": "Build on the grid.",
+    "subtitle": "Questions and live walkthrough",
+    "cta": "Download the session brief",
+    "contact": "hello@northbridge.example",
+    "qr_label": "Replace with session link QR",
+    "qr_url": "northbridge.example/talks"
+  }
+}

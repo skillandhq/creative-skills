@@ -1,0 +1,161 @@
+{
+  "lang": "en",
+  "mood": "clear-sky",
+  "aspect": "16:9",
+  "report": {
+    "organization": "Brightline Dental",
+    "title": "Q4 2027 Operations Report",
+    "subtitle": "Six clinics, one quarter: revenue, patient flow and service quality against plan.",
+    "period_label": "Q4 2027",
+    "previous_label": "Q3 2027",
+    "next_label": "Q1 2028",
+    "period_start": "2027-10-01",
+    "period_end": "2027-12-31",
+    "report_date": "2028-01-14",
+    "presenter": "Corinne Ashdown",
+    "presenter_role": "Director of Operations",
+    "audience": "Executive committee",
+    "data_note": "Illustrative sample data for a fictional dental group. Source: practice management system export."
+  },
+  "summary": {
+    "headline": "Q4 closed at $4,820K net revenue, 103.0% of target, with visits up 4.7% on Q3 2027. New-patient intake and wait time are the two gaps to close in Q1.",
+    "takeaways": [
+      {
+        "title": "Revenue beat plan by $140K",
+        "detail": "Harbor Street and Old Town carried the quarter; four of six clinics finished at or above their revenue target."
+      },
+      {
+        "title": "No-shows fell to 6.1%",
+        "detail": "Two-step text reminders went live in October. The rate is down from 7.3% and now sits inside the 6.5% ceiling."
+      },
+      {
+        "title": "New patients reached 93.5% of target",
+        "detail": "3,180 against a plan of 3,400. Paid search was paused for three weeks in November during the booking-site rebuild."
+      },
+      {
+        "title": "Wait time is still above 10 minutes",
+        "detail": "Average wait improved to 11.5 minutes but misses the 10.0-minute standard. Two hygienist vacancies are the main cause."
+      }
+    ]
+  },
+  "kpis": [
+    {"id": "revenue", "label": "Net revenue", "prefix": "$", "suffix": "K", "actual": "4820", "target": "4680", "previous": "4530", "next_target": "4950", "headline": true, "stated_attainment_pct": "103.0", "stated_variance": "140"},
+    {"id": "visits", "label": "Patient visits", "actual": "38640", "target": "37500", "previous": "36910", "next_target": "39500"},
+    {"id": "new-patients", "label": "New patients", "actual": "3180", "target": "3400", "previous": "3015", "next_target": "3400"},
+    {"id": "utilization", "label": "Chair utilization", "suffix": "%", "actual": "81.4", "target": "80.0", "previous": "78.9"},
+    {"id": "acceptance", "label": "Treatment plan acceptance", "suffix": "%", "actual": "67.2", "target": "70.0", "previous": "65.8"},
+    {"id": "no-show", "label": "No-show rate", "suffix": "%", "actual": "6.1", "target": "6.5", "previous": "7.3", "direction": "lower_better"},
+    {"id": "wait", "label": "Average wait", "suffix": " min", "actual": "11.5", "target": "10.0", "previous": "12.8", "direction": "lower_better", "next_target": "10.0"},
+    {"id": "nps", "label": "Patient NPS", "actual": "72", "target": "70", "previous": "69"}
+  ],
+  "charts": [
+    {
+      "id": "weekly-visits",
+      "type": "line",
+      "title": "Weekly patient visits held above 2,900 outside holiday weeks",
+      "unit_note": "Completed patient visits per week, all six clinics",
+      "source": "Source: practice management system, weeks 40 to 52 of 2027 (sample data)",
+      "categories": ["W40", "W41", "W42", "W43", "W44", "W45", "W46", "W47", "W48", "W49", "W50", "W51", "W52"],
+      "series": [
+        {"name": "Visits", "values": [2850, 2900, 2940, 2980, 3010, 2960, 3040, 3080, 2720, 3100, 3150, 3160, 2750], "total": 38640}
+      ],
+      "insights": [
+        "The two dips are Thanksgiving week (W48, 2,720) and Christmas week (W52, 2,750).",
+        "W51 set the quarterly high at 3,160 visits after Saturday hours were added at two clinics.",
+        "Weekly visits averaged 2,972 across the quarter."
+      ]
+    },
+    {
+      "id": "clinic-revenue",
+      "type": "column",
+      "title": "Four of six clinics met or beat their revenue target",
+      "unit_note": "Net revenue by clinic, $K",
+      "source": "Source: finance close, Q4 2027 (sample data)",
+      "prefix": "$",
+      "suffix": "K",
+      "categories": ["Harbor Street", "Maple Grove", "Riverside", "Northgate", "Lakeview", "Old Town"],
+      "series": [
+        {"name": "Actual", "values": [1060, 910, 840, 760, 690, 560], "total": 4820},
+        {"name": "Target", "values": [980, 900, 860, 740, 700, 500], "total": 4680}
+      ],
+      "insights": [
+        "Harbor Street delivered $1,060K, $80K over its target, on strong implant volume.",
+        "Riverside and Lakeview missed by $20K and $10K; both lost chair time to equipment downtime.",
+        "Old Town, opened in 2026, beat its $500K target by $60K."
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "metric": "6.1%",
+      "metric_label": "No-show rate, down from 7.3%",
+      "title": "Text reminders are working",
+      "detail": "Two-step reminders with one-tap rescheduling launched on 4 October across all six clinics. Freed slots are now refilled from the waitlist the same day."
+    },
+    {
+      "metric": "81.4%",
+      "metric_label": "Chair utilization, target 80.0%",
+      "title": "Chairs were busier without longer days",
+      "detail": "Block scheduling for hygiene visits lifted utilization by 2.5 points on Q3 2027 with no change to opening hours on weekdays."
+    },
+    {
+      "metric": "72",
+      "metric_label": "Patient NPS, target 70",
+      "title": "Patients noticed the difference",
+      "detail": "Survey comments most often mention shorter phone queues and clearer cost estimates before treatment begins."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "high",
+      "title": "New-patient intake below plan",
+      "detail": "3,180 new patients against 3,400. Paid search was paused during the booking-site rebuild.",
+      "action": "Restart paid search with the new booking flow and add a referral card to every recall visit.",
+      "owner": "Callum Whitfield, Marketing",
+      "due": "2028-02-01"
+    },
+    {
+      "severity": "high",
+      "title": "Wait time above the 10.0-minute standard",
+      "detail": "Average wait was 11.5 minutes. Two hygienist roles at Riverside and Lakeview are vacant.",
+      "action": "Close both hires and move one float hygienist to Riverside until the roles are filled.",
+      "owner": "Farah Dlamini, People",
+      "due": "2028-02-15"
+    },
+    {
+      "severity": "medium",
+      "title": "Treatment plan acceptance at 67.2%",
+      "detail": "Up from 65.8% but short of the 70.0% target; estimates are still presented on paper at three clinics.",
+      "action": "Roll out chairside tablet estimates with payment-plan options to the remaining three clinics.",
+      "owner": "Dr. Greta Ostrowski, Clinical",
+      "due": "2028-03-01"
+    }
+  ],
+  "plan": {
+    "milestones": [
+      {"date": "2028-01-22", "title": "Paid search relaunch", "detail": "New booking flow live on all campaign landing pages."},
+      {"date": "2028-02-15", "title": "Hygienist hires closed", "detail": "Both vacancies filled; float cover ends at Riverside."},
+      {"date": "2028-03-01", "title": "Tablet estimates everywhere", "detail": "Chairside estimates and payment plans in all six clinics."},
+      {"date": "2028-03-20", "title": "Imaging upgrade decision", "detail": "Vendor selected for Riverside and Lakeview sensors."}
+    ]
+  },
+  "asks": [
+    {
+      "title": "Approve $180K for imaging sensors at Riverside and Lakeview",
+      "detail": "Both clinics lost chair time to sensor downtime in Q4. The request is in the FY2028 capital plan and replaces units bought in 2019."
+    },
+    {
+      "title": "Confirm Saturday hours as permanent at two clinics",
+      "detail": "The December pilot at Harbor Street and Maple Grove produced the quarter's busiest week. Staffing is covered by existing rotas."
+    }
+  ],
+  "facts": [
+    {"value": "180", "label": "Imaging sensor capital request, $K", "source": "FY2028 capital plan, line 14"},
+    {"value": "2972", "label": "Average weekly visits, rounded", "source": "38,640 visits over 13 weeks"}
+  ],
+  "closing": {
+    "message": "Questions on any figure are welcome: the ledger slide and the audit report list every number with its source and calculation.",
+    "contact": "corinne.ashdown@brightline-dental.example",
+    "next_review": "2028-04-14"
+  }
+}

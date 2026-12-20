@@ -1,0 +1,72 @@
+{
+  "product": "LumenFlow",
+  "version": "v3.0",
+  "releaseDate": "July 2027",
+  "headline": "Clarity for Every Release",
+  "tagline": "One frosted workspace to plan sprints, review UI changes, and verify launch metrics.",
+  "problemTitle": "Scattered Launch Tools",
+  "problemPoints": [
+    "Release specs split across five separate docs and chat channels",
+    "Launch numbers checked manually across spreadsheets before ship day",
+    "Stakeholders wait hours for visual progress snapshots"
+  ],
+  "shiftTitle": "Unified Glass Workspace",
+  "shiftPoints": [
+    "Live release canvas synced directly with engineering milestones",
+    "Verified launch metrics pulled straight from one audited source",
+    "Shareable cross-team release briefs ready in seconds"
+  ],
+  "features": [
+    {
+      "badge": "WORKSPACE 01",
+      "title": "Layered Release Canvas",
+      "detail": "Inspect timelines, owners, and readiness pills in one calm translucent view.",
+      "windowTitle": "LumenFlow 3.0 — Release Canvas",
+      "callouts": [
+        "Live milestone status cards",
+        "Clear owner handoff indicators",
+        "Keyboard-first timeline navigation"
+      ]
+    },
+    {
+      "badge": "ANALYTICS 02",
+      "title": "Audited Launch Pulse",
+      "detail": "Monitor adoption, latency, and release checklists without manual spreadsheet exports.",
+      "windowTitle": "LumenFlow 3.0 — Launch Pulse",
+      "callouts": [
+        "Real-time readiness breakdown",
+        "Per-region deploy verification",
+        "One-click stakeholder digest"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "value": "3.4x",
+      "label": "Faster Release Prep",
+      "note": "Internal beta cohort (n=42)"
+    },
+    {
+      "value": "99.94%",
+      "label": "Sync Reliability",
+      "note": "30-day workspace telemetry"
+    },
+    {
+      "value": "14 min",
+      "label": "Avg Onboarding",
+      "note": "From invite to first release board"
+    }
+  ],
+  "ctaTitle": "Ship Your Next Launch in Clarity",
+  "ctaLabel": "Start Free Trial",
+  "availability": "Available today on web, macOS, and Windows.",
+  "url": "lumenflow.example.com",
+  "screens": [
+    "example-screen.svg"
+  ],
+  "theme": "arctic-glass",
+  "lang": "en",
+  "aspects": ["16x9", "9x16", "1x1"],
+  "duration": 36.0,
+  "fps": 30
+}

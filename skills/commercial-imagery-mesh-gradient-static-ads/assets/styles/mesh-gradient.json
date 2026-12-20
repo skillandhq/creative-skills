@@ -1,0 +1,226 @@
+{
+  "id": "mesh-gradient",
+  "version": 1,
+  "name": {
+    "en": "Mesh Gradient",
+    "zh": "弥散渐变"
+  },
+  "one_liner": {
+    "en": "Multi-layered organic mesh gradient aura orbs, fine film grain anti-banding texture, crisp oversized selling-point typography, high-contrast CTA pill and softly grounded floating product presentation.",
+    "zh": "多层柔滑有机弥散光斑、细腻胶片微噪点防色彩断层、克制清晰的大字号单句核心卖点、高对比胶囊行动按钮与黄金比例悬浮产品投影。"
+  },
+  "palettes": {
+    "aurora-violet": {
+      "label": { "en": "Aurora Violet", "zh": "极光靛紫" },
+      "mode": "dark",
+      "bg_base": "#0A0D1E",
+      "bg_audit": "#141834",
+      "orb_1": "rgba(96, 75, 255, 0.82)",
+      "orb_2": "rgba(34, 211, 238, 0.62)",
+      "orb_3": "rgba(217, 70, 239, 0.56)",
+      "orb_4": "rgba(59, 130, 246, 0.58)",
+      "orb_5": "rgba(129, 140, 248, 0.42)",
+      "scrim_bg": "rgba(9, 12, 28, 0.42)",
+      "ink": "#F8FAFC",
+      "muted": "#D8E1F0",
+      "accent": "#FFFFFF",
+      "on_accent": "#111633",
+      "accent_glow": "rgba(139, 124, 255, 0.52)",
+      "kicker_bg": "rgba(255, 255, 255, 0.13)",
+      "kicker_ink": "#E0E7FF",
+      "kicker_border": "rgba(255, 255, 255, 0.24)",
+      "surface": "rgba(17, 22, 46, 0.78)",
+      "surface_solid": "#151A36",
+      "surface_alt": "rgba(255, 255, 255, 0.08)",
+      "line": "rgba(255, 255, 255, 0.20)",
+      "frame_bg": "rgba(255, 255, 255, 0.10)",
+      "frame_border": "rgba(255, 255, 255, 0.28)",
+      "halo_color": "rgba(116, 130, 255, 0.46)",
+      "shadow_deep": "rgba(4, 6, 18, 0.62)",
+      "shadow_soft": "rgba(36, 44, 118, 0.38)",
+      "grain_opacity": 0.055,
+      "pass": "#4ADE80",
+      "warn": "#FBBF24"
+    },
+    "sunset-coral": {
+      "label": { "en": "Sunset Coral", "zh": "落日珊瑚暖橙" },
+      "mode": "light",
+      "bg_base": "#FFF6F0",
+      "bg_audit": "#FFEAE0",
+      "orb_1": "rgba(255, 107, 74, 0.66)",
+      "orb_2": "rgba(255, 166, 193, 0.68)",
+      "orb_3": "rgba(251, 191, 36, 0.56)",
+      "orb_4": "rgba(216, 180, 254, 0.52)",
+      "orb_5": "rgba(255, 138, 101, 0.46)",
+      "scrim_bg": "rgba(255, 248, 244, 0.36)",
+      "ink": "#1D1418",
+      "muted": "#4B383E",
+      "accent": "#1D1418",
+      "on_accent": "#FFFBF8",
+      "accent_glow": "rgba(225, 76, 48, 0.34)",
+      "kicker_bg": "rgba(255, 255, 255, 0.72)",
+      "kicker_ink": "#9A2C1A",
+      "kicker_border": "rgba(154, 44, 26, 0.22)",
+      "surface": "rgba(255, 255, 255, 0.80)",
+      "surface_solid": "#FFFDFC",
+      "surface_alt": "rgba(255, 255, 255, 0.54)",
+      "line": "rgba(29, 20, 24, 0.14)",
+      "frame_bg": "rgba(255, 255, 255, 0.58)",
+      "frame_border": "rgba(255, 255, 255, 0.86)",
+      "halo_color": "rgba(255, 126, 95, 0.38)",
+      "shadow_deep": "rgba(86, 32, 24, 0.24)",
+      "shadow_soft": "rgba(186, 72, 48, 0.18)",
+      "grain_opacity": 0.045,
+      "pass": "#156F46",
+      "warn": "#9A5B00"
+    },
+    "mint-cobalt": {
+      "label": { "en": "Mint Cobalt", "zh": "薄荷钴蓝浅底" },
+      "mode": "light",
+      "bg_base": "#F4F8FF",
+      "bg_audit": "#E8F2FF",
+      "orb_1": "rgba(59, 130, 246, 0.52)",
+      "orb_2": "rgba(45, 212, 191, 0.58)",
+      "orb_3": "rgba(165, 180, 252, 0.58)",
+      "orb_4": "rgba(125, 211, 252, 0.56)",
+      "orb_5": "rgba(110, 231, 183, 0.44)",
+      "scrim_bg": "rgba(246, 250, 255, 0.38)",
+      "ink": "#0F172A",
+      "muted": "#36455E",
+      "accent": "#1D4ED8",
+      "on_accent": "#FFFFFF",
+      "accent_glow": "rgba(37, 99, 235, 0.34)",
+      "kicker_bg": "rgba(255, 255, 255, 0.78)",
+      "kicker_ink": "#1E40AF",
+      "kicker_border": "rgba(30, 64, 175, 0.20)",
+      "surface": "rgba(255, 255, 255, 0.84)",
+      "surface_solid": "#FFFFFF",
+      "surface_alt": "rgba(255, 255, 255, 0.56)",
+      "line": "rgba(15, 23, 42, 0.13)",
+      "frame_bg": "rgba(255, 255, 255, 0.64)",
+      "frame_border": "rgba(255, 255, 255, 0.90)",
+      "halo_color": "rgba(59, 130, 246, 0.32)",
+      "shadow_deep": "rgba(15, 32, 68, 0.22)",
+      "shadow_soft": "rgba(37, 99, 235, 0.16)",
+      "grain_opacity": 0.042,
+      "pass": "#156F46",
+      "warn": "#9A5B00"
+    }
+  },
+  "fonts": {
+    "en": {
+      "display": {
+        "family": "Plus Jakarta Sans",
+        "alternates": ["Sora", "Outfit", "Inter"],
+        "weights": [600, 700, 800],
+        "license": "SIL OFL 1.1",
+        "download": "fonts.google.com/specimen/Plus+Jakarta+Sans",
+        "tracking": -0.028,
+        "line_height": 1.14
+      },
+      "body": {
+        "family": "Inter",
+        "alternates": ["Plus Jakarta Sans", "Manrope", "Noto Sans"],
+        "weights": [400, 500, 600],
+        "license": "SIL OFL 1.1",
+        "download": "fonts.google.com/specimen/Inter",
+        "line_height": 1.42
+      },
+      "mono": {
+        "family": "JetBrains Mono",
+        "alternates": ["IBM Plex Mono", "DM Mono"],
+        "weights": [500, 600],
+        "license": "SIL OFL 1.1",
+        "download": "fonts.google.com/specimen/JetBrains+Mono",
+        "tracking": 0.04
+      }
+    },
+    "zh": {
+      "display": {
+        "family": "Noto Sans SC",
+        "alternates": [],
+        "weights": [500, 700],
+        "license": "SIL OFL 1.1",
+        "download": "fonts.google.com/noto/specimen/Noto+Sans+SC",
+        "tracking": -0.01,
+        "line_height": 1.28
+      },
+      "body": {
+        "family": "Noto Sans SC",
+        "alternates": [],
+        "weights": [400, 500, 700],
+        "license": "SIL OFL 1.1",
+        "download": "fonts.google.com/noto/specimen/Noto+Sans+SC",
+        "line_height": 1.48
+      },
+      "mono": {
+        "family": "JetBrains Mono",
+        "alternates": ["IBM Plex Mono", "DM Mono"],
+        "weights": [500, 600],
+        "license": "SIL OFL 1.1",
+        "download": "fonts.google.com/specimen/JetBrains+Mono",
+        "tracking": 0.03
+      }
+    },
+    "ja": {
+      "display": {
+        "family": "Noto Sans JP",
+        "alternates": [],
+        "weights": [500, 700],
+        "license": "SIL OFL 1.1",
+        "download": "fonts.google.com/noto/specimen/Noto+Sans+JP",
+        "tracking": -0.01,
+        "line_height": 1.30
+      },
+      "body": {
+        "family": "Noto Sans JP",
+        "alternates": [],
+        "weights": [400, 500, 700],
+        "license": "SIL OFL 1.1",
+        "download": "fonts.google.com/noto/specimen/Noto+Sans+JP",
+        "line_height": 1.50
+      },
+      "mono": {
+        "family": "JetBrains Mono",
+        "alternates": ["IBM Plex Mono", "DM Mono"],
+        "weights": [500, 600],
+        "license": "SIL OFL 1.1",
+        "download": "fonts.google.com/specimen/JetBrains+Mono",
+        "tracking": 0.03
+      }
+    },
+    "ko": {
+      "display": {
+        "family": "Noto Sans KR",
+        "alternates": [],
+        "weights": [500, 700],
+        "license": "SIL OFL 1.1",
+        "download": "fonts.google.com/noto/specimen/Noto+Sans+KR",
+        "tracking": -0.015,
+        "line_height": 1.28
+      },
+      "body": {
+        "family": "Noto Sans KR",
+        "alternates": [],
+        "weights": [400, 500, 700],
+        "license": "SIL OFL 1.1",
+        "download": "fonts.google.com/noto/specimen/Noto+Sans+KR",
+        "line_height": 1.48
+      },
+      "mono": {
+        "family": "JetBrains Mono",
+        "alternates": ["IBM Plex Mono", "DM Mono"],
+        "weights": [500, 600],
+        "license": "SIL OFL 1.1",
+        "download": "fonts.google.com/specimen/JetBrains+Mono",
+        "tracking": 0.03
+      }
+    }
+  },
+  "contrast_rules": {
+    "normal_min": 4.5,
+    "large_min": 3.0,
+    "cta_min": 4.5,
+    "accent_surface_min": 3.2
+  }
+}

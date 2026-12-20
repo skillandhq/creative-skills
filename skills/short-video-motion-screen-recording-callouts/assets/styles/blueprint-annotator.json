@@ -1,0 +1,71 @@
+{
+  "id": "blueprint-annotator",
+  "name": { "en": "Blueprint Annotator", "zh": "蓝图标注" },
+  "camera": "smooth",
+  "variants": ["A", "B"],
+  "variant_names": { "A": "Procedure Column", "B": "Route Line" },
+  "palettes": {
+    "main": { "paper": "#F4F7FB", "ink": "#0F2A5C", "accent": "#1D4ED8", "mat": "#FFFFFF", "grid": "#D5E0F0", "muted": "#5B6B86", "mask": "#0F2A5C" },
+    "r1": { "paper": "#F4F7FB", "ink": "#0F2A5C", "accent": "#0E7490", "mat": "#FFFFFF", "grid": "#D5E0F0", "muted": "#5B6B86", "mask": "#0F2A5C" },
+    "r2": { "paper": "#F6F5F0", "ink": "#0F2A5C", "accent": "#C2410C", "mat": "#FFFFFF", "grid": "#E4DED0", "muted": "#5B6B86", "mask": "#0F2A5C" }
+  },
+  "contrast_pairs": [
+    ["ink", "paper", 12.0],
+    ["muted", "paper", 4.5],
+    ["accent", "paper", 4.5],
+    ["mat", "accent", 4.5]
+  ],
+  "brand_accent_against": "paper",
+  "brand_accent_min": 4.5,
+  "fonts": {
+    "display": ["IBM Plex Sans"],
+    "text": ["IBM Plex Sans"],
+    "mono": ["IBM Plex Mono"],
+    "zh": ["Noto Sans SC", "Source Han Sans SC"],
+    "ja": ["IBM Plex Sans JP", "Noto Sans JP"],
+    "ko": ["IBM Plex Sans KR", "Noto Sans KR"]
+  },
+  "weights": { "title": 600, "step": 600, "caption": 500, "detail": 400 },
+  "type": {
+    "16x9": { "chapter": 72, "step": 28, "card_title": 40, "detail": 22, "label": 20, "caption": 48, "keycap": 24, "number": 24 },
+    "9x16": { "chapter": 88, "step": 36, "card_title": 40, "detail": 28, "label": 24, "caption": 60, "keycap": 28, "number": 28 }
+  },
+  "layout": {
+    "16x9": {
+      "A": { "plate": [96, 150, 1200, 675], "column": [1344, 150, 480, 675], "title_block": [1344, 54, 480, 76] },
+      "B": { "plate": [311, 150, 1298, 730], "route_y": 90, "route_x": [311, 1609], "title_block": [96, 150, 190, 330] },
+      "captions": [96, 898, 1728, 114],
+      "mat": 8, "border": 1.5, "reg": 16
+    },
+    "9x16": {
+      "plate": [60, 200, 960, 720],
+      "column": [60, 952, 960, 360],
+      "row": 70,
+      "header": [60, 84, 960, 84],
+      "captions": [72, 1346, 936, 200],
+      "mat": 8, "border": 1.5, "reg": 16
+    }
+  },
+  "motion": {
+    "curve": [0.65, 0, 0.35, 1],
+    "push": 0.56,
+    "travel": 0.56,
+    "out": 0.56,
+    "arrive_before": 0.3,
+    "enter_curve": [0.16, 1, 0.3, 1],
+    "enter": 0.36,
+    "exit_curve": [0.7, 0, 0.84, 0],
+    "exit": 0.2,
+    "leader": 0.42,
+    "number_draw": 0.3,
+    "crosshair": 0.2,
+    "tick_draw": 0.24,
+    "station_fill": 0.2,
+    "keycap_hold": 0.9,
+    "caret_blink": 0.53
+  },
+  "agenda_seconds": 2.0,
+  "recap_seconds": 2.5,
+  "marks": ["crosshair", "crosshair-dimension"],
+  "recaps": ["ticks", "thumbs", "timeline"]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "corporate-navy-linkedin-carousel",
+  "version": 1,
+  "name": {
+    "en": "Corporate Navy Industry Insight Carousel for LinkedIn",
+    "zh": "商务稳重 · LinkedIn 行业洞察轮播"
+  },
+  "themes": {
+    "corporate-navy": {
+      "label": {
+        "en": "Corporate Navy (Deep Marine Navy + Steel Gray + Royal Blue Accent)",
+        "zh": "经典商务深海蓝 · 钢蓝灰阶与皇家蓝强调"
+      },
+      "navy_deep": "#0F2544",
+      "navy_mid": "#15325B",
+      "navy_rule": "#284B7A",
+      "canvas": "#F6F8FB",
+      "surface": "#FFFFFF",
+      "surface_alt": "#EEF3F9",
+      "border": "#D4DFEC",
+      "border_strong": "#B6C6DA",
+      "ink_primary": "#0D1F38",
+      "ink_secondary": "#334A66",
+      "ink_muted": "#536982",
+      "ink_on_dark": "#F8FAFC",
+      "ink_on_dark_muted": "#C2D3E8",
+      "accent": "#1D5FD1",
+      "accent_dark_bg": "#6CA6FF",
+      "accent_text": "#154BA8",
+      "accent_soft": "#E8F0FD",
+      "series_primary": "#1D5FD1",
+      "series_secondary": "#2A476E",
+      "series_tertiary": "#7A93B2",
+      "series_quaternary": "#B4C4D8",
+      "series_negative": "#B43B47",
+      "positive": "#166534",
+      "positive_bg": "#E9F7EE",
+      "negative": "#B43B47",
+      "negative_bg": "#FDECEF",
+      "grid_line": "#DCE5F0"
+    },
+    "slate-executive": {
+      "label": {
+        "en": "Slate Executive (Deep Slate Blue + Mineral Gray + Ice Azure Accent)",
+        "zh": "高管深石板蓝 · 矿物灰阶与冰蓝强调"
+      },
+      "navy_deep": "#132234",
+      "navy_mid": "#1C324A",
+      "navy_rule": "#304C6A",
+      "canvas": "#F4F7FA",
+      "surface": "#FFFFFF",
+      "surface_alt": "#EBF1F6",
+      "border": "#D1DCE6",
+      "border_strong": "#B1C2D2",
+      "ink_primary": "#101E2E",
+      "ink_secondary": "#35495E",
+      "ink_muted": "#54687C",
+      "ink_on_dark": "#F7FAFC",
+      "ink_on_dark_muted": "#BFCFE0",
+      "accent": "#0369A1",
+      "accent_dark_bg": "#5CC8FA",
+      "accent_text": "#075985",
+      "accent_soft": "#E5F3FA",
+      "series_primary": "#0369A1",
+      "series_secondary": "#2E465E",
+      "series_tertiary": "#7B93A8",
+      "series_quaternary": "#B6C6D4",
+      "series_negative": "#B33F4A",
+      "positive": "#166534",
+      "positive_bg": "#E8F6EE",
+      "negative": "#B33F4A",
+      "negative_bg": "#FDECEE",
+      "grid_line": "#D8E2EC"
+    },
+    "oxford-gold": {
+      "label": {
+        "en": "Oxford Gold (Deep Oxford Blue + Warm Alabaster + Matte Champagne Gold)",
+        "zh": "牛津蓝哑光金 · 暖白灰阶与香槟金点缀"
+      },
+      "navy_deep": "#0C1D36",
+      "navy_mid": "#142B4D",
+      "navy_rule": "#2B466E",
+      "canvas": "#FAF9F6",
+      "surface": "#FFFFFF",
+      "surface_alt": "#F2F0EA",
+      "border": "#DDD8CC",
+      "border_strong": "#C4BDB0",
+      "ink_primary": "#0F1D32",
+      "ink_secondary": "#37465B",
+      "ink_muted": "#566375",
+      "ink_on_dark": "#FBF9F4",
+      "ink_on_dark_muted": "#CCD4E0",
+      "accent": "#9A7024",
+      "accent_dark_bg": "#E0BE6F",
+      "accent_text": "#7D5817",
+      "accent_soft": "#F7F0DE",
+      "series_primary": "#9A7024",
+      "series_secondary": "#1A365D",
+      "series_tertiary": "#7387A1",
+      "series_quaternary": "#B7C2D0",
+      "series_negative": "#A83842",
+      "positive": "#1E6641",
+      "positive_bg": "#EAF5EE",
+      "negative": "#A83842",
+      "negative_bg": "#FCECEF",
+      "grid_line": "#E5E0D5"
+    }
+  },
+  "sizes": {
+    "4x5": {
+      "width": 1080,
+      "height": 1350,
+      "pdf_width_in": 11.25,
+      "pdf_height_in": 14.0625,
+      "safe": [24, 24, 24, 24],
+      "label": "4:5 Portrait (LinkedIn Document Carousel)"
+    },
+    "1x1": {
+      "width": 1080,
+      "height": 1080,
+      "pdf_width_in": 11.25,
+      "pdf_height_in": 11.25,
+      "safe": [22, 22, 22, 22],
+      "label": "1:1 Square (LinkedIn Document Carousel)"
+    }
+  },
+  "overview": {
+    "width": 1600,
+    "height": 900,
+    "safe": [24, 24, 24, 24],
+    "label": "16:9 Widescreen Executive Overview"
+  },
+  "fonts": {
+    "corp-serif": {
+      "family": "Noto Serif",
+      "weights": [400, 700],
+      "alternates": ["IBM Plex Serif", "Source Serif 4", "Liberation Serif", "DejaVu Serif"],
+      "download": "fonts.google.com/noto/specimen/Noto+Serif",
+      "purpose": "Authoritative executive cover and closing display headlines"
+    },
+    "corp-sans": {
+      "family": "IBM Plex Sans",
+      "weights": [400, 600, 700],
+      "alternates": ["Inter", "Source Sans 3", "Noto Sans", "Liberation Sans"],
+      "download": "fonts.google.com/specimen/IBM+Plex+Sans",
+      "purpose": "Slide headlines, KPI numerals, SVG chart labels, body copy, and source citations"
+    },
+    "corp-mono": {
+      "family": "Cascadia Mono",
+      "weights": [400, 700],
+      "alternates": ["IBM Plex Mono", "JetBrains Mono", "DejaVu Sans Mono", "Liberation Mono"],
+      "download": "github.com/microsoft/cascadia-code",
+      "purpose": "Exhibit codes, slide counters, unit badges, and institutional metadata"
+    },
+    "zh-sans": {
+      "family": "Noto Sans SC",
+      "weights": [400, 700],
+      "alternates": ["Source Han Sans SC"],
+      "download": "fonts.google.com/noto/specimen/Noto+Sans+SC",
+      "purpose": "Simplified Chinese executive copy, chart labels, and citations"
+    },
+    "ja-sans": {
+      "family": "Noto Sans JP",
+      "weights": [400, 700],
+      "alternates": ["Source Han Sans JP"],
+      "download": "fonts.google.com/noto/specimen/Noto+Sans+JP",
+      "purpose": "Japanese executive copy, chart labels, and citations"
+    },
+    "ko-sans": {
+      "family": "Noto Sans KR",
+      "weights": [400, 700],
+      "alternates": ["Source Han Sans KR"],
+      "download": "fonts.google.com/noto/specimen/Noto+Sans+KR",
+      "purpose": "Korean executive copy, chart labels, and citations"
+    }
+  },
+  "limits": {
+    "min_slides": 6,
+    "max_slides": 10,
+    "min_charts": 2,
+    "max_charts": 5,
+    "post_max_chars": 3000,
+    "fold_hook_max_chars": 210,
+    "min_hashtags": 3,
+    "max_hashtags": 5,
+    "alt_max_chars": 120,
+    "min_body_px": 20,
+    "min_source_px": 18
+  }
+}

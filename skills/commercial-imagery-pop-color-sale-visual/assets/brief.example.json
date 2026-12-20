@@ -1,0 +1,59 @@
+{
+  "store_name": "Volt & Craft Audio",
+  "event_name": "11·11 Flash Sound Sale",
+  "tagline": "Pocket speakers, studio headphones and braided DAC cables for four days only",
+  "cta": "Shop in store & online at voltcraft.example",
+  "market": "US",
+  "currency": "USD",
+  "start": "2027-11-08T09:00",
+  "end": "2027-11-11T23:59",
+  "utc_offset": "-05:00",
+  "timezone_label": "ET",
+  "items": [
+    {
+      "id": "speaker",
+      "name": "Mini Block Bluetooth Speaker",
+      "regular_price": "80.00",
+      "regular_price_verified": true,
+      "price_basis": "Regularly sold at $80.00 in store and online from Jul to Oct 2027",
+      "price_basis_type": "prior_price",
+      "offer": { "type": "percent", "value": 30 }
+    },
+    {
+      "id": "headphones",
+      "name": "Studio Monitor Headphones",
+      "regular_price": "149.00",
+      "regular_price_verified": true,
+      "price_basis": "Regularly sold at $149.00 in store and online from Aug to Oct 2027",
+      "price_basis_type": "prior_price",
+      "offer": { "type": "amount_off", "value": "30.00" },
+      "limit_per_customer": 2
+    },
+    {
+      "id": "cable",
+      "name": "Braided USB-C DAC Cable",
+      "regular_price": "24.00",
+      "regular_price_verified": false,
+      "offer": { "type": "bogo" }
+    },
+    {
+      "id": "stand",
+      "name": "Aluminum Headphone Stand",
+      "regular_price": "40.00",
+      "regular_price_verified": true,
+      "price_basis": "Regularly sold at $40.00 in store and online from Jul to Oct 2027",
+      "price_basis_type": "prior_price",
+      "offer": { "type": "percent", "value": 20 }
+    }
+  ],
+  "spend_save": [
+    { "threshold": "150.00", "amount": "25.00", "mode": "once", "basis": "discounted" }
+  ],
+  "coupons": [
+    { "code": "VOLT15", "threshold": "90.00", "amount": "15.00", "scope": "Audio gear and cables" }
+  ],
+  "stacking": { "coupon_with_spend_save": false },
+  "excluded": ["Gift cards", "Open-box units"],
+  "refund_policy": "Unopened gear may be returned within 30 days with receipt.",
+  "contact": "voltcraft.example · support@voltcraft.example"
+}

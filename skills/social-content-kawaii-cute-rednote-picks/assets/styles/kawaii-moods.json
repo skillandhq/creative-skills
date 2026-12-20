@@ -1,0 +1,36 @@
+{
+  "schema": "skilland-kawaii-moods/1",
+  "styleFamily": "kawaii-cute",
+  "moods": [
+    {
+      "id": "strawberry-cream",
+      "name": {
+        "zh": "草莓奶霜",
+        "en": "Strawberry Cream",
+        "ja": "いちごミルク",
+        "ko": "스트로베리 크림"
+      },
+      "description": "Warm buttercream canvas, strawberry-milk gingham ribbon, dark-cocoa legible ink (#3A2622), berry-rose price pills, and honey/mint note cards."
+    },
+    {
+      "id": "matcha-pudding",
+      "name": {
+        "zh": "抹茶布丁",
+        "en": "Matcha Pudding",
+        "ja": "抹茶プリン",
+        "ko": "말차 푸딩"
+      },
+      "description": "Soft milk-matcha canvas, pastel sage gingham header, deep matcha-cocoa ink (#293524), rich leaf-green price pills, and custard-yellow accents."
+    },
+    {
+      "id": "sky-soda",
+      "name": {
+        "zh": "苏打晴空",
+        "en": "Sky Soda",
+        "ja": "ソーダスカイ",
+        "ko": "소다 스카이"
+      },
+      "description": "Milky sky-blue canvas, ramune gingham trim, deep blueberry ink (#223047), soda-blue price stickers, and lemon/cotton-candy chips."
+    }
+  ]
+}

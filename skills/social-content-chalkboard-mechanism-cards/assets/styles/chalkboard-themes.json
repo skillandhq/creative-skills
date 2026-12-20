@@ -1,0 +1,156 @@
+{
+  "id": "chalkboard-mechanism-cards",
+  "name": {
+    "en": "Chalkboard Mechanism Explainer Cards",
+    "zh": "黑板粉笔 · 原理图解卡"
+  },
+  "themes": {
+    "classic-slate": {
+      "label": {
+        "en": "Classic Slate (Deep Forest Blackboard + Warm Chalk)",
+        "zh": "经典深墨绿黑板 · 暖白/鹅黄/粉青粉笔"
+      },
+      "board_center": "#1D342B",
+      "board_edge": "#11201A",
+      "board_panel": "#172B23",
+      "board_panel_alt": "#14261F",
+      "frame_outer": "#5A3B22",
+      "frame_inner": "#7C5433",
+      "frame_shadow": "#0B1611",
+      "tray_top": "#855A38",
+      "tray_front": "#4E321C",
+      "grid_dot": "#355548",
+      "ink": "#F6F4EA",
+      "ink_secondary": "#DDD9C8",
+      "ink_muted": "#B9C7BE",
+      "chalk_input": "#FFE07D",
+      "chalk_process": "#8EF0D4",
+      "chalk_control": "#FFA69E",
+      "chalk_output": "#9AD8FF",
+      "chalk_store": "#E0C4FF",
+      "chalk_feedback": "#FFA69E",
+      "badge_ink": "#101E18",
+      "dust_tint": "#F6F4EA"
+    },
+    "charcoal-studio": {
+      "label": {
+        "en": "Charcoal Studio (Matte Carbon Blackboard + Cyan & Amber Chalk)",
+        "zh": "深炭黑板 · 纯白/电光青/琥珀粉笔"
+      },
+      "board_center": "#22262E",
+      "board_edge": "#121419",
+      "board_panel": "#1B1E25",
+      "board_panel_alt": "#171A20",
+      "frame_outer": "#47413B",
+      "frame_inner": "#665E55",
+      "frame_shadow": "#0A0C0F",
+      "tray_top": "#6D645B",
+      "tray_front": "#3E3833",
+      "grid_dot": "#3B4250",
+      "ink": "#F8FAFC",
+      "ink_secondary": "#D6DCE6",
+      "ink_muted": "#B6C0CE",
+      "chalk_input": "#FFD166",
+      "chalk_process": "#7EE8FA",
+      "chalk_control": "#FF9E8A",
+      "chalk_output": "#C7D2FE",
+      "chalk_store": "#A7F3D0",
+      "chalk_feedback": "#FF9E8A",
+      "badge_ink": "#111318",
+      "dust_tint": "#F8FAFC"
+    },
+    "midnight-lecture": {
+      "label": {
+        "en": "Midnight Lecture (Deep Navy Blackboard + Coral & Mint Chalk)",
+        "zh": "深海蓝黑板 · 乳白/珊瑚/薄荷粉笔"
+      },
+      "board_center": "#1B2E4B",
+      "board_edge": "#0E1A2E",
+      "board_panel": "#15253E",
+      "board_panel_alt": "#122036",
+      "frame_outer": "#59402E",
+      "frame_inner": "#7A5A42",
+      "frame_shadow": "#09111F",
+      "tray_top": "#826147",
+      "tray_front": "#4A3425",
+      "grid_dot": "#314C73",
+      "ink": "#F7F6F0",
+      "ink_secondary": "#D6DFEE",
+      "ink_muted": "#B3C3DC",
+      "chalk_input": "#FDE488",
+      "chalk_process": "#8CF0C8",
+      "chalk_control": "#FFA596",
+      "chalk_output": "#9ED4FF",
+      "chalk_store": "#DFC2FF",
+      "chalk_feedback": "#FFA596",
+      "badge_ink": "#0E1A2D",
+      "dust_tint": "#F7F6F0"
+    }
+  },
+  "ratios": {
+    "16x9": { "width": 1600, "height": 900, "safe": [32, 32, 40, 32], "label": "16:9 Widescreen" },
+    "3x4":  { "width": 1080, "height": 1440, "safe": [34, 34, 42, 34], "label": "3:4 Portrait (RedNote)" },
+    "4x5":  { "width": 1080, "height": 1350, "safe": [34, 34, 42, 34], "label": "4:5 Portrait (Instagram)" },
+    "1x1":  { "width": 1080, "height": 1080, "safe": [32, 32, 40, 32], "label": "1:1 Square" }
+  },
+  "fonts": {
+    "chalk-head": {
+      "family": "Kalam",
+      "weights": [400, 700],
+      "alternates": ["Patrick Hand", "IBM Plex Sans", "Noto Sans"],
+      "download": "fonts.google.com/specimen/Kalam",
+      "hints": ["Kalam", "PatrickHand", "IBMPlexSans", "NotoSans"],
+      "purpose": "Hand-lettered chalkboard headings, stage titles, and chalk callouts"
+    },
+    "chalk-body": {
+      "family": "IBM Plex Sans",
+      "weights": [400, 600, 700],
+      "alternates": ["Inter", "Noto Sans", "DejaVu Sans"],
+      "download": "fonts.google.com/specimen/IBM+Plex+Sans",
+      "hints": ["IBMPlexSans", "Inter", "NotoSans", "DejaVuSans"],
+      "purpose": "High-legibility component roles, causal explanations, and citations"
+    },
+    "chalk-mono": {
+      "family": "Cascadia Mono",
+      "weights": [400, 700],
+      "alternates": ["JetBrains Mono", "IBM Plex Mono", "DejaVu Sans Mono", "Liberation Mono"],
+      "download": "github.com/microsoft/cascadia-code",
+      "hints": ["CascadiaMono", "JetBrainsMono", "IBMPlexMono", "DejaVuSansMono"],
+      "purpose": "Component numbers (01-08), step tags, edge codes, and legend pills"
+    },
+    "zh-sans": {
+      "family": "Noto Sans SC",
+      "weights": [400, 700],
+      "alternates": ["Source Han Sans SC"],
+      "download": "fonts.google.com/noto/specimen/Noto+Sans+SC",
+      "hints": ["NotoSansSC", "SourceHanSans"],
+      "purpose": "Simplified Chinese chalkboard headings, labels, and causal notes"
+    },
+    "ja-sans": {
+      "family": "Noto Sans JP",
+      "weights": [400, 700],
+      "alternates": ["Source Han Sans JP"],
+      "download": "fonts.google.com/noto/specimen/Noto+Sans+JP",
+      "hints": ["NotoSansJP", "SourceHanSans"],
+      "purpose": "Japanese chalkboard headings, labels, and causal notes"
+    },
+    "ko-sans": {
+      "family": "Noto Sans KR",
+      "weights": [400, 700],
+      "alternates": ["Source Han Sans KR"],
+      "download": "fonts.google.com/noto/specimen/Noto+Sans+KR",
+      "hints": ["NotoSansKR", "SourceHanSans"],
+      "purpose": "Korean chalkboard headings, labels, and causal notes"
+    }
+  },
+  "limits": {
+    "min_parts": 3,
+    "max_parts": 8,
+    "min_links": 2,
+    "max_links": 10,
+    "min_recap": 2,
+    "max_recap": 4,
+    "min_contrast_primary": 7.0,
+    "min_contrast_accent": 7.0
+  }
+}

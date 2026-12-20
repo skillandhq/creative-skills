@@ -1,0 +1,65 @@
+{
+  "output_language": "en",
+  "palette": "warm-cream",
+  "character": "little-fox",
+  "title": "How Seeds Find a New Home",
+  "subtitle": "A quick woodland storybook mini-lesson",
+  "subject": "Nature Science",
+  "grade": "Grade 3",
+  "duration": 30,
+  "teacher": "Ms. Clara Lin",
+  "school": "Maplebrook Primary School (Sample)",
+  "date": "2027-05-12",
+  "sources": [
+    "Maplebrook Grade 3 Elementary Science Curriculum, Unit 2: Plant Life Cycles (Sample)"
+  ],
+  "objectives": [
+    "Name **three natural helpers** that carry seeds away from the parent plant.",
+    "Explain why seeds need space, water and sunlight to sprout."
+  ],
+  "warmup": "If you were a tiny dandelion seed on a breezy afternoon, where would you hope to land?",
+  "warmup_minutes": 4,
+  "concepts": [
+    {
+      "title": "Wind, Water and Animal Helpers",
+      "character": "magic-seed",
+      "points": [
+        "Light seeds with fluffy tufts float on the **wind**.",
+        "Hollow or buoyant seeds drift downstream on **water**.",
+        "Tasty berries travel with birds and woodland friends."
+      ],
+      "takeaway": "Travelling away from the parent plant gives each **new sprout** its own sunlight and soil."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Which seed is best shaped to ride a gentle breeze?",
+      "choices": [
+        "A fluffy dandelion seed",
+        "A heavy smooth stone",
+        "A thick walnut shell"
+      ],
+      "answer": "A",
+      "explanation": "Fluffy parachute hairs catch moving air and slow the seed's fall."
+    },
+    {
+      "type": "calc",
+      "question": "Little Fox counts 4 seed pods on a trail, with 6 seeds inside each pod. How many seeds is that in total?",
+      "answer": "24 seeds",
+      "check": {
+        "expr": "4 * 6",
+        "unit": "seeds"
+      },
+      "explanation": "4 pods multiplied by 6 seeds per pod equals 24 seeds."
+    }
+  ],
+  "summary": [
+    "Seeds travel by **wind**, **water** and **animals**.",
+    "New spaces help young sprouts grow strong."
+  ],
+  "homework": [
+    "Look for two different seeds on your walk home and sketch their shapes."
+  ],
+  "family_tip": "Ask your child how each seed's shape hints at how it travels during a neighborhood walk."
+}

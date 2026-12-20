@@ -1,0 +1,110 @@
+{
+  "lang": "en",
+  "theme": "studio-porcelain",
+  "card_ratios": ["3x4"],
+  "community": {
+    "name": "Skilland Builder Circle",
+    "handle": "@skilland.builders",
+    "tagline": "Weekly open-source agent workflows & local QA",
+    "footer_note": "Skilland Community Digest · Manual publish only"
+  },
+  "issue": {
+    "week": "WEEK 14",
+    "number": "NO. 014",
+    "date_range": "2026-04-06 to 2026-04-12",
+    "timezone": "UTC+8"
+  },
+  "headline": "Local Agent Workflows & Multilingual Skill QA",
+  "subtitle": "How members standardized offline font checks, CLI 0.5 installs, and repeatable visual briefs this week.",
+  "metrics": [
+    {
+      "label": "Verified Threads",
+      "value": "38",
+      "delta": "+6 vs W13",
+      "source": "Discord #showcase weekly export"
+    },
+    {
+      "label": "Shared Templates",
+      "value": "14",
+      "delta": "4 languages",
+      "source": "Community repo PR log"
+    },
+    {
+      "label": "Live Demo RSVPs",
+      "value": "92",
+      "delta": "2 sessions",
+      "source": "Calendar RSVP sheet"
+    }
+  ],
+  "highlights": [
+    {
+      "channel": "#workflow",
+      "title": "One-command CLI 0.5 install across Codex & Cursor",
+      "summary": "Members compared local workspace isolation rules and shared a 3-step checklist for zero-friction onboarding.",
+      "author": "@lin_ops"
+    },
+    {
+      "channel": "#design-qa",
+      "title": "Eliminating CJK orphan lines in multi-ratio cards",
+      "summary": "Using keep-all for Korean and strict kinsoku for Japanese prevented broken headline wraps at 1080px.",
+      "author": "@hana_type"
+    },
+    {
+      "channel": "#security",
+      "title": "Pre-publish privacy sweep for community screenshots",
+      "summary": "A practical rulebook for replacing member emails and phone handles with approved nicknames before posting.",
+      "author": "@dev_kenji"
+    }
+  ],
+  "quote": {
+    "text": "Good community digests turn noisy chat logs into calm, structured reference cards people actually bookmark.",
+    "author": "@hana_type",
+    "context": "Friday Design QA Office Hours",
+    "attribution_clearance": "approved"
+  },
+  "resources": [
+    {
+      "kind": "Guide",
+      "title": "Local SIL OFL Font Pack Setup",
+      "note": "Zero-admin workspace ./fonts directory layout for ZH, EN, JA, and KO rendering.",
+      "shared_by": "@lin_ops"
+    },
+    {
+      "kind": "Checklist",
+      "title": "Pre-Publish Privacy & Nickname Audit",
+      "note": "Five-minute host verification list before sharing member quotes in public groups.",
+      "shared_by": "@dev_kenji"
+    },
+    {
+      "kind": "Template",
+      "title": "Weekly Community Brief JSON Starter",
+      "note": "Reusable brief skeleton with sourced KPI slots and timezone fields.",
+      "shared_by": "@minji_pm"
+    }
+  ],
+  "upcoming_events": [
+    {
+      "date": "Tue Apr 14",
+      "time": "20:00",
+      "title": "Live Demo: Multi-Ratio Bento Card Pipelines",
+      "host": "@lin_ops",
+      "detail": "45-min walkthrough + Q&A"
+    },
+    {
+      "date": "Thu Apr 16",
+      "time": "21:00",
+      "title": "CJK Typography Clinic (ZH / JA / KO)",
+      "host": "@hana_type",
+      "detail": "Bring one sample card for live critique"
+    }
+  ],
+  "next_action": {
+    "title": "Submit Your Week 15 Workflow Highlight",
+    "detail": "Drop one verified thread link and masked nickname in #weekly-nominations before Sunday 18:00 UTC+8.",
+    "cta_label": "OPEN #WEEKLY-NOMINATIONS"
+  },
+  "copy_notes": {
+    "group_intro": "Here is our Week 14 Bento Cards digest with verified numbers, curated guides, and next week's two live sessions.",
+    "share_hashtags": ["#Skilland", "#AgentWorkflow", "#CommunityDigest"]
+  }
+}

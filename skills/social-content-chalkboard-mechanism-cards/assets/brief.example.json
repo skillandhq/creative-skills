@@ -1,0 +1,108 @@
+{
+  "lang": "en",
+  "theme": "classic-slate",
+  "title": "How Skilland Checks & Delivers Open-Source Agent Skills",
+  "subtitle": "From a public GitHub repository to your local agent workspace in four verifiable stages",
+  "series": {
+    "name": "Skilland Mechanism Chalkboard",
+    "issue": 1
+  },
+  "handle": "skilland.app",
+  "source_text": "Open-source authors publish skill folders in a GitHub Repo under permissive licences. The GitHub Repo submits skill files to the License & Safety Scan. The License & Safety Scan validates SKILL.md metadata, licence eligibility, and automated safety rules, then lists verified skills in the Four-Language Portal. The Four-Language Portal organizes entries in English, Chinese, Japanese, and Korean so users find skills for everyday work and install them into their Local Agent Folder. When upstream repositories evolve, the Local Agent Folder tracks upstream updates back to the GitHub Repo so refreshed releases re-enter the automated scan.",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Skilland Portal Overview — Find skills for everyday work and add them to your agent",
+      "publisher": "Skilland (skilland.app)",
+      "date": "2026-12"
+    },
+    {
+      "id": 2,
+      "title": "Open-Source Skill Intake & Automated Verification Workflow",
+      "publisher": "Skilland Documentation",
+      "date": "2026-12"
+    }
+  ],
+  "parts": [
+    {
+      "id": "github_repo",
+      "name": "GitHub Repo",
+      "role": "Public open-source skill repository published under a permissive licence",
+      "kind": "input",
+      "icon": "repo",
+      "source_ids": [1, 2]
+    },
+    {
+      "id": "safety_scan",
+      "name": "License & Safety Scan",
+      "role": "Automated parser and checker verifying SKILL.md, licence terms, and safety rules",
+      "kind": "control",
+      "icon": "shield",
+      "source_ids": [2]
+    },
+    {
+      "id": "portal",
+      "name": "Four-Language Portal",
+      "role": "Searchable skilland.app directory in EN, ZH, JA, and KO organized by scenario",
+      "kind": "process",
+      "icon": "globe",
+      "source_ids": [1]
+    },
+    {
+      "id": "agent_folder",
+      "name": "Local Agent Folder",
+      "role": "Installed directly inside your agent workspace for everyday tasks",
+      "kind": "output",
+      "icon": "folder",
+      "source_ids": [1]
+    }
+  ],
+  "links": [
+    {
+      "from": "github_repo",
+      "to": "safety_scan",
+      "label": "submits skill",
+      "condition": "permissive licence",
+      "detail": "Public repositories carrying a SKILL.md and permissive licence enter the automated intake pipeline.",
+      "kind": "causal",
+      "quote": "The GitHub Repo submits skill files to the License & Safety Scan.",
+      "source_ids": [2]
+    },
+    {
+      "from": "safety_scan",
+      "to": "portal",
+      "label": "lists verified skill",
+      "condition": "checks pass",
+      "detail": "Only skills that clear metadata parsing, licence verification, and safety checks are published on skilland.app.",
+      "kind": "causal",
+      "quote": "The License & Safety Scan validates SKILL.md metadata, licence eligibility, and automated safety rules, then lists verified skills in the Four-Language Portal.",
+      "source_ids": [1, 2]
+    },
+    {
+      "from": "portal",
+      "to": "agent_folder",
+      "label": "installs by scenario",
+      "condition": "EN / ZH / JA / KO",
+      "detail": "Users browse everyday scenarios in four languages and add the chosen skill straight into their local agent.",
+      "kind": "causal",
+      "quote": "The Four-Language Portal organizes entries in English, Chinese, Japanese, and Korean so users find skills for everyday work and install them into their Local Agent Folder.",
+      "source_ids": [1]
+    },
+    {
+      "from": "agent_folder",
+      "to": "github_repo",
+      "label": "tracks upstream updates",
+      "condition": "new release",
+      "detail": "Upstream repository changes cycle back through the automated scan before refreshed versions reach users.",
+      "kind": "feedback",
+      "quote": "When upstream repositories evolve, the Local Agent Folder tracks upstream updates back to the GitHub Repo so refreshed releases re-enter the automated scan.",
+      "source_ids": [2]
+    }
+  ],
+  "recap": [
+    "Every open-source entry begins in a public GitHub Repo with a permissive licence.",
+    "Automated License & Safety Scan filters entries before they appear on skilland.app.",
+    "Four-language scenario browsing makes adding verified skills to a Local Agent Folder straightforward."
+  ],
+  "cta": "Find skills for everyday work and add them to your agent at skilland.app."
+}

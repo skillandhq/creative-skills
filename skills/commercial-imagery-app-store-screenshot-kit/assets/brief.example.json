@@ -1,0 +1,311 @@
+{
+  "app_name": "Kanso Focus",
+  "developer": "Northwind Craft Apps",
+  "category": "Productivity",
+  "tagline": "Calm deep-work timer, daily rituals, and rhythm insights — synced across phone and tablet.",
+  "trust_badge": "Private on-device sync · Zero ad trackers",
+  "device_frame": "dynamic-island",
+  "feature_headline": "Protect your deepest hours.",
+  "feature_subheadline": "Distraction-free focus sessions, tactile timers, and gentle weekly rhythm maps.",
+  "share_headline": "Kanso Focus 2.4 for Mobile & Tablet",
+  "share_subheadline": "Tactile focus intervals, daily rituals, and calm weekly clarity.",
+  "availability": "iOS · iPadOS · Android",
+  "feature_screenshot_slot": "screen_01",
+  "share_secondary_slot": "screen_02",
+  "slides": [
+    {
+      "id": "01",
+      "layout": "hero",
+      "eyebrow": "KANSO FOCUS",
+      "headline": "Deep work without the noise",
+      "subheadline": "Start a 45-minute focus arc with one tap and keep your day calmly on track.",
+      "badge": "On-device privacy · Offline ready",
+      "screenshot_slot": "screen_01",
+      "fit": "cover",
+      "show_on_tablet": true
+    },
+    {
+      "id": "02",
+      "layout": "callout",
+      "eyebrow": "TACTILE TIMER",
+      "headline": "Every session stays in flow",
+      "subheadline": "Visual breath rings, subtle interval chimes, and effortless pause protection.",
+      "callouts": [
+        { "label": "Adaptive Intervals", "detail": "25 / 45 / 90 min presets", "side": "left" },
+        { "label": "Soft Chime Cues", "detail": "Gentle acoustic fades", "side": "right" },
+        { "label": "Focus Lock", "detail": "Zero clutter HUD", "side": "left" }
+      ],
+      "screenshot_slot": "screen_02",
+      "fit": "cover"
+    },
+    {
+      "id": "03",
+      "layout": "split",
+      "eyebrow": "DAILY RITUALS",
+      "headline": "Build steady daily cadence",
+      "subheadline": "Group writing, study, and review blocks into repeatable morning routines.",
+      "bullets": [
+        "Color-coded focus blocks with smart buffers",
+        "Automatic carryover for unfinished priorities"
+      ],
+      "screenshot_slot": "screen_03",
+      "fit": "cover",
+      "tilt": "right"
+    },
+    {
+      "id": "04",
+      "layout": "dual",
+      "eyebrow": "SEAMLESS MODES",
+      "headline": "Daylight clarity & midnight calm",
+      "subheadline": "Switch effortlessly between warm paper light mode and true-dark late sessions.",
+      "screenshot_slot": "screen_04",
+      "secondary_screenshot_slot": "screen_01",
+      "fit": "cover"
+    },
+    {
+      "id": "05",
+      "layout": "metric",
+      "eyebrow": "WEEKLY RHYTHM",
+      "headline": "See where your best hours go",
+      "subheadline": "Clean weekly energy charts help you protect peak creative windows.",
+      "metrics": [
+        { "value": "45m", "label": "Default deep block" },
+        { "value": "12", "label": "Ambient soundscapes" },
+        { "value": "0", "label": "Third-party trackers" }
+      ],
+      "screenshot_slot": "screen_05",
+      "fit": "cover",
+      "show_on_tablet": true
+    }
+  ],
+  "tablet_slides": [
+    {
+      "id": "t01",
+      "eyebrow": "TABLET WORKSPACE",
+      "headline": "Your entire focus week at a glance",
+      "subheadline": "Split-screen timer, daily ritual checklist, and rhythm heatmap built for large displays.",
+      "chips": ["Split-View Timer", "Weekly Heatmap", "Keyboard Shortcuts"],
+      "screenshot_slot": "tablet_01",
+      "fit": "cover"
+    },
+    {
+      "id": "t02",
+      "eyebrow": "DEEP ANALYTICS",
+      "headline": "Review peak focus patterns calmly",
+      "subheadline": "Compare project hours, completion streaks, and restorative breaks without spreadsheets.",
+      "chips": ["Project Breakdown", "CSV Export", "Offline Backup"],
+      "screenshot_slot": "tablet_02",
+      "fit": "cover"
+    }
+  ],
+  "locales": {
+    "en": {
+      "category": "Productivity",
+      "tagline": "Calm deep-work timer, daily rituals, and rhythm insights — synced across phone and tablet."
+    },
+    "zh": {
+      "app_name": "Kanso 专注",
+      "developer": "北风造物应用",
+      "category": "效率工具",
+      "tagline": "安静好用的深度专注计时、每日仪式与节奏复盘，手机与平板无缝同步。",
+      "trust_badge": "本地隐私加密 · 零广告追踪",
+      "feature_headline": "守住每天最专注的两小时",
+      "feature_subheadline": "轻触开启沉浸专注计时、每日习惯清单与温和的周节奏图谱。",
+      "share_headline": "Kanso 专注 2.4 全平台发布",
+      "share_subheadline": "触感计时、每日仪式与清晰的每周专注复盘。",
+      "availability": "支持手机与平板全平台",
+      "slides": {
+        "01": {
+          "eyebrow": "KANSO 专注",
+          "headline": "告别干扰，找回深度专注",
+          "subheadline": "一键开启 45 分钟沉浸计时，让重要工作稳步推进。",
+          "badge": "本地隐私优先 · 离线可用"
+        },
+        "02": {
+          "eyebrow": "触感计时器",
+          "headline": "每一次专注都自然入流",
+          "subheadline": "呼吸光环进度、柔和过渡提示音与防误触暂停保护。",
+          "callouts": [
+            { "label": "弹性专注档位", "detail": "25 / 45 / 90 分钟预设", "side": "left" },
+            { "label": "柔和铃声过渡", "detail": "轻声渐弱不打断思路", "side": "right" },
+            { "label": "极简专注视窗", "detail": "隐藏多余角标与干扰", "side": "left" }
+          ]
+        },
+        "03": {
+          "eyebrow": "每日仪式",
+          "headline": "把好节奏变成日常习惯",
+          "subheadline": "将写作、阅读与复盘编排为可复用的晨间与晚间专注流。",
+          "bullets": [
+            "按主题分色的时间块与智能缓冲间隔",
+            "未完成要务自动顺延，次日清晰接续"
+          ]
+        },
+        "04": {
+          "eyebrow": "日夜双模式",
+          "headline": "日光清透，深夜护眼",
+          "subheadline": "暖纸浅色与深邃暗夜界面随环境自动切换，久看依然舒适。"
+        },
+        "05": {
+          "eyebrow": "每周节奏图谱",
+          "headline": "一眼看清高效黄金时段",
+          "subheadline": "用克制的周度趋势卡片复盘投入时长，保护灵感高峰期。",
+          "metrics": [
+            { "value": "45分", "label": "默认深度时段" },
+            { "value": "12", "label": "自然白噪音景" },
+            { "value": "0", "label": "第三方追踪器" }
+          ]
+        }
+      },
+      "tablet_slides": {
+        "t01": {
+          "eyebrow": "平板大屏工作台",
+          "headline": "整周专注节奏，一屏尽览",
+          "subheadline": "分栏计时器、每日仪式清单与周度热力图专为大屏精细排布。",
+          "chips": ["分栏计时视图", "周度热力图", "外接键盘快捷键"]
+        },
+        "t02": {
+          "eyebrow": "温和复盘统计",
+          "headline": "清晰回顾每周高效投入",
+          "subheadline": "按项目查看专注时长与休息比例，支持一键导出 CSV 备份。",
+          "chips": ["项目时长分布", "CSV 导出", "离线安全备份"]
+        }
+      }
+    },
+    "ja": {
+      "app_name": "Kanso Focus",
+      "developer": "Northwind Craft Apps",
+      "category": "仕事効率化",
+      "tagline": "静かに集中できるタイマー、毎日のルーティン、週次リズム分析をスマホとタブレットで同期。",
+      "trust_badge": "端末内プライバシー保護 · 広告追跡なし",
+      "feature_headline": "深い集中時間を、静かに守る。",
+      "feature_subheadline": "ワンタップで始まる集中タイマーと心地よい週次リズム記録。",
+      "share_headline": "Kanso Focus 2.4 リリース",
+      "share_subheadline": "直感的な集中タイマー、毎日の習慣管理、見やすい週次ログ。",
+      "availability": "スマートフォン・タブレット対応",
+      "slides": {
+        "01": {
+          "eyebrow": "KANSO FOCUS",
+          "headline": "ノイズを減らし、深い集中へ",
+          "subheadline": "ワンタップで 45 分の集中セッションを開始し、大事な作業を守ります。",
+          "badge": "オフライン対応 · プライバシー重視"
+        },
+        "02": {
+          "eyebrow": "心地よいタイマー",
+          "headline": "思考の流れを止めない設計",
+          "subheadline": "穏やかなリング表示と優しいチャイム音でリズムを保ちます。",
+          "callouts": [
+            { "label": "選べる集中枠", "detail": "25 / 45 / 90 分プリセット", "side": "left" },
+            { "label": "優しい終了音", "detail": "静かにフェードする通知", "side": "right" },
+            { "label": "ミニマル表示", "detail": "余計な通知をすっきり隠す", "side": "left" }
+          ]
+        },
+        "03": {
+          "eyebrow": "毎日のルーティン",
+          "headline": "続くリズムを朝と夜に設計",
+          "subheadline": "執筆・学習・振り返りを定番ブロックとしてすぐ呼び出せます。",
+          "bullets": [
+            "色分けされた時間ブロックと自動休憩バッファ",
+            "未完了タスクを翌日に穏やかに引き継ぎ"
+          ]
+        },
+        "04": {
+          "eyebrow": "ライト & ダーク",
+          "headline": "昼は爽やかに、夜は目に優しく",
+          "subheadline": "温かな紙色のライトと落ち着いたダークを自動で切り替え。"
+        },
+        "05": {
+          "eyebrow": "週次リズム",
+          "headline": "集中しやすい時間帯を見える化",
+          "subheadline": "シンプルなグラフで一週間の集中傾向を振り返れます。",
+          "metrics": [
+            { "value": "45分", "label": "標準集中枠" },
+            { "value": "12", "label": "環境サウンド" },
+            { "value": "0", "label": "外部トラッカー" }
+          ]
+        }
+      },
+      "tablet_slides": {
+        "t01": {
+          "eyebrow": "タブレット大画面",
+          "headline": "一週間の集中計画をひと目で",
+          "subheadline": "タイマー、ルーティン、ヒートマップを広々とした分割画面で操作。",
+          "chips": ["分割タイマー", "週次ヒートマップ", "キーボード操作"]
+        },
+        "t02": {
+          "eyebrow": "集中レポート",
+          "headline": "プロジェクト別の時間配分を確認",
+          "subheadline": "表計算なしで日々の積み重ねと休憩バランスを把握できます。",
+          "chips": ["案件別集計", "CSV 書き出し", "オフライン保存"]
+        }
+      }
+    },
+    "ko": {
+      "app_name": "Kanso Focus",
+      "developer": "Northwind Craft Apps",
+      "category": "생산성",
+      "tagline": "차분한 몰입 타이머, 데일리 루틴, 주간 리듬 리포트를 스마트폰과 태블릿에서 동기화하세요.",
+      "trust_badge": "기기 내 프라이버시 · 광고 추적 없음",
+      "feature_headline": "하루의 깊은 몰입을 지키세요.",
+      "feature_subheadline": "한 번의 탭으로 시작하는 집중 타이머와 차분한 주간 리듬 기록.",
+      "share_headline": "Kanso Focus 2.4 모바일·태블릿 출시",
+      "share_subheadline": "직관적인 집중 세션, 매일의 루틴, 한눈에 보는 주간 리듬.",
+      "availability": "모바일 · 태블릿 전 기기 지원",
+      "slides": {
+        "01": {
+          "eyebrow": "KANSO FOCUS",
+          "headline": "방해 없이 깊은 몰입에 들다",
+          "subheadline": "탭 한 번으로 45분 집중 세션을 시작하고 오늘의 핵심 일을 지켜내세요.",
+          "badge": "오프라인 지원 · 프라이버시 우선"
+        },
+        "02": {
+          "eyebrow": "감각적 타이머",
+          "headline": "흐름을 끊지 않는 집중 화면",
+          "subheadline": "부드러운 원형 링과 은은한 차임 알림으로 리듬을 유지합니다.",
+          "callouts": [
+            { "label": "맞춤 집중 시간", "detail": "25 / 45 / 90분 프리셋", "side": "left" },
+            { "label": "부드러운 차임", "detail": "생각을 깨지 않는 잔잔한 알림", "side": "right" },
+            { "label": "미니멀 HUD", "detail": "불필요한 배지 숨김", "side": "left" }
+          ]
+        },
+        "03": {
+          "eyebrow": "데일리 루틴",
+          "headline": "꾸준한 하루 리듬을 설계하세요",
+          "subheadline": "글쓰기·학습·정리 블록을 아침과 저녁 루틴으로 손쉽게 묶어 보세요.",
+          "bullets": [
+            "색상별 집중 블록과 자동 휴식 버퍼 제공",
+            "미완료 일정은 다음 날로 자연스럽게 이월"
+          ]
+        },
+        "04": {
+          "eyebrow": "라이트 & 다크",
+          "headline": "낮엔 선명하게, 밤엔 편안하게",
+          "subheadline": "따뜻한 라이트 테마와 눈이 편한 다크 모드를 자연스럽게 오갑니다."
+        },
+        "05": {
+          "eyebrow": "주간 리듬 리포트",
+          "headline": "가장 잘 집중되는 시간을 발견",
+          "subheadline": "깔끔한 주간 에너지 차트로 나만의 골든 타임을 확인하세요.",
+          "metrics": [
+            { "value": "45분", "label": "기본 집중 블록" },
+            { "value": "12", "label": "자연 사운드" },
+            { "value": "0", "label": "외부 추적기" }
+          ]
+        }
+      },
+      "tablet_slides": {
+        "t01": {
+          "eyebrow": "태블릿 워크스페이스",
+          "headline": "한 주의 몰입 흐름을 한 화면에",
+          "subheadline": "분할 타이머, 루틴 체크리스트, 주간 히트맵을 넓은 화면에 담았습니다.",
+          "chips": ["분할 타이머", "주간 히트맵", "키보드 단축키"]
+        },
+        "t02": {
+          "eyebrow": "리듬 인사이트",
+          "headline": "프로젝트별 집중 시간을 한눈에",
+          "subheadline": "복잡한 표 없이 집중 기록과 휴식 균형을 차분하게 돌아보세요.",
+          "chips": ["프로젝트 분류", "CSV 내보내기", "오프라인 백업"]
+        }
+      }
+    }
+  }
+}

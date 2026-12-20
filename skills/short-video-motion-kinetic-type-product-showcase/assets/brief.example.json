@@ -1,0 +1,52 @@
+{
+  "lang": "en",
+  "brand": "KUMO",
+  "product": {"name": "KUMO Q1", "tagline": "Wireless noise-cancelling headphones"},
+  "hook": "NOISE OFF. | CALM ON.",
+  "hookVoice": "Noise off. Calm on.",
+  "points": [
+    {
+      "kicker": "Hybrid noise cancelling",
+      "headline": "Quiet | on tap",
+      "sub": "Six mics take the rumble out of the commute.",
+      "stat": {"value": "-42", "unit": "dB"},
+      "basis": "Average reduction, 100 Hz to 1 kHz, KUMO lab test, Aug 2027. Demo data.",
+      "photo": "cushion"
+    },
+    {
+      "kicker": "Battery",
+      "headline": "All week | one charge",
+      "sub": "10 minutes of charge, 5 more hours.",
+      "stat": {"value": "40", "unit": "HRS"},
+      "basis": "ANC on, 50% volume, KUMO lab test, Aug 2027. Demo data.",
+      "photo": "side"
+    },
+    {
+      "kicker": "Travel ready",
+      "headline": "Folds flat. | Packs small.",
+      "sub": "Hard case and cable in the box.",
+      "stat": {"value": "248", "unit": "g"},
+      "basis": "Headphones only, without case. Demo data.",
+      "photo": "case"
+    }
+  ],
+  "price": {
+    "amount": "149", "currency": "USD", "original": "189", "save": "40", "percentOff": 21,
+    "label": "Launch price",
+    "note": "Launch price until 31 Oct 2027.",
+    "originalBasis": "List price from 1 Nov 2027.",
+    "validFrom": "2027-10-01", "validUntil": "2027-10-31"
+  },
+  "cta": {"label": "Shop KUMO Q1", "detail": "kumo-audio.example"},
+  "disclaimer": "KUMO is a fictional brand. All figures are demo data.",
+  "photos": [
+    {"id": "hero", "file": "photos/kumo-q1-hero.jpg", "focus": [0.5, 0.5]},
+    {"id": "cushion", "file": "photos/kumo-q1-cushion.jpg", "focus": [0.62, 0.55]},
+    {"id": "side", "file": "photos/kumo-q1-side.jpg"},
+    {"id": "case", "file": "photos/kumo-q1-case.jpg"}
+  ],
+  "photosShowActualProduct": true,
+  "mood": "volt",
+  "ratios": ["9:16", "1:1", "16:9"],
+  "rhythm": {"bpm": 120}
+}

@@ -1,0 +1,64 @@
+{
+  "event": {
+    "series": "Skill Night",
+    "edition": "No. 07",
+    "kind": "workshop",
+    "title": "Build your first Agent Skill",
+    "subtitle": "A hands-on evening: write a SKILL.md, add one script, and run the skill in your own agent before you leave.",
+    "date": "2027-11-18",
+    "weekday": "Thursday",
+    "start_time": "18:30",
+    "end_time": "21:00",
+    "timezone": "CET",
+    "venue": "Tidewater Library, Room 2B",
+    "address": "14 Quay Lane, second floor (demo address)",
+    "format": "In person",
+    "language": "English"
+  },
+  "organizer": {
+    "name": "Skill Night",
+    "contact": "Skills by scenario: skilland.app",
+    "logo_authorized": true
+  },
+  "speakers": [
+    {
+      "name": "Ingrid Solheim",
+      "role": "Workshop lead",
+      "org": "Tooling engineer",
+      "bio": "Ingrid builds small command-line tools and turned her team's release checklist into a skill. She will walk the room through the same method, one step at a time. Fictional speaker for this demo.",
+      "topic": "From a task you repeat every week to a skill: name, description, steps and one script."
+    },
+    {
+      "name": "Dario Venturi",
+      "role": "Co-host",
+      "org": "Community organiser",
+      "bio": "Dario runs the monthly Skill Night meetup and keeps a shared list of skills that members actually use. Fictional speaker for this demo.",
+      "topic": "Finding skills by scenario on Skilland, and reading a SKILL.md before you add it to your agent."
+    }
+  ],
+  "agenda": [
+    {"start": "18:30", "end": "18:45", "title": "Doors open, laptops out"},
+    {"start": "18:45", "end": "19:15", "title": "What makes a skill worth keeping", "speaker": "Ingrid Solheim"},
+    {"start": "19:15", "end": "20:15", "title": "Hands-on: write your SKILL.md and one script", "speaker": "Ingrid Solheim"},
+    {"start": "20:15", "end": "20:40", "title": "Find skills by scenario and add one to your agent", "speaker": "Dario Venturi"},
+    {"start": "20:40", "end": "21:00", "title": "Show and tell"}
+  ],
+  "registration": {
+    "deadline_date": "2027-11-15",
+    "deadline_weekday": "Monday",
+    "deadline_time": "23:59",
+    "fee": "Free",
+    "capacity": "40 seats",
+    "conditions": [
+      "Bring a laptop with a coding agent already installed",
+      "You can edit a text file; no programming experience needed",
+      "One seat per person; email us if you cannot come"
+    ],
+    "how": "skillnight.example/07",
+    "cta": "Save your seat"
+  },
+  "demo_note": "Demo event: fictional people, venue and dates",
+  "confirmations": {
+    "details_verified": true
+  }
+}

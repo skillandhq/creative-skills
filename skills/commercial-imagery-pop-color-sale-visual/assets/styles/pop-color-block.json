@@ -1,0 +1,190 @@
+{
+  "schema": "skilland.style/1",
+  "id": "pop-color-block",
+  "version": "1.0.0",
+  "name": {
+    "en": "Pop Color Block",
+    "zh": "撞色快闪"
+  },
+  "summary": "High-saturation contrasting geometric color blocks, crisp ink borders with hard offset shadows, oversized tabular price tags, and unaltered product photography sized for 330 px mobile thumbnails.",
+  "palettes": {
+    "volt-cobalt": {
+      "label_en": "Volt Cobalt",
+      "label_zh": "电光钴蓝",
+      "bg": "#F9F8F2",
+      "bg_alt": "#EFECE0",
+      "primary": "#1446FF",
+      "on_primary": "#FFFFFF",
+      "flash": "#FFE600",
+      "on_flash": "#111318",
+      "pop": "#D81B43",
+      "on_pop": "#FFFFFF",
+      "ink": "#111318",
+      "muted": "#3E4452",
+      "border": "#111318",
+      "shadow": "#111318",
+      "surface": "#FFFFFF",
+      "surface_alt": "#EEF2FF",
+      "stage_pad": "#FFFFFF",
+      "line": "#111318",
+      "grid_dot": "rgba(17, 19, 24, 0.09)",
+      "is_dark": false
+    },
+    "coral-lime": {
+      "label_en": "Coral Lime",
+      "label_zh": "珊瑚酸橙",
+      "bg": "#FFF9F5",
+      "bg_alt": "#F7ECE4",
+      "primary": "#D61F48",
+      "on_primary": "#FFFFFF",
+      "flash": "#C8FF2E",
+      "on_flash": "#111318",
+      "pop": "#111318",
+      "on_pop": "#C8FF2E",
+      "ink": "#111318",
+      "muted": "#473D41",
+      "border": "#111318",
+      "shadow": "#111318",
+      "surface": "#FFFFFF",
+      "surface_alt": "#FFF0F4",
+      "stage_pad": "#FFFFFF",
+      "line": "#111318",
+      "grid_dot": "rgba(17, 19, 24, 0.09)",
+      "is_dark": false
+    },
+    "cyber-tangerine": {
+      "label_en": "Cyber Tangerine",
+      "label_zh": "暗靛霓虹橘",
+      "bg": "#111524",
+      "bg_alt": "#181E34",
+      "primary": "#FF6B2B",
+      "on_primary": "#111318",
+      "flash": "#00E5C3",
+      "on_flash": "#111318",
+      "pop": "#FFE600",
+      "on_pop": "#111318",
+      "ink": "#FFFFFF",
+      "muted": "#C8D0E4",
+      "border": "#00E5C3",
+      "shadow": "#06080F",
+      "surface": "#1D243C",
+      "surface_alt": "#263050",
+      "stage_pad": "#F4F6FB",
+      "line": "#00E5C3",
+      "grid_dot": "rgba(0, 229, 195, 0.12)",
+      "is_dark": true
+    }
+  },
+  "geometry": {
+    "border_px": 4,
+    "shadow_x_px": 8,
+    "shadow_y_px": 8,
+    "radius_card_px": 14,
+    "radius_pill_px": 999,
+    "diag_angle_deg": -10,
+    "price_tag_border_px": 5
+  },
+  "fonts": {
+    "en": {
+      "display": {
+        "family": "Bricolage Grotesque",
+        "weights": [700, 800],
+        "alternates": ["Space Grotesk", "Unbounded", "Plus Jakarta Sans"],
+        "download": "fonts.google.com/specimen/Bricolage+Grotesque"
+      },
+      "body": {
+        "family": "Space Grotesk",
+        "weights": [500, 700],
+        "alternates": ["Inter", "DM Sans", "Work Sans"],
+        "download": "fonts.google.com/specimen/Space+Grotesk"
+      },
+      "mono": {
+        "family": "Space Mono",
+        "weights": [400, 700],
+        "alternates": ["IBM Plex Mono", "JetBrains Mono"],
+        "download": "fonts.google.com/specimen/Space+Mono"
+      }
+    },
+    "zh": {
+      "display": {
+        "family": "Noto Sans SC",
+        "weights": [700, 900],
+        "alternates": ["Noto Sans SC"],
+        "download": "fonts.google.com/noto/specimen/Noto+Sans+SC"
+      },
+      "body": {
+        "family": "Noto Sans SC",
+        "weights": [500, 700],
+        "alternates": ["Noto Sans SC"],
+        "download": "fonts.google.com/noto/specimen/Noto+Sans+SC"
+      },
+      "mono": {
+        "family": "Space Mono",
+        "weights": [400, 700],
+        "alternates": ["IBM Plex Mono", "JetBrains Mono"],
+        "download": "fonts.google.com/specimen/Space+Mono"
+      }
+    },
+    "ja": {
+      "display": {
+        "family": "Noto Sans JP",
+        "weights": [700, 800],
+        "alternates": ["Noto Sans JP"],
+        "download": "fonts.google.com/noto/specimen/Noto+Sans+JP"
+      },
+      "body": {
+        "family": "Noto Sans JP",
+        "weights": [500, 700],
+        "alternates": ["Noto Sans JP"],
+        "download": "fonts.google.com/noto/specimen/Noto+Sans+JP"
+      },
+      "mono": {
+        "family": "Space Mono",
+        "weights": [400, 700],
+        "alternates": ["IBM Plex Mono", "JetBrains Mono"],
+        "download": "fonts.google.com/specimen/Space+Mono"
+      }
+    },
+    "ko": {
+      "display": {
+        "family": "Noto Sans KR",
+        "weights": [700, 800],
+        "alternates": ["Noto Sans KR"],
+        "download": "fonts.google.com/noto/specimen/Noto+Sans+KR"
+      },
+      "body": {
+        "family": "Noto Sans KR",
+        "weights": [500, 700],
+        "alternates": ["Noto Sans KR"],
+        "download": "fonts.google.com/noto/specimen/Noto+Sans+KR"
+      },
+      "mono": {
+        "family": "Space Mono",
+        "weights": [400, 700],
+        "alternates": ["IBM Plex Mono", "JetBrains Mono"],
+        "download": "fonts.google.com/specimen/Space+Mono"
+      }
+    }
+  },
+  "layout_1600": {
+    "master_px": 1600,
+    "safe_top": 72,
+    "safe_right": 76,
+    "safe_bottom": 72,
+    "safe_left": 76,
+    "image1_safe_bottom": 288,
+    "image1_max_text_area_pct": 14.0,
+    "strict_white_fill_pct": 84,
+    "headline_px": 92,
+    "headline_min_px": 64,
+    "subhead_px": 38,
+    "price_mega_px": 106,
+    "min_body_px": 34,
+    "mobile_ref_px": 330
+  },
+  "detail_page": {
+    "supported_widths": [750, 790],
+    "default_width": 750,
+    "max_slice_height": 1400
+  }
+}

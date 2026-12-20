@@ -1,0 +1,164 @@
+{
+  "id": "weibo-nine-grid-long-image",
+  "name": {
+    "zh": "微博九宫格与长图",
+    "en": "Weibo Nine-Grid & Long Image"
+  },
+  "themes": {
+    "weibo-editorial": {
+      "label": {
+        "zh": "报刊杂志风 · 暖白纸底 · 墨黑粗标题 · 朱砂红点缀",
+        "en": "Weibo Editorial (Warm Newsprint + Ink Black + Vermilion Red)"
+      },
+      "canvas_bg": "#F7F4ED",
+      "card_bg": "#FFFFFF",
+      "subtle_bg": "#EFEAE0",
+      "rule": "#D8D0C3",
+      "rule_strong": "#191816",
+      "ink": "#181715",
+      "ink_secondary": "#433E38",
+      "ink_muted": "#665F56",
+      "accent": "#C8332B",
+      "accent_soft": "#FCECEB",
+      "accent_ink": "#FFFFFF",
+      "secondary": "#1D1B19",
+      "secondary_soft": "#ECE7DD",
+      "secondary_ink": "#181715",
+      "hero_bg": "#1B1917",
+      "hero_ink": "#FAF7F0",
+      "hero_muted": "#D4CCC0",
+      "hero_accent": "#E64A40",
+      "tile_radius": 6,
+      "photo_radius": 4,
+      "title_font": "zh-serif",
+      "body_font": "zh-sans",
+      "pattern": "editorial-rules"
+    },
+    "tech-brief": {
+      "label": {
+        "zh": "清爽科技简报 · 冷灰网格 · 藏蓝主色 · 等宽数字卡",
+        "en": "Tech Brief (Cool Engineering Grid + Deep Navy + Monospace Cards)"
+      },
+      "canvas_bg": "#EEF2F7",
+      "card_bg": "#FFFFFF",
+      "subtle_bg": "#E3EAF2",
+      "rule": "#CBD5E1",
+      "rule_strong": "#1E3A5F",
+      "ink": "#0F172A",
+      "ink_secondary": "#334155",
+      "ink_muted": "#526075",
+      "accent": "#1B4965",
+      "accent_soft": "#E5F0F8",
+      "accent_ink": "#FFFFFF",
+      "secondary": "#1D4ED8",
+      "secondary_soft": "#E8F0FE",
+      "secondary_ink": "#1E3A8A",
+      "hero_bg": "#10243B",
+      "hero_ink": "#F8FAFC",
+      "hero_muted": "#CBD5E1",
+      "hero_accent": "#38BDF8",
+      "tile_radius": 10,
+      "photo_radius": 8,
+      "title_font": "zh-sans",
+      "body_font": "zh-sans",
+      "pattern": "tech-grid"
+    },
+    "warm-lifestyle": {
+      "label": {
+        "zh": "暖调生活手账 · 柔米底色 · 焦糖橄榄胶囊 · 圆角画框",
+        "en": "Warm Lifestyle (Soft Cream + Caramel & Olive Pills + Rounded Frames)"
+      },
+      "canvas_bg": "#F7F1E7",
+      "card_bg": "#FFFDF9",
+      "subtle_bg": "#EFE5D6",
+      "rule": "#E1D4C2",
+      "rule_strong": "#6D4C38",
+      "ink": "#29211B",
+      "ink_secondary": "#52453B",
+      "ink_muted": "#726358",
+      "accent": "#B45324",
+      "accent_soft": "#FBECE3",
+      "accent_ink": "#FFFFFF",
+      "secondary": "#466345",
+      "secondary_soft": "#E8EFE7",
+      "secondary_ink": "#2F472F",
+      "hero_bg": "#3A2D24",
+      "hero_ink": "#FFF9F1",
+      "hero_muted": "#E3D4C3",
+      "hero_accent": "#E88B57",
+      "tile_radius": 22,
+      "photo_radius": 18,
+      "title_font": "zh-serif",
+      "body_font": "zh-sans",
+      "pattern": "warm-dots"
+    }
+  },
+  "canvas": {
+    "tile": {
+      "width": 1080,
+      "height": 1080,
+      "safe": [56, 56, 56, 56],
+      "label": "Weibo 1:1 Nine-Grid Tile (1080x1080)"
+    },
+    "feed_preview": {
+      "width": 1080,
+      "height": 1440,
+      "safe": [40, 40, 40, 40],
+      "label": "Weibo Mobile Feed 3x3 Preview (1080x1440)"
+    },
+    "long_image": {
+      "width": 1080,
+      "min_height": 1600,
+      "max_height": 14000,
+      "safe": [52, 56, 52, 56],
+      "min_body_px": 28,
+      "label": "Weibo HD Long Image (1080px wide)"
+    },
+    "overview": {
+      "width": 1600,
+      "height": 900,
+      "safe": [44, 44, 44, 44],
+      "label": "16:9 Dual-Format Overview (1600x900)"
+    }
+  },
+  "fonts": {
+    "zh-sans": {
+      "family": "Noto Sans SC",
+      "weights": [400, 700],
+      "alternates": ["Source Han Sans SC"],
+      "download": "fonts.google.com/noto/specimen/Noto+Sans+SC",
+      "hints": ["NotoSansSC", "SourceHanSans"],
+      "purpose": "Primary Simplified Chinese body, section copy, and Weibo UI labels"
+    },
+    "zh-serif": {
+      "family": "Noto Serif SC",
+      "weights": [600, 700],
+      "alternates": ["Source Han Serif SC", "Noto Sans SC"],
+      "download": "fonts.google.com/noto/specimen/Noto+Serif+SC",
+      "hints": ["NotoSerifSC", "SourceHanSerif", "NotoSansSC"],
+      "purpose": "Editorial and warm lifestyle cover & section headlines"
+    },
+    "latin-sans": {
+      "family": "IBM Plex Sans",
+      "weights": [400, 600, 700],
+      "alternates": ["Inter", "Noto Sans", "DejaVu Sans"],
+      "download": "fonts.google.com/specimen/IBM+Plex+Sans",
+      "hints": ["IBMPlexSans", "Inter", "NotoSans", "DejaVuSans"],
+      "purpose": "English headlines, labels, and bilingual copy"
+    },
+    "mono": {
+      "family": "Cascadia Mono",
+      "weights": [400, 700],
+      "alternates": ["IBM Plex Mono", "JetBrains Mono", "DejaVu Sans Mono", "Liberation Mono"],
+      "download": "github.com/microsoft/cascadia-code",
+      "hints": ["CascadiaMono", "IBMPlexMono", "JetBrainsMono", "DejaVuSansMono"],
+      "purpose": "Grid index numbers (01-09), key stats, and technical metrics"
+    }
+  },
+  "limits": {
+    "grid_tiles": 9,
+    "center_hero_items": 8,
+    "min_long_body_px": 28,
+    "weibo_fold_chars": 140
+  }
+}

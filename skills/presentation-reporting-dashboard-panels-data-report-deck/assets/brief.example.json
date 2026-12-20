@@ -1,0 +1,299 @@
+{
+  "title": "FY2026 Q3 Omnichannel Revenue & Margin Analytics",
+  "subtitle": "Regional Channel Mix, Conversion Funnel, Retention Cohorts & Variance Attribution",
+  "organization": "Northstar Home Goods (Fictional Dataset)",
+  "report_code": "ANA-2026-Q3",
+  "period": "FY2026 Q3 (Jul 1 - Sep 30, 2026)",
+  "comparison_label": "vs FY2025 Q3 YoY",
+  "presenter": "Commercial Analytics & FP&A",
+  "source": "Northstar Unified BI Lake & ERP Ledger (Fictional)",
+  "output_language": "en",
+  "theme": "slate-analytics",
+  "size": "16:9",
+  "executive_abstract": "Quarterly revenue reached $28.40M (+14.5% YoY), outperforming target by $0.90M as Direct Web share expanded to 49.6%. Gross margin widened +1.2 pp to 41.8%, while ceramic tabletop return rate climbed to 6.85% (+1.35 pp), creating a -$0.65M margin drag requiring immediate packaging remediation.",
+  "kpi_takeaway": "4 of 6 core commercial KPIs exceeded target; Return Rate (6.85%) is the sole At-Risk outlier and explains 61% of negative margin variance.",
+  "metrics": [
+    {
+      "id": "rev",
+      "name": "Quarterly Revenue",
+      "unit": "$M",
+      "current": 28.40,
+      "prior": 24.80,
+      "target": 27.50,
+      "decimals": 2,
+      "higher_is_better": true,
+      "basis": "Net billed revenue after discounts",
+      "sparkline": [21.6, 24.8, 29.4, 23.9, 26.2, 28.4],
+      "sparkline_labels": ["25Q2", "26Q3"],
+      "note": "Direct Web grew +22.8% YoY on Smart Lighting launch."
+    },
+    {
+      "id": "gm",
+      "name": "Gross Margin",
+      "unit": "%",
+      "current": 41.8,
+      "prior": 40.6,
+      "target": 41.0,
+      "decimals": 1,
+      "higher_is_better": true,
+      "is_rate": true,
+      "basis": "Gross profit / net billed revenue",
+      "sparkline": [39.8, 40.6, 41.2, 40.4, 41.1, 41.8],
+      "sparkline_labels": ["25Q2", "26Q3"],
+      "note": "Higher Direct Web mix and freight rate cuts lifted margin."
+    },
+    {
+      "id": "cvr",
+      "name": "Paid Conversion Rate",
+      "unit": "%",
+      "current": 3.42,
+      "prior": 3.60,
+      "target": 3.50,
+      "decimals": 2,
+      "higher_is_better": true,
+      "is_rate": true,
+      "basis": "Paid orders / unique site sessions",
+      "sparkline": [3.48, 3.60, 3.82, 3.45, 3.52, 3.42],
+      "sparkline_labels": ["25Q2", "26Q3"],
+      "note": "Mobile checkout friction dipped CVR -0.18 pp YoY."
+    },
+    {
+      "id": "cac",
+      "name": "Blended CAC",
+      "unit": "$",
+      "current": 34.6,
+      "prior": 37.5,
+      "target": 36.0,
+      "decimals": 1,
+      "higher_is_better": false,
+      "basis": "Paid media spend / new paying buyers",
+      "sparkline": [39.2, 37.5, 35.8, 37.1, 35.4, 34.6],
+      "sparkline_labels": ["25Q2", "26Q3"],
+      "note": "Organic referral share lowered acquisition cost by 7.7%."
+    },
+    {
+      "id": "repeat",
+      "name": "90-Day Repeat Rate",
+      "unit": "%",
+      "current": 36.4,
+      "prior": 33.6,
+      "target": 35.0,
+      "decimals": 1,
+      "higher_is_better": true,
+      "is_rate": true,
+      "basis": "Repeat buyers within 90d / cohort buyers",
+      "sparkline": [31.9, 33.6, 34.2, 34.8, 35.5, 36.4],
+      "sparkline_labels": ["25Q2", "26Q3"],
+      "note": "Membership replenishment reminders boosted Q2-Q3 cohorts."
+    },
+    {
+      "id": "return_rate",
+      "name": "Return Rate",
+      "unit": "%",
+      "current": 6.85,
+      "prior": 5.50,
+      "target": 5.60,
+      "decimals": 2,
+      "higher_is_better": false,
+      "is_rate": true,
+      "basis": "Returned units / total shipped units",
+      "sparkline": [5.40, 5.50, 5.90, 5.65, 5.80, 6.85],
+      "sparkline_labels": ["25Q2", "26Q3"],
+      "note": "Ceramic dining batch #C14 transit breakage drove spike."
+    }
+  ],
+  "trend_chart": {
+    "id": "rev_margin_trend",
+    "type": "line",
+    "title": "6-Quarter Revenue & Gross Profit Trajectory ($M)",
+    "subtitle": "2025 Q2 - 2026 Q3 · Net billed basis · Native editable chart",
+    "unit": "$M",
+    "num_fmt": "0.0",
+    "takeaway": "Revenue climbed +31.5% over six quarters with clear Q4 holiday seasonality (25Q4 peak at $29.4M) and a record non-holiday Q3 at $28.4M.",
+    "categories": ["25Q2", "25Q3", "25Q4", "26Q1", "26Q2", "26Q3"],
+    "series": [
+      { "name": "Net Revenue ($M)", "values": [21.6, 24.8, 29.4, 23.9, 26.2, 28.4] },
+      { "name": "Gross Profit ($M)", "values": [8.6, 10.1, 12.1, 9.7, 10.8, 11.9] }
+    ],
+    "insights": [
+      { "title": "Record Non-Holiday Quarter", "detail": "26Q3 ($28.4M) reached 96.6% of prior Q4 holiday peak, confirming structural baseline lift." },
+      { "title": "Seasonality Amplitude", "detail": "Q4 typically indexes +19% above annual quarterly average; Q1 troughs -11% post-holiday." },
+      { "title": "Profit Outpacing Revenue", "detail": "Gross profit expanded +17.8% YoY vs +14.5% revenue growth due to Direct Web mix shift." }
+    ]
+  },
+  "structure_chart": {
+    "id": "region_channel_mix",
+    "type": "stacked_column",
+    "title": "Regional Revenue Structure by Sales Channel ($M)",
+    "subtitle": "FY2026 Q3 · Total $28.40M across 4 regions x 3 channels · Zero baseline",
+    "unit": "$M",
+    "num_fmt": "0.0",
+    "takeaway": "North America and Europe contribute 76.1% of total revenue ($21.6M); Direct Web leads across every major region.",
+    "categories": ["North America", "Europe", "APAC", "LATAM"],
+    "series": [
+      { "name": "Direct Web", "values": [7.2, 4.1, 2.1, 0.7] },
+      { "name": "Marketplace", "values": [4.3, 2.5, 1.5, 0.7] },
+      { "name": "Wholesale", "values": [2.2, 1.3, 1.2, 0.6] }
+    ],
+    "insights": [
+      "Direct Web reached $14.1M (49.6% total share), up +3.4 pp YoY.",
+      "APAC Wholesale grew fastest (+29% YoY) via boutique homeware chains.",
+      "LATAM remains sub-scale ($2.0M, 7.0%) pending local fulfillment."
+    ]
+  },
+  "funnel": {
+    "title": "Direct Web Conversion Funnel (FY2026 Q3)",
+    "basis": "Unique web sessions to paid orders (thousands)",
+    "unit": "K",
+    "steps": [
+      { "label": "Site Sessions", "value": 1420.0, "note": "Paid + organic traffic" },
+      { "label": "Product Detail View", "value": 682.0, "note": "48.0% browse depth" },
+      { "label": "Add to Cart", "value": 184.0, "note": "27.0% PDP intent" },
+      { "label": "Checkout Initiated", "value": 79.5, "note": "43.2% cart-to-checkout" },
+      { "label": "Paid Orders", "value": 48.6, "note": "61.1% checkout completion" }
+    ],
+    "bottleneck_note": "Product-to-Cart drop-off (73.0% exit, 27.0% step CVR) is the steepest funnel loss; mobile size & bundle info loads below fold."
+  },
+  "retention": {
+    "title": "New-Buyer Repeat Retention Cohorts (%)",
+    "basis": "Share of cohort placing >=1 repeat order by day mark",
+    "periods": ["D30", "D60", "D90", "D180"],
+    "cohorts": [
+      { "cohort": "25Q4 Cohort", "size": "18.2K", "values": [21.4, 28.6, 33.6, 41.2] },
+      { "cohort": "26Q1 Cohort", "size": "14.9K", "values": [22.8, 29.8, 34.8, 42.5] },
+      { "cohort": "26Q2 Cohort", "size": "16.4K", "values": [24.1, 31.2, 36.4, null] },
+      { "cohort": "26Q3 Cohort", "size": "17.8K", "values": [25.6, null, null, null] }
+    ],
+    "insights": [
+      "D30 retention improved consecutively for 4 quarters (21.4% -> 25.6%, +4.2 pp).",
+      "26Q2 D90 hit 36.4% (+2.8 pp vs 25Q4) following replenishment email automation."
+    ]
+  },
+  "variance": {
+    "id": "margin_variance_bridge",
+    "title": "YoY Gross Profit Variance Attribution ($M)",
+    "subtitle": "FY2026 Q3 ($11.9M) vs FY2025 Q3 ($10.1M) · Operational bridge +$1.52M",
+    "unit": "$M",
+    "num_fmt": "+0.00;-0.00;\"\"",
+    "takeaway": "Positive drivers added +$2.86M vs -$1.34M drag from ceramic returns & rebates (+$1.52M net operational variance).",
+    "factors": [
+      { "name": "Direct Web Mix Shift", "impact": 1.42, "category": "Growth Driver", "detail": "Higher zero-commission web checkout volume lifted gross margin." },
+      { "name": "Smart Lighting Launch", "impact": 0.98, "category": "Product Mix", "detail": "48% SKU gross margin across 6 new modular lamp releases." },
+      { "name": "Ocean Freight Contracts", "impact": 0.46, "category": "Cost Efficiency", "detail": "Annual carrier contract cut per-container inbound cost by 11%." },
+      { "name": "Paid Search CPC Drift", "impact": -0.28, "category": "Acquisition", "detail": "Peak August home-decor bidding inflated generic search CPC." },
+      { "name": "Marketplace Rebates", "impact": -0.41, "category": "Channel Cost", "detail": "Mid-quarter marketplace promo subsidies compressed net realization." },
+      { "name": "Ceramic Transit Returns", "impact": -0.65, "category": "Quality Alert", "detail": "Batch #C14 foam-insert under-spec caused 4.1x normal breakage." }
+    ]
+  },
+  "segments": {
+    "title": "Segment Deep-Dive: Growth Engine vs At-Risk Category",
+    "left": {
+      "badge": "GROWTH ENGINE",
+      "tone": "positive",
+      "name": "Smart Lighting & Modular Lamps",
+      "headline_metric": "$9.40M",
+      "delta": "+31.2% YoY",
+      "subtitle": "33.1% of total revenue · 48.2% gross margin",
+      "bars": [
+        { "label": "Gross Margin", "value": 48.2, "target": 45.0, "unit": "%" },
+        { "label": "90-Day Repeat", "value": 41.5, "target": 35.0, "unit": "%" },
+        { "label": "Direct Web Share", "value": 64.0, "target": 55.0, "unit": "%" }
+      ],
+      "bullets": [
+        "Bundled dimmer-kit attach rate reached 38% on Direct Web product pages.",
+        "Customer review score averaged 4.82 / 5.0 with 1.9% return rate.",
+        "Ready to expand 4 new EU-voltage SKUs in FY2026 Q4."
+      ]
+    },
+    "right": {
+      "badge": "AT-RISK SEGMENT",
+      "tone": "negative",
+      "name": "Ceramic Tabletop & Dining Sets",
+      "headline_metric": "$5.10M",
+      "delta": "-4.8% YoY",
+      "subtitle": "18.0% of total revenue · 11.4% return rate",
+      "bars": [
+        { "label": "Gross Margin", "value": 32.1, "target": 38.0, "unit": "%" },
+        { "label": "Return Rate (Lower Better)", "value": 11.4, "target": 5.6, "unit": "%", "higher_is_better": false },
+        { "label": "On-Time Damage-Free", "value": 88.6, "target": 95.0, "unit": "%" }
+      ],
+      "bullets": [
+        "Transit breakage in batch #C14 triggered 3,120 replacement shipments.",
+        "Return reverse-logistics added $0.65M direct margin drag in Q3.",
+        "Double-wall molded pulp packaging spec finalized for Oct 18 cutover."
+      ]
+    }
+  },
+  "recommendations": [
+    {
+      "id": "R1",
+      "priority": "P0",
+      "title": "Cut Over Ceramic Molded-Pulp Packaging",
+      "short_title": "Ceramic Packaging",
+      "impact_score": 9.2,
+      "feasibility_score": 8.6,
+      "expected_impact": "+$0.50M/qtr margin recovery",
+      "owner": "Supply Chain Ops",
+      "timeline": "30 Days (Oct 18)"
+    },
+    {
+      "id": "R2",
+      "priority": "P0",
+      "title": "Redesign Mobile Checkout & Upfront Shipping",
+      "short_title": "Mobile Checkout",
+      "impact_score": 8.5,
+      "feasibility_score": 7.8,
+      "expected_impact": "+0.25 pp CVR (+$1.1M rev)",
+      "owner": "Product & Growth",
+      "timeline": "45 Days (Nov 05)"
+    },
+    {
+      "id": "R3",
+      "priority": "P1",
+      "title": "Launch EU-Voltage Smart Lighting Line",
+      "short_title": "EU Lighting SKUs",
+      "impact_score": 8.8,
+      "feasibility_score": 4.4,
+      "expected_impact": "+$1.8M Q4-Q1 EU revenue",
+      "owner": "Merchandising",
+      "timeline": "60-90 Days (Dec)"
+    },
+    {
+      "id": "R4",
+      "priority": "P1",
+      "title": "Cap Marketplace Promo Subsidies at 6%",
+      "short_title": "6% Rebate Cap",
+      "impact_score": 6.4,
+      "feasibility_score": 7.5,
+      "expected_impact": "+$0.24M/qtr net realization",
+      "owner": "Channel Commercial",
+      "timeline": "30 Days (Oct 25)"
+    },
+    {
+      "id": "R5",
+      "priority": "P2",
+      "title": "Evaluate LATAM Local 3PL Warehouse",
+      "short_title": "LATAM Local 3PL",
+      "impact_score": 4.2,
+      "feasibility_score": 3.4,
+      "expected_impact": "2027 expansion optionality",
+      "owner": "Regional Strategy",
+      "timeline": "FY2027 Q1 Review"
+    }
+  ],
+  "conclusions": [
+    "Core top-line momentum is durable: Direct Web mix (49.6%) and Smart Lighting (+31.2% YoY) drove record non-holiday revenue ($28.40M) and 41.8% gross margin.",
+    "Profit leakage is concentrated and fixable: Ceramic packaging breakage (-$0.65M) and mobile checkout drop-off (-0.18 pp CVR) account for the two main execution gaps.",
+    "Executing P0 packaging and checkout fixes before Q4 peak protects an estimated +$1.6M combined revenue and margin upside."
+  ],
+  "roadmap": [
+    { "phase": "30 Days", "title": "Stop Margin Leakage", "detail": "Roll out molded-pulp ceramic packaging (Oct 18) and enforce 6% marketplace rebate cap.", "owner": "Ops & Commercial" },
+    { "phase": "60 Days", "title": "Lift Peak Conversion", "detail": "Ship streamlined one-page mobile checkout and scale replenishment flows ahead of holiday peak.", "owner": "Product & CRM" },
+    { "phase": "90 Days", "title": "Scale High-Margin SKUs", "detail": "Launch 4 EU Smart Lighting SKUs and finalize FY2027 APAC wholesale replenishment plan.", "owner": "Merchandising" }
+  ],
+  "decisions": [
+    { "title": "Approve $140K tooling & packaging switchover for ceramic lines", "owner": "COO", "due": "Oct 12" },
+    { "title": "Reallocate $220K paid search budget from generic terms to Smart Lighting bundles", "owner": "VP Growth", "due": "Oct 15" },
+    { "title": "Sign off EU certification spend ($95K) for Q4 Smart Lighting rollout", "owner": "CFO", "due": "Oct 22" }
+  ]
+}

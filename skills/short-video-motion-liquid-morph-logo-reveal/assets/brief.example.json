@@ -1,0 +1,13 @@
+{
+  "brand_name": "Dewdrop Studio (Sample)",
+  "tagline": "Fluid motion systems for modern teams",
+  "url": "dewdrop.example",
+  "logo": "sample-mark.svg",
+  "accent": "#2454B3",
+  "usage": "intro",
+  "duration_sec": 4.0,
+  "ratios": ["16:9", "1:1"],
+  "themes": ["dark", "light"],
+  "alpha": true,
+  "language": "en"
+}

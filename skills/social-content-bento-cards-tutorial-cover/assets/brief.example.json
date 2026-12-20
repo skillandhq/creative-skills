@@ -1,0 +1,31 @@
+{
+  "topic": "Add an Open-Source Skill to Your Agent in 3 Steps",
+  "lang": "en",
+  "theme": "studio-light",
+  "text": {
+    "main": "Add a Skill|in 3 Steps",
+    "accent": "3 Steps",
+    "badge": "3 STEPS",
+    "duration": "4 MIN",
+    "outcome": "Find by task on skilland.app"
+  },
+  "steps": [
+    "Name the task",
+    "Browse by workflow",
+    "Add to your Agent"
+  ],
+  "highlights": [
+    "Open-source",
+    "4 Languages",
+    "Checked"
+  ],
+  "brand": {
+    "channel": "Skilland"
+  },
+  "facts": [
+    "3 steps in the walkthrough",
+    "4 minutes total runtime",
+    "4 languages supported on skilland.app"
+  ],
+  "no_screenshot": true
+}

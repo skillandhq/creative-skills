@@ -1,0 +1,51 @@
+{
+  "campaign_slug": "skilland-portal-launch",
+  "brand_name": "Skilland",
+  "product_name": "Skilland AI Agent Skill Portal",
+  "palette": "aurora-violet",
+  "product_image": "skilland-portal-preview.svg",
+  "rights": {
+    "product_image": "owned",
+    "has_portrait": false,
+    "portrait_release": "not_applicable",
+    "source_note": "Original vector interface preview created for Skilland demonstration; no third-party photography."
+  },
+  "copy": {
+    "en": {
+      "kicker": "AI AGENT SKILL PORTAL",
+      "headline": "Find skills for everyday work and add them to your agent",
+      "short_headline": "Find skills for your agent",
+      "subhead": "Checked open-source GitHub skills in four languages, ready by scenario.",
+      "cta": "Browse Skills",
+      "specs": ["EN · ZH · JA · KO", "Automated Checks", "Open-Source Ready"],
+      "landing_domain": "skilland.app"
+    },
+    "zh": {
+      "kicker": "AI AGENT SKILL 门户",
+      "headline": "按场景找 skill，装进你的 Agent",
+      "short_headline": "按场景找 Agent Skill",
+      "subhead": "收录经自动检查的开源 GitHub skill，支持中英日韩四语浏览。",
+      "cta": "立即浏览",
+      "specs": ["中英日韩四语", "自动安全核查", "按场景即装即用"],
+      "landing_domain": "skilland.app"
+    },
+    "ja": {
+      "kicker": "AI AGENT SKILL ポータル",
+      "headline": "用途で skill を探し、Agent に追加",
+      "short_headline": "用途で探す Agent Skill",
+      "subhead": "自動チェック済みのオープンソース skill を4言語で収録。",
+      "cta": "スキルを見る",
+      "specs": ["4言語対応", "自動チェック済み", "シナリオ別収録"],
+      "landing_domain": "skilland.app"
+    },
+    "ko": {
+      "kicker": "AI AGENT SKILL 포털",
+      "headline": "상황에 맞는 skill을 찾아 Agent에 추가",
+      "short_headline": "Agent용 skill 찾기",
+      "subhead": "자동 검수를 거친 오픈소스 GitHub skill을 4개 언어로 제공합니다.",
+      "cta": "스킬 둘러보기",
+      "specs": ["4개 언어 지원", "자동 검수 완료", "시나리오별 탐색"],
+      "landing_domain": "skilland.app"
+    }
+  }
+}

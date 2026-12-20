@@ -1,0 +1,73 @@
+{
+  "title": "Physics-Guided Sparse Sensing for Urban Soil Moisture Mapping",
+  "running_title": "Sparse Sensing for Urban Soil Moisture",
+  "venue": "Journal of Hydrological Informatics · Seminar",
+  "output_language": "en",
+  "preset": "journal-white",
+  "size": "16:9",
+  "citation_style": "apa",
+  "target_duration_min": 10,
+  "author": "Elena Vasquez",
+  "advisor": "Prof. David Chen",
+  "department": "Civil & Environmental Engineering",
+  "institution": "Alderwick University",
+  "date": "May 2027",
+  "abstract": "We couple a sparse LoRa sensor grid with a physics-constrained interpolation kernel to map urban root-zone soil moisture at 25 m resolution while cutting deployed probe count by 40%.",
+  "keywords": ["Soil moisture", "Sparse sensing", "Physics-guided kernel"],
+  "background": {
+    "motivation": [
+      "Dense urban sensor meshes exceed municipal maintenance budgets within two seasons [1]."
+    ],
+    "research_questions": [
+      {"id": "RQ1", "question": "Can infiltration-constrained kernels preserve volumetric accuracy under 40% fewer probes?", "section": "Sec. 1.2"}
+    ],
+    "margin_note": "Field telemetry collected across 18 municipal park parcels (Sec. 2.1)."
+  },
+  "methodology": {
+    "pillars": [
+      {"heading": "Sparse Probe Grid", "section": "§2.1", "items": ["Deploys 36 LoRa probes stratified by impervious cover.", "Samples volumetric water content every 15 minutes."]},
+      {"heading": "Physics Kernel", "section": "§2.2", "items": ["Enforces Richards-equation drainage bounds during kriging."]}
+    ],
+    "margin_note": "All parameters estimated via 5-fold spatial cross-validation."
+  },
+  "results": {
+    "metrics": [
+      {"name": "Volumetric RMSE", "value": 0.024, "baseline": 0.039, "unit": " m3/m3", "higher_is_better": false, "decimals": 3, "evidence_ref": "Table 1", "stated_delta": -0.015},
+      {"name": "Deployed Probes", "value": 36, "baseline": 60, "unit": " units", "higher_is_better": false, "decimals": 0, "evidence_ref": "Table 1", "stated_delta": -24}
+    ]
+  },
+  "tables": [
+    {
+      "number": 1,
+      "title": "Spatial Cross-Validation Accuracy on Urban Park Parcels",
+      "section": "Sec. 4.1",
+      "columns": ["Method", "Probes", "RMSE (m3/m3)"],
+      "rows": [
+        ["Ordinary Kriging [1]", "60", "0.039"],
+        ["Physics-Kernel (Proposed)", "36", "0.024"]
+      ],
+      "highlight_rows": [1],
+      "footnote": "Lower RMSE indicates higher fidelity against gravimetric core samples."
+    }
+  ],
+  "conclusions": [
+    {"id": "C1", "claim": "Physics-guided interpolation lowers volumetric RMSE by 0.015 m3/m3 using 24 fewer probes.", "evidence_refs": ["Table 1", "Sec. 4.1"]}
+  ],
+  "limitations_future": {
+    "limitations": ["Evaluated only on loam and sandy-loam urban soils (Sec. 5.1)."],
+    "future_work": ["Extend calibration to clay-heavy storm basins (Sec. 5.2)."]
+  },
+  "references": [
+    {"id": 1, "authors": ["R. Alvarez", "K. Cho"], "year": 2025, "title": "Low-cost urban soil moisture telemetry networks", "venue": "Journal of Hydrological Informatics", "volume": "14", "pages": "102-118"}
+  ],
+  "backup_slides": [
+    {
+      "code": "B1",
+      "kind": "qa",
+      "title": "Q&A: Probe Calibration Drift",
+      "question": "How is dielectric probe drift controlled across seasonal temperature swings?",
+      "answer": ["Each node applies factory temperature compensation validated against bi-weekly gravimetric cores."],
+      "evidence_refs": ["Table 1", "Sec. 2.1"]
+    }
+  ]
+}

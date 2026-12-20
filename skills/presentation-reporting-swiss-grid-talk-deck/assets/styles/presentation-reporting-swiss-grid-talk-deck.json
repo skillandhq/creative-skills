@@ -1,0 +1,244 @@
+{
+  "id": "presentation-reporting-swiss-grid-talk-deck",
+  "name": "Swiss Grid Talk Deck",
+  "family": "grid-editorial",
+  "version": "0.9.0",
+  "grid": {
+    "columns": 12,
+    "gutter_wide": 16.0,
+    "gutter_narrow": 12.0,
+    "margin_x_wide": 48.0,
+    "margin_x_narrow": 36.0,
+    "header_y": 24.0,
+    "header_rule_y": 46.0,
+    "footer_rule_y": 500.0,
+    "footer_y": 506.0
+  },
+  "stage_safe_modes": {
+    "none": {
+      "label": "Standard presentation margins",
+      "pad_top": 0.0,
+      "pad_bottom": 0.0,
+      "pad_x": 0.0,
+      "show_guides": false
+    },
+    "subtitles": {
+      "label": "Stage lower-third subtitle safe zone (64 pt bottom clearance)",
+      "pad_top": 0.0,
+      "pad_bottom": 56.0,
+      "pad_x": 0.0,
+      "show_guides": true
+    },
+    "ultrawide-21x9": {
+      "label": "21:9 LED stage safe band (top/bottom 54 pt band protection inside 16:9 canvas)",
+      "pad_top": 42.0,
+      "pad_bottom": 42.0,
+      "pad_x": 0.0,
+      "show_guides": true
+    },
+    "ultrawide-32x9": {
+      "label": "32:9 LED center-screen safe band (top/bottom 56 pt + side 24 pt protection)",
+      "pad_top": 44.0,
+      "pad_bottom": 44.0,
+      "pad_x": 20.0,
+      "show_guides": true
+    }
+  },
+  "fonts": {
+    "latin_heading": "Noto Sans",
+    "latin_body": "Noto Sans",
+    "cjk_by_lang": {
+      "zh-CN": "Noto Sans SC",
+      "zh-SG": "Noto Sans SC",
+      "zh-TW": "Noto Sans TC",
+      "zh-HK": "Noto Sans TC",
+      "ja-JP": "Noto Sans JP",
+      "ko-KR": "Noto Sans KR"
+    }
+  },
+  "palettes": {
+    "signal-red": {
+      "label": "Signal Red on Swiss Paper",
+      "paper": "F7F6F2",
+      "surface": "ECEAE4",
+      "ink": "111111",
+      "muted": "4A4A48",
+      "hair": "C9C6BE",
+      "accent": "E11D48",
+      "accent_text": "BE123C",
+      "accent_fill": "BE123C",
+      "on_accent": "FFFFFF",
+      "dark": false
+    },
+    "cobalt-dark": {
+      "label": "International Cobalt on Stage Black",
+      "paper": "111318",
+      "surface": "1B1F28",
+      "ink": "F5F6F8",
+      "muted": "A8B0BE",
+      "hair": "313846",
+      "accent": "2563EB",
+      "accent_text": "60A5FA",
+      "accent_fill": "1D4ED8",
+      "on_accent": "FFFFFF",
+      "dark": true
+    },
+    "warm-orange": {
+      "label": "Burnt Orange on Swiss Warm Grey",
+      "paper": "EFECE6",
+      "surface": "E4E0D8",
+      "ink": "141413",
+      "muted": "4E4C47",
+      "hair": "C5C0B6",
+      "accent": "EA580C",
+      "accent_text": "B83B08",
+      "accent_fill": "B83B08",
+      "on_accent": "FFFFFF",
+      "dark": false
+    }
+  },
+  "typography": {
+    "cover_title": [54.0, 30.0, 1.08],
+    "cover_sub": [21.0, 15.0, 1.32],
+    "divider_numeral": [92.0, 56.0, 1.0],
+    "divider_title": [44.0, 26.0, 1.12],
+    "divider_prompt": [19.0, 14.0, 1.35],
+    "spread_title": [34.0, 22.0, 1.14],
+    "thesis_headline": [46.0, 26.0, 1.14],
+    "thesis_support": [18.0, 14.0, 1.38],
+    "quote_text": [30.0, 19.0, 1.28],
+    "quote_mark": [64.0, 44.0, 1.0],
+    "metric_value": [58.0, 32.0, 1.02],
+    "metric_label": [16.0, 12.5, 1.3],
+    "metric_detail": [14.0, 11.5, 1.35],
+    "col_head": [20.0, 15.0, 1.22],
+    "body": [17.0, 13.5, 1.4],
+    "card_body": [15.0, 12.0, 1.38],
+    "agenda_num": [22.0, 15.0, 1.15],
+    "agenda_item": [20.0, 14.0, 1.24],
+    "agenda_deck": [13.5, 11.0, 1.32],
+    "kicker": [11.5, 10.0, 1.18],
+    "folio": [10.5, 10.0, 1.15],
+    "speaker_name": [28.0, 19.0, 1.16],
+    "speaker_meta": [15.5, 12.0, 1.32],
+    "closing_title": [46.0, 26.0, 1.12],
+    "caption": [12.5, 10.5, 1.3]
+  },
+  "stage_legibility_floors": {
+    "cover_title": 32.0,
+    "divider_title": 28.0,
+    "thesis_headline": 30.0,
+    "spread_title": 24.0,
+    "body": 15.0
+  },
+  "labels": {
+    "agenda": {
+      "en": "AGENDA",
+      "zh": "演讲议程",
+      "ja": "アジェンダ",
+      "ko": "발표 순서"
+    },
+    "agenda_kicker": {
+      "en": "INDEX / STRUCTURE",
+      "zh": "结构索引",
+      "ja": "構成インデックス",
+      "ko": "구성 인덱스"
+    },
+    "part": {
+      "en": "SECTION {i:02d} / {t:02d}",
+      "zh": "第 {i:02d} / {t:02d} 部分",
+      "ja": "セクション {i:02d} / {t:02d}",
+      "ko": "섹션 {i:02d} / {t:02d}"
+    },
+    "up_next": {
+      "en": "NEXT SECTION",
+      "zh": "下一章节",
+      "ja": "次のセクション",
+      "ko": "다음 섹션"
+    },
+    "thesis_kicker": {
+      "en": "CORE THESIS",
+      "zh": "核心论点",
+      "ja": "コアメッセージ",
+      "ko": "핵심 논지"
+    },
+    "speaker_kicker": {
+      "en": "SPEAKER PROFILE",
+      "zh": "演讲者简介",
+      "ja": "登壇者プロフィール",
+      "ko": "연사 소개"
+    },
+    "quote_kicker": {
+      "en": "PERSPECTIVE",
+      "zh": "嘉宾金句",
+      "ja": "キーメッセージ",
+      "ko": "핵심 인용"
+    },
+    "compare_kicker": {
+      "en": "COMPARISON",
+      "zh": "对比分析",
+      "ja": "比較分析",
+      "ko": "비교 분석"
+    },
+    "timeline_kicker": {
+      "en": "TIMELINE",
+      "zh": "时间轴",
+      "ja": "タイムライン",
+      "ko": "타임라인"
+    },
+    "architecture_kicker": {
+      "en": "ARCHITECTURE",
+      "zh": "系统架构",
+      "ja": "アーキテクチャ",
+      "ko": "아키텍처"
+    },
+    "metrics_kicker": {
+      "en": "KEY MILESTONES",
+      "zh": "关键数字",
+      "ja": "主要マイルストーン",
+      "ko": "핵심 지표"
+    },
+    "closing_kicker": {
+      "en": "CALL TO ACTION",
+      "zh": "行动号召",
+      "ja": "ネクストステップ",
+      "ko": "다음 단계"
+    },
+    "closing_default": {
+      "en": "Thank you.",
+      "zh": "感谢聆听。",
+      "ja": "ご清聴ありがとうございました。",
+      "ko": "경청해 주셔서 감사합니다."
+    },
+    "qr_placeholder_title": {
+      "en": "QR CODE",
+      "zh": "二维码占位",
+      "ja": "QRコード枠",
+      "ko": "QR 코드 영역"
+    },
+    "qr_placeholder_hint": {
+      "en": "Replace with live event or resource QR",
+      "zh": "替换为活动链接或资料二维码",
+      "ja": "資料またはイベント用QRに差し替え",
+      "ko": "행사 또는 자료 링크 QR로 교체"
+    },
+    "featured_badge": {
+      "en": "FOCUS",
+      "zh": "重点方案",
+      "ja": "推奨アプローチ",
+      "ko": "핵심 방향"
+    },
+    "portrait_placeholder": {
+      "en": "SPEAKER MONOGRAM",
+      "zh": "讲者几何徽标",
+      "ja": "登壇者モノグラム",
+      "ko": "연사 모노그램"
+    },
+    "safe_zone_label": {
+      "en": "STAGE SAFE ZONE",
+      "zh": "舞台大屏安全区",
+      "ja": "ステージ安全領域",
+      "ko": "무대 안전 영역"
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "lang": "en",
+  "mood": "terracotta",
+  "owner": {
+    "name": "Tamsin Reyes",
+    "discipline": "Ceramics & Spatial Design",
+    "tagline": "Vessels, surfaces and small rooms made from clay, lime and oak, for people who like to stay a while.",
+    "location": "Lisbon, Portugal"
+  },
+  "portfolio": {"year": 2027, "label": "Selected works 2023\u20132027"},
+  "cover_image": {
+    "path": "cover.jpg",
+    "alt": "Two textured stoneware vases, one blush and one sage, against a weathered wall",
+    "source": "own"
+  },
+  "profile": {
+    "statement": "I trained as a potter and drifted into rooms. Today the studio makes two things: wheel-thrown stoneware in small batches, and interiors for cafes, shops and reading rooms where the surfaces are fired, limed or oiled by hand. I like a project best when the cup and the counter it sits on come from the same idea.",
+    "facts": [
+      {"label": "Based in", "value": "Lisbon, working across Portugal and Spain"},
+      {"label": "Practice", "value": "Independent studio since 2021"},
+      {"label": "Focus", "value": "Stoneware, wall tiles, small hospitality interiors"},
+      {"label": "Languages", "value": "English, Portuguese, Spanish"}
+    ]
+  },
+  "projects": [
+    {
+      "title": "Salt Line Vessels",
+      "category": "Ceramics",
+      "year": 2026,
+      "role": "Maker",
+      "materials": "Stoneware, white and coloured dip glazes",
+      "dimensions": "Tallest piece 38 cm",
+      "location": "Studio series, edition of 24",
+      "description": "A family of jars, bottles and cups dipped once and left with the glaze line where it settled. Each form takes a single colour over a white body, so every piece in the edition reads as a sibling and never as a copy.",
+      "note": "I stopped correcting the glaze line in the third firing. The uneven edge is the part people touch first.",
+      "rights": {"status": "own_work"},
+      "images": [
+        {"path": "salt-line-01.jpg", "alt": "Tall jars and cups with coral, grey and pale green glaze dipped over white, on a wooden shelf", "source": "own", "caption": "Tall jars and cups from the first firing."},
+        {"path": "salt-line-02.jpg", "alt": "Small vases and bottles in iron red, clay brown, grey and celadon on a wooden table", "source": "own", "caption": "Colour trials on small vases: iron red, clay, grey, celadon."},
+        {"path": "salt-line-03.jpg", "alt": "Three glazed bottles in lilac grey, pale green and plum beside white goblets", "source": "own", "caption": "Bottles and goblets from the second firing."}
+      ]
+    },
+    {
+      "title": "Casa Molhe Reading Room",
+      "category": "Interior",
+      "year_start": 2024,
+      "year_end": 2025,
+      "role": "Lead designer",
+      "materials": "Lime plaster, oak, terracotta floor",
+      "location": "Porto, Portugal",
+      "client": "Casa Molhe Guesthouse",
+      "description": "A former storeroom turned into a reading room for guests. Two plastered niches hold the house collection of local pottery; a built-in bench and one pendant lamp do the rest. Daylight from the single window was the brief, so every surface is matte.",
+      "rights": {"status": "client_work", "permission_note": "Written permission from the owner of Casa Molhe by email, 12 March 2025."},
+      "images": [
+        {"path": "casa-molhe-01.jpg", "alt": "Two plastered niches with shelves of bowls and plates in soft daylight", "source": "own", "focus": [0.5, 0.42]}
+      ]
+    },
+    {
+      "title": "Ember Tea Set",
+      "category": "Ceramics",
+      "year": 2025,
+      "role": "Maker",
+      "materials": "Brown stoneware, incised bamboo motif, white-lined cups",
+      "dimensions": "Teapot 0.7 l, cups 90 ml",
+      "location": "Studio series",
+      "description": "A teapot and two cups for one long conversation. The pot is left unglazed outside and carries one incised bamboo stem; the cups are lined in white so the colour of the tea shows.",
+      "rights": {"status": "own_work"},
+      "images": [
+        {"path": "ember-tea-01.jpg", "alt": "Brown teapot with a bamboo motif beside two white-lined cups on a dark cloth", "source": "own"}
+      ]
+    },
+    {
+      "title": "Quiet Counter",
+      "category": "Interior",
+      "year": 2024,
+      "role": "Designer and tile maker",
+      "materials": "Fluted clay tile, limestone top, oak shelves",
+      "location": "Coimbra, Portugal",
+      "client": "Forno Alba Bakery",
+      "description": "A nine-metre counter for a neighbourhood bakery. The front is clad in 480 fluted tiles pressed in the studio; the bread wall behind is one run of oak boxes, so the loaves are the only pattern in the room.",
+      "note": "The plan keeps the queue along the counter and leaves the window side for three small tables.",
+      "rights": {"status": "client_work", "permission_note": "Permission clause in the design contract with Forno Alba, signed 3 June 2024."},
+      "images": [
+        {"path": "forno-alba-01.jpg", "alt": "Bakery wall of wooden shelves filled with loaves above a dark counter", "source": "own"},
+        {"path": "forno-alba-02.jpg", "alt": "Floor plan of the bakery with counter, oven, bench and three tables", "source": "own", "caption": "Plan, scale 1:50. Counter in clay red, bench in olive."}
+      ]
+    },
+    {
+      "title": "Tide Wall",
+      "category": "Tiles",
+      "year": 2024,
+      "role": "Maker",
+      "materials": "Press-moulded stoneware relief tiles, unglazed",
+      "dimensions": "4.8 \u00d7 1.9 m, 90 tiles",
+      "location": "Private house, Cascais",
+      "description": "A wall of relief tiles for a stairwell that faces the sea. Each tile carries crested arcs; set side by side, they read as a slow swell when the afternoon light rakes across them.",
+      "rights": {"status": "own_work"},
+      "images": [
+        {"path": "tide-wall-01.jpg", "alt": "Grey relief wall of crested wave arcs in raking light", "source": "own", "focus": [0.5, 0.55]}
+      ]
+    },
+    {
+      "title": "Lobby Vessels",
+      "category": "Commission",
+      "year": 2023,
+      "role": "Maker",
+      "materials": "Stoneware, speckled ash glaze",
+      "dimensions": "Two pieces, 52 and 58 cm",
+      "location": "Hotel lobby, Madrid",
+      "description": "Two large vessels for a hotel entrance, thrown in sections and joined. The client is not named here; the pieces are shown with their written consent.",
+      "rights": {"status": "under_nda", "nda_cleared": true, "permission_note": "Clearance to show photographs without the hotel name, email of 9 November 2023."},
+      "images": [
+        {"path": "lobby-vessels-01.jpg", "alt": "Two large speckled bottle vessels on a wooden shelf in low light", "source": "own"}
+      ]
+    }
+  ],
+  "process": {
+    "steps": [
+      {"title": "Listen", "text": "A visit, a conversation and a list of what the place already does well."},
+      {"title": "Model", "text": "Clay maquettes and one-to-one paper templates before any drawing is final."},
+      {"title": "Fire", "text": "Test tiles and glaze trials in the studio kiln; nothing is specified that has not been fired."},
+      {"title": "Fit", "text": "On site for the installation, and back after three months to see how it wears."}
+    ]
+  },
+  "record": {
+    "exhibitions": [
+      {"year": 2026, "title": "Salt Line", "venue": "Galeria Arco Baixo, Lisbon"},
+      {"year": 2025, "title": "Clay Rooms, group show", "venue": "Casa do Barro, Porto"},
+      {"year": 2023, "title": "Open Kiln Weekend", "venue": "Studio Reyes, Lisbon"}
+    ],
+    "clients": [
+      {"name": "Casa Molhe Guesthouse", "named_with_permission": true},
+      {"name": "Forno Alba Bakery", "named_with_permission": true}
+    ]
+  },
+  "contact": {
+    "email": "studio@tamsinreyes.example",
+    "website": "tamsinreyes.example",
+    "social": "@tamsinreyes.studio",
+    "availability": "Taking interior commissions from September 2027. Ceramic editions are released twice a year.",
+    "closing_line": "Let\u2019s make something that lasts."
+  },
+  "declarations": {"content_is_accurate": true, "rights_confirmed": true}
+}

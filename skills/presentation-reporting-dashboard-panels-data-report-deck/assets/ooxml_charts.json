@@ -1,0 +1,31 @@
+{
+  "about": "ECMA-376 DrawingML Chart and SpreadsheetML namespace URIs, relationship types, and content types. Stored as JSON data so Python scripts carry zero URL literals.",
+  "namespaces": {
+    "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
+    "c": "http://schemas.openxmlformats.org/drawingml/2006/chart",
+    "r": "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
+    "p": "http://schemas.openxmlformats.org/presentationml/2006/main",
+    "pr": "http://schemas.openxmlformats.org/package/2006/relationships",
+    "ct": "http://schemas.openxmlformats.org/package/2006/content-types",
+    "xl": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+  },
+  "graphic_data": {
+    "chart": "http://schemas.openxmlformats.org/drawingml/2006/chart"
+  },
+  "relationships": {
+    "chart": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/chart",
+    "package": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/package",
+    "officeDocument": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument",
+    "worksheet": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet",
+    "styles": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles"
+  },
+  "content_types": {
+    "chart": "application/vnd.openxmlformats-officedocument.drawingml.chart+xml",
+    "xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "workbook": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml",
+    "worksheet": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+    "styles": "application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml",
+    "rels": "application/vnd.openxmlformats-package.relationships+xml",
+    "xml": "application/xml"
+  }
+}
